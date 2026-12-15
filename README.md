@@ -21,10 +21,10 @@ The planned v1 scope, as defined in the requirements:
 | Section | Document | Version | Status |
 |---|---|---|---|
 | 4: Functional requirements | [`docs/requirements/04-functional-requirements.md`](docs/requirements/04-functional-requirements.md) | v6 | **Frozen** |
-| 5: Non-functional requirements | [`docs/requirements/05-non-functional-requirements.md`](docs/requirements/05-non-functional-requirements.md) | v11 | **DRAFT, not approved** |
+| 5: Non-functional requirements | [`docs/requirements/05-non-functional-requirements.md`](docs/requirements/05-non-functional-requirements.md) | v12 | **DRAFT, not approved** |
 
 - **Section 4 v6 is frozen.** The document's internal status line still reads "DRAFT v6, awaiting final validation". Its v6 content was later frozen, and its raw-byte SHA-256 is recorded in Section 5 (§5.0.6). The Section 5 validator checks that hash and fails on any byte change. The hash was recorded after the freeze, not at the moment of approval (see §5.0.6).
-- **Section 5 v11 is a DRAFT and has not been approved.** It records one open item: decision D58 is proposed and not satisfied by the current experimental evidence (see NFR-062).
+- **Section 5 v12 is a DRAFT and has not been approved.** It records one open question, Q35 (§5.15): how to close the conflict in NFR-062 between the strict AC14 verification (D60) and the fixed 10 s export and health-scrape intervals of FR-003 and FR-117. Decision D58 is proposed and not satisfied by the current experimental evidence. Section 5 can't be approved while Q35 is open.
 - **D60** is a reading of FR-117 AC14 that is used for Section 5 verification. It applies to AC14 only. FR-117 and the rest of Section 4 are unchanged.
 - **Later sections and the implementation have not started.**
 

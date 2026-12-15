@@ -18,6 +18,15 @@ Known limits (not machine-checkable from the files):
 - A qualifier is recognized only in the patterns of qualifiers(); it must name the
   same ID, in the same sentence or list item.
 - Whether a fit criterion is truly measurable is a review judgment, not a check.
+
+Open questions (validator v2): §5.15 "### Open" holds either "None." or one table
+(OPEN_TABLE_HEADER) with one row per open question: | **Qn** | question? | affected IDs | **Open.** ... |.
+Check 12 verifies the rows, their IDs and references, and their consistency with the NFR texts,
+the decision table and the status line, and enforces the approval gate (GATE_TEXT, ROW_GATE):
+while a question is open, the status line must say DRAFT and "not approved".
+Wording-based rules (OPEN_MARKER, PENDING_WORDS, MET_CLAIM) recognize the phrasings listed in
+their patterns, case-insensitively; other phrasings are not recognized. A review must still read
+the text. The checker can't judge whether a question is worded correctly.
 """
 import hashlib
 import re
@@ -42,6 +51,34 @@ FIRST_SECTION5_DECISION = 35
 NEW_TCS = {"TC-13", "TC-14"}
 NEW_CFGS = {"CFG-27"}
 PERSONAS = {"P1", "P2", "P3", "P4", "P5"}  # Section 2 (validated in conversation; no file)
+
+# Open questions (§5.15). Q32-Q34 were withdrawn in v8 and must never be reused.
+WITHDRAWN_QUESTIONS = {"Q32", "Q33", "Q34"}
+OPEN_TABLE_HEADER = "| Q | Question | Affects | Status |"
+OPEN_TABLE_SEP = "|---|---|---|---|"
+OPEN_ROW = re.compile(r"^\| \*\*(Q\d+)\*\* \|([^|]*)\|([^|]*)\|([^|]*)\|\s*$")
+AFFECT_TOKEN = re.compile(r"^(NFR-\d{3}|FR-\d{3}(?: AC\d+)?|D\d+|TC-\d{2})$")
+# Approval gate: exact texts that Section 5 and this validator share.
+GATE_TEXT = ("**Approval gate.** Section 5 can't be approved while any question in this table is open. "
+             "Passing the validators doesn't constitute approval: approval is an explicit review decision, "
+             "recorded in the status line.")
+ROW_GATE = "{q} must be resolved before Section 5 can be approved."
+# An item marked open or unresolved, e.g. "(open)", "(Open, Q35 ...)", "(unresolved)", "remains open".
+# "(open incident ...)" and "stay open" are other meanings and don't match.
+OPEN_MARKER = re.compile(r"\((?:still\s+)?(?:open|unresolved)(?=[),:;]|\s+(?:conflict|issue|question|item|point)\b)"
+                         r"|\b(?:remains|is still|still)\s+(?:open|unresolved)\b", re.I)
+# A decision whose own status is not final (checked in the bold lead of its row).
+PENDING_WORDS = re.compile(r"\b(?:proposed|not satisfied|pending|tentative|provisional)\b", re.I)
+# An NFR text stating a decision's status, e.g. "(D58): PROPOSED, NOT SATISFIED", "D58 stays PROPOSED".
+DECISION_STATUS = re.compile(r"\bD(\d+)\b[^\n.]{0,40}?\b(?:PROPOSED|NOT SATISFIED)\b")
+# A claim that something is met; up to 3 words between ("is fully met", "has now been fully satisfied").
+# Not a claim if "not", "never", "no", "without" or "n't" precedes it in the same clause (split at , ; : . ! ?).
+MET_CLAIM = re.compile(r"\b(?:is|are|was|were|has|have|had)\b(?:\s+(?!not\b|never\b)[A-Za-z]+){0,3}?\s+"
+                       r"(?:met|satisfied|fulfilled|passed|demonstrated)\b", re.I)
+NEGATION = re.compile(r"\b(?:not|never|no|without)\b|n't\b", re.I)
+# Question references must be written Qn: no space or hyphen, no leading zero, no suffix, upper case.
+MALFORMED_Q = re.compile(r"\bQ[ -]\d+\b|\bQ0\d+\b|\bq\d+\b|\bQ\d+[A-Za-z]\b")
+
 
 # Wording that designates an optional test or feature without naming its ID -> the optional ID.
 OPTIONAL_PHRASES = {
@@ -158,6 +195,81 @@ def optional_refs(unit, nfr_meta, frp, self_id=None):
         if phrase in low and item != self_id and not is_qualified(plain, item):
             out.append((f'"{phrase}"', f"{item}, optional"))
     return out
+
+
+def fr_acceptance_criteria(s4):
+    """FR id -> set of acceptance-criterion numbers (numbered list after '**Acceptance criteria')."""
+    out = {}
+    for m in re.finditer(r"^#### (FR-\d{3}) — ", s4, re.M):
+        nxt = re.search(r"^(#### |## |---$)", s4[m.end():], re.M)
+        body = s4[m.end(): m.end() + nxt.start()] if nxt else s4[m.end():]
+        k = body.find("**Acceptance criteria")
+        out[m.group(1)] = {int(x) for x in re.findall(r"^(\d+)\. ", body[k:], re.M)} if k >= 0 else set()
+    return out
+
+
+def open_section(s5):
+    """Text between the '### Open' heading and the next '---' line or '## ' heading."""
+    m = re.search(r"^### Open[ \t]*\n", s5, re.M)
+    if not m:
+        return None
+    nxt = re.search(r"^(---$|## )", s5[m.end():], re.M)
+    return s5[m.end(): m.end() + nxt.start()] if nxt else s5[m.end():]
+
+
+def parse_open(s5):
+    """Return (mode, rows, problems). mode: 'none', 'table' or 'malformed'; rows: [(q, question, affects, status)]."""
+    body = open_section(s5)
+    if body is None:
+        return "malformed", [], ["'### Open' section missing"]
+    lines = [ln for ln in body.strip("\n").splitlines()]
+    table = [ln for ln in lines if ln.startswith("|")]
+    first = next((ln for ln in lines if ln.strip()), "")
+    if first.strip() == "None.":
+        return ("none", [], []) if not table else ("malformed", [], ["'None.' and an open-question table both present"])
+    problems, rows = [], []
+    if not table:
+        return "malformed", [], ["'### Open' is neither 'None.' nor an open-question table"]
+    if first != OPEN_TABLE_HEADER:
+        problems.append(f"open-question table must start with the header {OPEN_TABLE_HEADER!r}")
+    i = lines.index(table[0])
+    block = []
+    for ln in lines[i:]:  # the table is one contiguous block; notes may follow it, not precede or split it
+        if not ln.startswith("|"):
+            break
+        block.append(ln)
+    if len(block) != len(table):
+        problems.append("open-question table is split, or table lines appear outside it")
+    if len(block) < 2 or block[1] != OPEN_TABLE_SEP:
+        problems.append(f"open-question table separator must be {OPEN_TABLE_SEP!r}")
+    for ln in block[2:]:
+        m = OPEN_ROW.match(ln)
+        if not m:
+            problems.append(f"malformed open-question row (bold **Qn** and 4 cells required): {ln[:60]}")
+            continue
+        rows.append((m.group(1), m.group(2).strip(), m.group(3).strip(), m.group(4).strip()))
+    if not rows:
+        problems.append("open-question table has no rows")
+    return "table", rows, problems
+
+
+def met_claims(text):
+    """Clauses that claim something is met, without a preceding negation in the same clause."""
+    out = []
+    plain = text.replace("*", "").replace("`", "")
+    for sent in re.split(r"(?<=[.;:!?,])\s+|\n", plain):  # clause level: "X is not met, so Y is met" flags Y
+        for m in MET_CLAIM.finditer(sent):
+            if not NEGATION.search(sent[:m.start()]):
+                out.append(sent.strip())
+    return out
+
+
+def version_history(s5):
+    m = re.search(r"^\*\*Version history\*\*", s5, re.M)
+    if not m:
+        return ""
+    end = re.search(r"^---$", s5[m.end():], re.M)
+    return s5[m.start(): m.end() + end.start()] if end else s5[m.start():]
 
 
 def check(s5, s4, s4_bytes=None):
@@ -343,17 +455,101 @@ def check(s5, s4, s4_bytes=None):
             f.append(f"D{d} has source {q}, which is missing from the resolved-questions table")
     r["decision table consistent with resolved questions"] = f
 
-    # 12. no open items
+    # 12. open questions: "None." or a well-formed table, consistent with NFRs, decisions and status
     f = []
     if "⚠️ Q" in s5:
         f.append("open-question marker present")
     if "(proposed)" in s5:
         f.append("'(proposed)' wording present")
-    if not re.search(r"^### Open\s+None\.", s5, re.M):
-        f.append("open-questions table is not 'None.'")
-    if re.search(r"^\| \*\*Q\d+\*\*", s5, re.M):
-        f.append("an open question row remains")
-    r["no open questions"] = f
+    mode, orows, probs = parse_open(s5)
+    f.extend(probs)
+    resolved_q = set(re.findall(r"^\| (Q\d+) \| D\d+ ", s5, re.M))
+    open_q = [q for q, _, _, _ in orows]
+    open_set = set(open_q)
+    for q in sorted(k for k, c in Counter(open_q).items() if c > 1):
+        f.append(f"duplicate open question {q}")
+    tc4_12 = set(re.findall(r"\| (TC-\d{2}) \|", s4)) | NEW_TCS
+    acs = fr_acceptance_criteria(s4)
+    affects = {}
+    for q, question, aff, status in orows:
+        if q in resolved_q:
+            f.append(f"{q} is open, but {q} is also in the resolved table")
+        if q in WITHDRAWN_QUESTIONS:
+            f.append(f"{q} is a withdrawn question ID and can't be reused")
+        if "?" not in question:
+            f.append(f"{q}: question cell must state the question (no '?')")
+        if not status.startswith("**Open.**"):
+            f.append(f"{q}: status must start with **Open.**")
+        if ROW_GATE.format(q=q) not in status:
+            f.append(f"{q}: status must state '{ROW_GATE.format(q=q)}'")
+        toks = [t.strip() for t in aff.split(",") if t.strip()]
+        affects[q] = set()
+        if not any(t.startswith("NFR-") for t in toks):
+            f.append(f"{q} affects no NFR")
+        for t in toks:
+            if not AFFECT_TOKEN.match(t):
+                f.append(f"{q}: malformed reference {t!r} in Affects")
+                continue
+            ok = (t in ids if t.startswith("NFR-") else
+                  int(t[1:]) in dlines if t.startswith("D") else
+                  t in tc4_12 if t.startswith("TC-") else
+                  t.split()[0] in frp and (" AC" not in t or int(t.split(" AC")[1]) in acs.get(t.split()[0], set())))
+            if not ok:
+                f.append(f"{q}: unknown reference {t} in Affects")
+            affects[q].add(t)
+    # approval gate: Section 5 wording and status line
+    if open_set:
+        n = (open_section(s5) or "").count(GATE_TEXT)
+        if n != 1:
+            f.append(f"approval gate text must appear exactly once in §5.15 Open while questions are open ({n} found)")
+        st = re.search(r"^> \*\*Status:\*\*(.*)$", s5, re.M)
+        if not st or "DRAFT" not in st.group(1) or "not approved" not in st.group(1):
+            f.append("status line must say DRAFT and 'not approved' while questions are open")
+    # question references: well-formed everywhere; outside the version history, known
+    for m in MALFORMED_Q.finditer(s5):
+        f.append(f"malformed question reference {m.group(0)!r}")
+    rest = s5.replace(version_history(s5), "")
+    for _, _, _, body in bl:
+        rest = rest.replace(body, "")
+    for q in sorted(set(re.findall(r"\bQ\d+\b", rest)) - resolved_q - open_set - WITHDRAWN_QUESTIONS):
+        f.append(f"{q} is cited but is neither open, resolved nor withdrawn")
+    # NFR texts <-> §5.15
+    listed = set().union(*affects.values()) if affects else set()
+    pending = set()
+    for nid, _, _, body in bl:
+        cited = set(re.findall(r"\bQ\d+\b", body))
+        for q in sorted(cited):
+            if q not in open_set and q not in resolved_q:
+                f.append(f"{nid} cites {q}, which is neither open nor resolved in §5.15")
+            elif q in open_set and nid not in affects.get(q, set()):
+                f.append(f"{nid} cites open {q} but isn't listed in its Affects")
+        for line in body.splitlines():
+            if OPEN_MARKER.search(line) and not (set(re.findall(r"\bQ\d+\b", line)) & open_set):
+                f.append(f"{nid}: marked open but cites no open question in §5.15: {line.strip()[:60]}")
+        pending |= {int(x) for x in DECISION_STATUS.findall(body)}
+        affected_by = sorted(q for q in open_set if nid in affects.get(q, set()))
+        for q in affected_by:
+            if q not in cited:
+                f.append(f"{q} affects {nid}, which doesn't cite {q}")
+        claims = met_claims(body) if affected_by else []
+        if claims:
+            f.append(f"{nid} is affected by open {', '.join(affected_by)} but states it is met: {claims[0][:60]}")
+    # decision table and TC rows <-> §5.15
+    for d, line in sorted(dlines.items()):
+        lead = re.match(r"^\| \*{0,2}D\d+\*{0,2} \| \*\*(.+?)\*\*", line)
+        if "PROPOSED" in line or (lead and PENDING_WORDS.search(lead.group(1))):
+            pending.add(d)
+        for q in sorted(set(re.findall(r"\bQ\d+\b", line)) & (open_set | WITHDRAWN_QUESTIONS)):
+            f.append(f"D{d} cites {q}, which is not a resolved question")
+        if OPEN_MARKER.search(line) and not (set(re.findall(r"\bQ\d+\b", line)) & open_set):
+            f.append(f"D{d}: marked open but cites no open question in §5.15")
+    for tc, cols in sorted(tc_rows(s5).items()):
+        if OPEN_MARKER.search(" ".join(cols)):
+            f.append(f"{tc}: marked open; open items belong in NFR texts and §5.15")
+    for d in sorted(pending):
+        if f"D{d}" not in listed:
+            f.append(f"D{d} is PROPOSED but no open question lists it")
+    r["open questions documented and consistent with NFRs, decisions and status"] = f
 
     # 13. frozen Section 4 baseline, over raw bytes
     f = []
@@ -440,6 +636,49 @@ def selftests(s5, s4, s4_bytes):
         "TC-13/TC-14, CFG-27 and resolved-question rows exactly once", \
         "decision rows (including proposed), NFR-041 and NFR-061 key texts unchanged"
     C_HASH = "Section 4 raw bytes match the frozen baseline SHA-256"
+    C_OPEN = "open questions documented and consistent with NFRs, decisions and status"
+
+    def set_open(body):
+        def f(t):
+            m = re.search(r"^### Open[ \t]*\n", t, re.M)
+            if not m:
+                return t
+            nxt = re.search(r"^(---$|## )", t[m.end():], re.M)
+            end = m.end() + nxt.start() if nxt else len(t)
+            return t[:m.end()] + "\n" + body + "\n\n" + t[end:]
+        return f
+
+    def cite(nid, q):  # append " (see Qn)" to the Requirement line of an NFR
+        return lambda t: re.sub(rf"(#### {nid} — [\s\S]*?\*\*Requirement:\*\*[^\n]*)", rf"\1 (see {q})", t, count=1)
+
+    def chain(*fs):
+        def f(t):
+            for g in fs:
+                t = g(t)
+            return t
+        return f
+
+    def table(*rows):
+        return "\n".join([OPEN_TABLE_HEADER, OPEN_TABLE_SEP, *rows])
+
+    def row(q="Q99", aff="NFR-010", question="Is x decided?", status=None):
+        status = status if status is not None else "**Open.** Test. " + ROW_GATE.format(q=q)
+        return f"| **{q}** | {question} | {aff} | {status} |"
+
+    # a valid extra open question Q99 about NFR-010, cited there; keeps any existing open rows
+    def add_q99(aff="NFR-010", cite_in=("NFR-010",)):
+        def f(t):
+            body = open_section(t) or ""
+            rows = [ln for ln in body.splitlines() if OPEN_ROW.match(ln)]
+            notes = [ln for ln in body.strip("\n").splitlines() if not ln.startswith("|") and ln.strip() != "None."]
+            if GATE_TEXT not in "\n".join(notes):
+                notes = [GATE_TEXT, ""] + notes
+            new = table(*rows, row(aff=aff)) + ("\n\n" + "\n".join(notes).strip() if "".join(notes).strip() else "")
+            t = set_open(new)(t)
+            for n in cite_in:
+                t = cite(n, "Q99")(t)
+            return t
+        return f
 
     cases = [
         # (name, mutate Section 5, mutate Section 4 bytes, target check)
@@ -454,7 +693,8 @@ def selftests(s5, s4, s4_bytes):
          rep("**Verification:** a performance test reads cycle", "**Fit criterion:** p95 ≤ 50% of CFG-01.\n\n**Verification:** a performance test reads cycle"),
          None, C_FIELDS),
         ("second priority line in one NFR", sub(r"(#### NFR-020 — .*\n)(`Must` · .*\n)", r"\1\2`Should` · **Security** · Related: x\n"), None, C_FIELDS),
-        ("open question row", rep("### Open\n\nNone.", "### Open\n\n| **Q99** | x | y | z |"), None, "no open questions"),
+        ("open question row not bold", set_open(table("| Q99 | x? | NFR-010 | **Open.** y |")), None, C_OPEN,
+         "malformed open-question row"),
         ("Must relies on Should NFR",
          rep("Fit criteria 1–4 rely only on Must requirements", "Fit criteria 1–4 rely on NFR-044 and on Must requirements"), None, C_DEP),
         ("Must relies on Should FR", rep("- a service name (FR-032)", "- a service name and an incident title (FR-057)"), None, C_DEP),
@@ -495,9 +735,105 @@ def selftests(s5, s4, s4_bytes):
         ("NFR-061 precedence sentence changed",
          rep("The FR-105 statuses and their order of precedence are unchanged.", "The FR-105 statuses are adjusted."), None, C_PIN),
     ]
+    # open questions (v2): each fault must add a failure to C_OPEN whose text contains the expected phrase
+    cases += [
+        ("open question row with 3 cells", set_open(table("| **Q99** | x? | NFR-010 |")), None, C_OPEN,
+         "malformed open-question row"),
+        ("open table without header", set_open(OPEN_TABLE_SEP + "\n" + row()), None, C_OPEN, "header"),
+        ("open status not 'Open.'", chain(set_open(table(row(status="Resolved."))), cite("NFR-010", "Q99")), None, C_OPEN,
+         "status must start with **Open.**"),
+        ("open question without '?'", chain(set_open(table(row(question="x"))), cite("NFR-010", "Q99")), None, C_OPEN,
+         "question cell"),
+        ("duplicate open question ID", chain(set_open(table(row(), row())), cite("NFR-010", "Q99")), None, C_OPEN,
+         "duplicate open question Q99"),
+        ("open ID also resolved", set_open(table(row(q="Q31"))), None, C_OPEN, "Q31 is also in the resolved table"),
+        ("withdrawn ID reused", set_open(table(row(q="Q32"))), None, C_OPEN, "withdrawn"),
+        ("unknown NFR in Affects", add_q99(aff="NFR-010, NFR-999"), None, C_OPEN, "unknown reference NFR-999"),
+        ("unknown acceptance criterion in Affects", add_q99(aff="NFR-010, FR-117 AC99"), None, C_OPEN,
+         "unknown reference FR-117 AC99"),
+        ("unknown decision in Affects", add_q99(aff="NFR-010, D99"), None, C_OPEN, "unknown reference D99"),
+        ("open question affects no NFR", set_open(table(row(aff="D60"))), None, C_OPEN, "Q99 affects no NFR"),
+        ("affected NFR doesn't cite the question", add_q99(cite_in=()), None, C_OPEN, "NFR-010, which doesn't cite Q99"),
+        ("NFR cites an unknown question", cite("NFR-010", "Q98"), None, C_OPEN, "NFR-010 cites Q98"),
+        ("NFR cites open question without being listed", chain(add_q99(), cite("NFR-011", "Q99")), None, C_OPEN,
+         "NFR-011 cites open Q99"),
+        ("NFR marked open while §5.15 says None",
+         chain(set_open("None."), lambda t: re.sub(r"(#### NFR-010 — [\s\S]*?\*\*Requirement:\*\*[^\n]*)",
+                                                   r"\1 Known conflict (open).", t, count=1)), None, C_OPEN,
+         "NFR-010: marked open"),
+        ("PROPOSED decision not listed by an open question",
+         sub(r"^(\| D59 \| \*\*)", r"\1PROPOSED. ", re.M), None, C_OPEN, "D59 is PROPOSED"),
+        ("affected NFR claims to be met",
+         chain(add_q99(), lambda t: re.sub(r"(#### NFR-010 — [\s\S]*?\*\*Requirement:\*\*[^\n]*)",
+                                            r"\1 NFR-010 is met.", t, count=1)), None, C_OPEN, "states it is met"),
+        ("approved status with an open question",
+         chain(add_q99(), sub(r"^(> \*\*Status:\*\*).*$", r"\1 APPROVED v99", re.M)), None, C_OPEN,
+         "status line must say DRAFT and 'not approved'"),
+        ("status without DRAFT while a question is open",
+         chain(add_q99(), sub(r"^(> \*\*Status:\*\*).*$", r"\1 REVIEW v99 (not approved)", re.M)), None, C_OPEN,
+         "status line must say DRAFT and 'not approved'"),
+        ("approval gate text missing", chain(add_q99(), lambda t: t.replace(GATE_TEXT, "Approval: later.")), None, C_OPEN,
+         "approval gate text must appear exactly once"),
+        ("approval gate text twice", chain(add_q99(), lambda t: t.replace(GATE_TEXT, GATE_TEXT + "\n\n" + GATE_TEXT, 1)),
+         None, C_OPEN, "approval gate text must appear exactly once"),
+        ("open row without its approval condition",
+         chain(add_q99(), lambda t: t.replace(ROW_GATE.format(q="Q99"), "Approval may proceed.")), None, C_OPEN,
+         "Q99: status must state"),
+        ("NFR marked '(Open)', capitalized", chain(add_q99(), cite("NFR-011", "x) Known issue (Open")), None, C_OPEN,
+         "NFR-011: marked open"),
+        ("NFR marked '(unresolved)'", chain(add_q99(), cite("NFR-011", "x) Status (unresolved")), None, C_OPEN,
+         "NFR-011: marked open"),
+        ("NFR says 'remains open'", chain(add_q99(), cite("NFR-011", "x). The conflict remains open (y")), None, C_OPEN,
+         "NFR-011: marked open"),
+        ("decision row marked open", sub(r"^(\| D59 \| \*\*)", r"\1(open) ", re.M), None, C_OPEN, "D59: marked open"),
+        ("TC row marked open", sub(r"^(\| TC-14 \| )", r"\1(open) ", re.M), None, C_OPEN, "TC-14: marked open"),
+        ("decision lead says 'Proposed' (mixed case)", sub(r"^(\| D59 \| \*\*)", r"\1Proposed. ", re.M), None, C_OPEN,
+         "D59 is PROPOSED"),
+        ("decision lead says 'pending'", sub(r"^(\| D59 \| \*\*)", r"\1Pending: ", re.M), None, C_OPEN, "D59 is PROPOSED"),
+        ("NFR states a decision is NOT SATISFIED", cite("NFR-010", "x); D59 is NOT SATISFIED (y"), None, C_OPEN,
+         "D59 is PROPOSED"),
+        ("met claim 'is fully met'", chain(add_q99(), cite("NFR-010", "x). NFR-010 is fully met (y")), None, C_OPEN,
+         "states it is met"),
+        ("met claim 'has been satisfied'", chain(add_q99(), cite("NFR-010", "x). It has been satisfied (y")), None, C_OPEN,
+         "states it is met"),
+        ("met claim after a negated clause ('X is not met, so Y is met')",
+         chain(add_q99(), cite("NFR-010", "x). The test is not met, so NFR-010 is met (y")), None, C_OPEN, "states it is met"),
+        ("met claim 'has now been fully satisfied'", chain(add_q99(), cite("NFR-010", "x). It has now been fully satisfied (y")),
+         None, C_OPEN, "states it is met"),
+        ("met claim 'is now demonstrated'", chain(add_q99(), cite("NFR-010", "x). AC1 is now demonstrated (y")), None, C_OPEN,
+         "states it is met"),
+        ("malformed reference 'Q 35'", cite("NFR-010", "Q 35"), None, C_OPEN, "malformed question reference 'Q 35'"),
+        ("malformed reference 'Q-35'", cite("NFR-010", "Q-35"), None, C_OPEN, "malformed question reference 'Q-35'"),
+        ("malformed reference 'Q035'", cite("NFR-010", "Q035"), None, C_OPEN, "malformed question reference 'Q035'"),
+        ("malformed reference 'q35'", cite("NFR-010", "q35"), None, C_OPEN, "malformed question reference 'q35'"),
+        ("malformed reference 'Q35a'", cite("NFR-010", "Q35a"), None, C_OPEN, "malformed question reference 'Q35a'"),
+        ("unknown question cited outside NFRs",
+         rep("Measurements are taken **after the warm-up**", "Measurements (see Q97) are taken **after the warm-up**"),
+         None, C_OPEN, "Q97 is cited but is neither open, resolved nor withdrawn"),
+        ("'None.' together with a table", set_open("None.\n\n" + table(row())), None, C_OPEN, "both present"),
+        ("'(proposed)' wording", rep("**Requirement:**", "**Requirement:** (proposed)"), None, C_OPEN,
+         "'(proposed)' wording present"),
+        ("open-question marker", rep("### Open", "### Open\n\n⚠️ Q99"), None, C_OPEN, "open-question marker present"),
+    ]
+    # valid variants: each must add NO failure to ANY check
+    positives = [
+        ("valid extra open question", add_q99()),
+        ("valid open question with FR acceptance criterion and decision", add_q99(aff="NFR-010, FR-117 AC14, D60")),
+        ("valid table followed by a note",
+         chain(add_q99(), lambda t: set_open((open_section(t) or "").strip("\n") + "\n\nA note.")(t))),
+        ("negated status in an affected NFR ('is not met', 'isn't satisfied')",
+         chain(add_q99(), cite("NFR-010", "Q99). NFR-010 is not met, and it isn't satisfied (Q99"))),
+        ("negation earlier in the sentence ('not that it is met')",
+         chain(add_q99(), cite("NFR-010", "Q99). This states a target, not that it is currently met (Q99"))),
+        ("'open' in another sense ('stay open', '(open incident')",
+         chain(add_q99(), cite("NFR-010", "Q99). Ports stay open; see (open incident view) (Q99"))),
+        ("'proposed' in prose outside a decision lead", cite("NFR-010", "x). The proposed layout is documented (y")),
+    ]
     baseline = check(s5, s4, s4_bytes)  # a fault counts only if it ADDS a failure to its target check
     results = []
-    for name, m5, m4, target in cases:
+    for case in cases:
+        name, m5, m4, target = case[:4]
+        expect = case[4] if len(case) > 4 else None
         t5 = m5(s5) if m5 else s5
         b4 = m4(s4_bytes) if m4 else s4_bytes
         if t5 == s5 and b4 == s4_bytes:
@@ -505,7 +841,17 @@ def selftests(s5, s4, s4_bytes):
             continue
         res = check(t5, s4, b4)
         new = set(res[target]) - set(baseline[target])
-        results.append((name, bool(new), target))
+        if expect:
+            new = {x for x in new if expect in x}
+        results.append((name, bool(new), target + (f" / expects: {expect}" if expect else "")))
+    for name, m5 in positives:
+        t5 = m5(s5)
+        if t5 == s5:
+            results.append(("valid: " + name, False, "mutation did not apply"))
+            continue
+        res = check(t5, s4, s4_bytes)
+        added = sorted(x for k in res for x in set(res[k]) - set(baseline[k]))
+        results.append(("valid: " + name, not added, "no new failure" if not added else "; ".join(added)[:150]))
     return results
 
 
@@ -556,7 +902,7 @@ def main():
     s4 = s4_bytes.decode("utf-8")
     print(f"Section 5: {p5}\nSection 4: {p4}")
     ok = True
-    print("Self-tests (each mutation must be detected):")
+    print("Self-tests (each fault must be detected; each valid variant must add no failure):")
     st = selftests(s5, s4, s4_bytes)
     for name, detected, info in st:
         ok &= detected
@@ -572,7 +918,7 @@ def main():
     pri = Counter(META.match(b[3].splitlines()[1]).group(1) for b in bl if META.match(b[3].splitlines()[1]))
     print(f"Summary: {len(bl)} NFRs (Must {pri['Must']}, Should {pri['Should']}, Could {pri['Could']}); "
           f"{sum(1 for v in res.values() if not v)}/{len(res)} checks passed; "
-          f"{sum(1 for x in st if x[1])}/{len(st)} self-tests detected their fault")
+          f"{sum(1 for x in st if x[1])}/{len(st)} self-tests passed")
     print(f"Section 4 raw-byte SHA-256: {hashlib.sha256(s4_bytes).hexdigest()}")
     return 0 if ok else 1
 

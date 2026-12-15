@@ -1,6 +1,6 @@
 # DevPulse — Section 5: Non-Functional Requirements
 
-> **Status:** DRAFT v11, awaiting review (not approved)
+> **Status:** DRAFT v12, awaiting review (not approved)
 > **Scope:** v1 only. Builds on validated Sections 1–3 and the frozen Section 4 v6 (`04-functional-requirements.md`), which this section never modifies.
 > **Not included:** architecture, technology choices beyond those already decided, implementation code.
 
@@ -19,6 +19,7 @@
 | v9 | NFR-062: bounded OTLP reconnection for the demo services' metrics exporter (D58), so that FR-117 AC14 holds reliably with the 15 s profile; the AC14 end-to-end test now covers repeated Collector restarts measured from the restart request. NFR-028: operator guidance for the fallback webhook receiver (D59), with no new setting and no change to the D55 checks. FR-117, FR-003 and the 15 s profile are unchanged. Superseded in v10: D58 is not satisfied under the strict D60 interpretation. |
 | v10 | Reading of FR-117 AC14 for Section 5 verification recorded (D60, Option B: at most one non-healthy step before the first healthy step). D58 revised to public SDK and gRPC APIs only, with pinned versions, and recorded as **proposed and not satisfied**: the public-API experiment passed 11 of 12 Collector restarts. The conflict with the fixed 10 s export (FR-003) and health-scrape (FR-117) intervals is documented in NFR-062. Section 4 and the 15 s profile are unchanged. |
 | v11 | Consistency corrections after the v10 audit. No requirement, decision text or acceptance criterion changed. NFR-062: FR-117 described as unchanged and applicable, its listed criteria as ones that must hold, and AC14 as verified with the D60 reading and **not currently met**. D60 placed after D59, so the decision table is in numerical order (text unchanged). v9 entry annotated: D58 is not satisfied under D60 (original text kept). D60 scoped to AC14 only; AC4 keeps FR-117's wording, with no further reading. The end-to-end test names the D60 reading for AC14. The outage check's measured scope is stated, with the boundary steps it didn't check. Validator: comment and check label made neutral about proposed decisions, with no logic change. |
+| v12 | Follow-up to the readiness audit of v11. No requirement, priority, decision text, acceptance criterion or verification procedure changed. §5.15: the open NFR-062 conflict is recorded as open question Q35, replacing "None". An approval gate is added: Section 5 can't be approved while a question is open, and passing the validators doesn't constitute approval. Q32–Q34 stay unused (withdrawn in v8). NFR-062: a status summary now separates the requirement, the experimental evidence, the open conflict and the verification status. The known-conflict item points to Q35. Experimental results are quoted unchanged. Validator: check 12 accepts a documented open-question table and checks it against the NFR texts, the decision table and the status line, including the approval gate. |
 
 ---
 
@@ -984,10 +985,15 @@ This requirement only adds visibility. It doesn't change any detection, anomaly 
     - No relapse after recovery (checked within 75 s of each restart request).
     - **Result: the configuration doesn't satisfy AC14 under D60, so D58 is not satisfied.**
   - **Earlier experiment (SDK 1.29.0, not evidence for D58).** The bounded behaviour was obtained by patching private SDK internals, and the results were evaluated with a looser reading than D60. It's kept only as the record of how the issue was found.
-- **Known conflict (open).** FR-003 fixes the demo services' metric export interval at 10 s, and FR-117 fixes the Collector health-scrape interval at 10 s. A delayed export followed by an unfavourably aligned scrape can exceed the strict AC14 recovery window of D60:
+- **Known conflict (open, Q35 in §5.15).** FR-003 fixes the demo services' metric export interval at 10 s, and FR-117 fixes the Collector health-scrape interval at 10 s. A delayed export followed by an unfavourably aligned scrape can exceed the strict AC14 recovery window of D60:
   - In the failed restart, the services' last failed exports ended between 1.8 s before and 0.15 s after the restart request, and the SDK waits a full 10 s export interval after each export completes before the next one.
   - The first scrape that contained accepted demo metrics (H2) came 16.2 s after the restart request, too late for the second step at the two failing alignments.
   - The tested public-API configuration therefore doesn't guarantee AC14 under D60. No mitigation is specified here, and the 10 s export and scrape intervals are unchanged.
+- **Status summary.** These four items are kept separate:
+  - **Requirement (unchanged):** with Δ = 15 s, FR-117 AC1, AC4, AC7 and AC14 must hold. AC14 is verified with the D60 reading, which isn't relaxed. Every restart of the repeated AC14 test must pass.
+  - **Experimental evidence:** the public-API experiment above, with stand-in services, is not the formal NFR-062 test. 11 of 12 restarts passed, and restart 11 failed at 2 of its 15 alignments. It doesn't demonstrate AC14 under D60. D58 stays **PROPOSED, NOT SATISFIED**.
+  - **Open conflict:** the known conflict above, recorded as Q35 (§5.15). No mitigation is specified. FR-003, FR-117, D60 and the 15 s profile are unchanged.
+  - **Verification status:** the repeated AC14 test is **not met**, so NFR-062 is **not met**. The formal NFR-062 tests haven't been run, because nothing is implemented yet.
 
 **Verification:** with the demo profile, in runs separate from NFR-003's default-profile measurement:
 - a startup test: warning and label present
@@ -1207,7 +1213,13 @@ High availability, multi-node deployment and horizontal scaling · load beyond t
 
 ### Open
 
-None.
+| Q | Question | Affects | Status |
+|---|---|---|---|
+| **Q35** | How is the conflict in NFR-062 closed? The repeated AC14 test (D60 reading) requires every Collector restart to pass, but the demo services' 10 s export interval (FR-003) and the 10 s health-scrape interval (FR-117) can exceed that recovery window, and the public-API experiment failed 1 restart of 12. **Fixed by earlier decisions:** Section 4 (including FR-003 and FR-117) and D60 are unchanged, the acceptance criterion isn't weakened, and D58 stays PROPOSED, NOT SATISFIED without new valid evidence. | NFR-062, D58, D60, FR-117 AC14 | **Open.** Raised by the readiness audit of v11. Q35 must be resolved before Section 5 can be approved. While Q35 is unresolved, it prevents approval. |
+
+**Approval gate.** Section 5 can't be approved while any question in this table is open. Passing the validators doesn't constitute approval: approval is an explicit review decision, recorded in the status line.
+
+Q32–Q34 are not used: those IDs were withdrawn in v8.
 
 ---
 
