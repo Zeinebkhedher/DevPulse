@@ -1,0 +1,15 @@
+name: ac14_bounded
+services:
+  prometheus:
+    image: prom/prometheus:v3.4.0
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--web.enable-otlp-receiver", "--storage.tsdb.retention.time=2d"]
+    volumes: ["./prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    ports: ["127.0.0.1:19092:9090"]
+  collector:
+    image: otel/opentelemetry-collector:0.128.0
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes: ["./collector.yaml:/etc/otelcol/config.yaml:ro"]
+    depends_on: [prometheus]
+  order:     {build: ./gen, environment: {SVC: order, BOUNDED: "1"},     depends_on: [collector]}
+  payment:   {build: ./gen, environment: {SVC: payment, BOUNDED: "1"},   depends_on: [collector]}
+  inventory: {build: ./gen, environment: {SVC: inventory, BOUNDED: "1"}, depends_on: [collector]}

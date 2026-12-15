@@ -1,0 +1,54 @@
+ENVIRONMENT - CAPTURED AFTER THE EXPERIMENT (2026-12-15T20:47:33Z UTC), NOT DURING IT
+Package lists come from temporary 'docker run --rm' containers of the same images; the experiment containers were not started or changed.
+
+#### stack ac14_bounded
+== Containers (read-only docker inspect): name | image ID it ran | created | finished (UTC)
+ac14_bounded-collector-1 | sha256:580cc87f5ea6c9e3969c37f3c5394b7a8385abb8189df0ddc63b9575a00f52fc | 2026-12-15T18:24:04.176292972Z | 2026-12-15T19:02:50.643540965Z
+ac14_bounded-inventory-1 | sha256:fa21887cb5344215f87e5c0764aad59370f03df9a92fe60a1fa5ae1d26e8895d | 2026-12-15T18:24:04.211791263Z | 2026-12-15T19:02:50.410739673Z
+ac14_bounded-order-1 | sha256:4afaecc63ff085a1d0c45502e8427ecaac32bc2557a13b7c334fbbcb8c5b7f07 | 2026-12-15T18:24:04.211607055Z | 2026-12-15T19:02:50.411126382Z
+ac14_bounded-payment-1 | sha256:0f8b3224223f82e1d424bdf9c7d527f1169a1aba4ce1e512b26192f84a4459b9 | 2026-12-15T18:24:04.21175743Z | 2026-12-15T19:02:50.414466173Z
+ac14_bounded-prometheus-1 | sha256:78ed1f9050eb9eaf766af6e580230b1c4965728650e332cd1ee918c0c4699775 | 2026-12-15T18:24:04.14476293Z | 2026-12-15T19:02:50.739531882Z
+== Python in ac14_bounded-order image: 3.12.16 Linux-6.12.76-linuxkit-aarch64-with-glibc2.41
+== Installed packages (pip freeze, direct and transitive) in ac14_bounded-order; payment and inventory images identical:
+Deprecated==3.0.1
+googleapis-common-protos==1.75.0
+grpcio==1.86.1
+importlib_metadata==8.5.0
+opentelemetry-api==1.29.0
+opentelemetry-exporter-otlp-proto-common==1.29.0
+opentelemetry-exporter-otlp-proto-grpc==1.29.0
+opentelemetry-proto==1.29.0
+opentelemetry-sdk==1.29.0
+opentelemetry-semantic-conventions==0.50b0
+protobuf==5.29.6
+typing_extensions==4.16.0
+wrapt==2.5.2
+zipp==4.1.2
+   (ac14_bounded-payment: identical package list)
+   (ac14_bounded-inventory: identical package list)
+
+#### stack ac14_base
+== Containers (read-only docker inspect): name | image ID it ran | created | finished (UTC)
+ac14_base-collector-1 | sha256:580cc87f5ea6c9e3969c37f3c5394b7a8385abb8189df0ddc63b9575a00f52fc | 2026-12-15T18:24:04.174514555Z | 2026-12-15T19:02:39.89709871Z
+ac14_base-inventory-1 | sha256:575ec4d38193bb7ff440958986ac57055e49ec0bff8ceea4fb0266ad4c36474d | 2026-12-15T18:24:04.21132643Z | 2026-12-15T19:02:39.652748501Z
+ac14_base-order-1 | sha256:4529605451468669dca529ae10aa2365219bdf3d56054b08e686c48ecd705cdb | 2026-12-15T18:24:04.212568055Z | 2026-12-15T19:02:39.653639876Z
+ac14_base-payment-1 | sha256:c8581944d4cc6c77245a3a2e96a8e6226d0d30db9b48b4c165faa76ca843c3de | 2026-12-15T18:24:04.212034888Z | 2026-12-15T19:02:39.653184876Z
+ac14_base-prometheus-1 | sha256:78ed1f9050eb9eaf766af6e580230b1c4965728650e332cd1ee918c0c4699775 | 2026-12-15T18:24:04.138555722Z | 2026-12-15T19:02:39.996774543Z
+== Python in ac14_base-order image: 3.12.16 Linux-6.12.76-linuxkit-aarch64-with-glibc2.41
+== Installed packages (pip freeze, direct and transitive) in ac14_base-order; payment and inventory images identical:
+Deprecated==3.0.1
+googleapis-common-protos==1.75.0
+grpcio==1.86.1
+importlib_metadata==8.5.0
+opentelemetry-api==1.29.0
+opentelemetry-exporter-otlp-proto-common==1.29.0
+opentelemetry-exporter-otlp-proto-grpc==1.29.0
+opentelemetry-proto==1.29.0
+opentelemetry-sdk==1.29.0
+opentelemetry-semantic-conventions==0.50b0
+protobuf==5.29.6
+typing_extensions==4.16.0
+wrapt==2.5.2
+zipp==4.1.2
+   (ac14_base-payment: identical package list)
+   (ac14_base-inventory: identical package list)

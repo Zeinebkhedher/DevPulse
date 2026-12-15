@@ -1,0 +1,15 @@
+ENVIRONMENT - CAPTURED AFTER THE EXPERIMENTS, NOT DURING THEM
+Captured at: 2026-12-15T20:47:33Z (UTC). Runs: historical 2026-12-15 18:23-18:59 UTC; public-API 2026-12-15 19:25-20:00 UTC.
+Values reflect the same host, Docker engine and locally cached images as at capture time.
+
+== Host
+macOS 26.4.1 (25E253), arm64
+Host Python used for the offline evaluation: 3.9.6 macOS-26.4.1-arm64-arm-64bit
+
+== Docker
+Client 29.6.1 (darwin/arm64); Server 29.6.1 (linux/arm64)
+
+== Base images (tag -> local image ID and repo digest)
+otel/opentelemetry-collector:0.128.0 -> sha256:580cc87f5ea6c9e3969c37f3c5394b7a8385abb8189df0ddc63b9575a00f52fc otel/opentelemetry-collector@sha256:580cc87f5ea6c9e3969c37f3c5394b7a8385abb8189df0ddc63b9575a00f52fc
+prom/prometheus:v3.4.0 -> sha256:78ed1f9050eb9eaf766af6e580230b1c4965728650e332cd1ee918c0c4699775 prom/prometheus@sha256:78ed1f9050eb9eaf766af6e580230b1c4965728650e332cd1ee918c0c4699775
+python:3.12-slim -> sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016

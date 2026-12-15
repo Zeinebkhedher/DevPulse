@@ -1,0 +1,25 @@
+ENVIRONMENT - CAPTURED AFTER THE EXPERIMENT (2026-12-15T20:47:33Z UTC), NOT DURING IT
+Package lists come from temporary 'docker run --rm' containers of the same images; the experiment containers were not started or changed.
+
+#### stack ac14_pub
+== Containers (read-only docker inspect): name | image ID it ran | created | finished (UTC)
+ac14_pub-collector-1 | sha256:580cc87f5ea6c9e3969c37f3c5394b7a8385abb8189df0ddc63b9575a00f52fc | 2026-12-15T19:25:03.644715834Z | 2026-12-15T20:01:44.260812714Z
+ac14_pub-inventory-1 | sha256:ae7e57ba12d7a77a2bf5147e82c069edce61a1601cf51614980a4a05f20f3fa8 | 2026-12-15T19:25:03.673385043Z | 2026-12-15T20:01:44.051668589Z
+ac14_pub-order-1 | sha256:76331d38bb02b2c679f8b1bd01aa1ab872c0f77a0ee01d992e174f3ee409e99a | 2026-12-15T19:25:03.675133751Z | 2026-12-15T20:01:44.051759047Z
+ac14_pub-payment-1 | sha256:264d99ec4ec872eba91e3202f918bc812c7e57db09e875c645a8457b5d4be28b | 2026-12-15T19:25:03.675923459Z | 2026-12-15T20:01:44.051855214Z
+ac14_pub-prometheus-1 | sha256:78ed1f9050eb9eaf766af6e580230b1c4965728650e332cd1ee918c0c4699775 | 2026-12-15T19:25:03.612426043Z | 2026-12-15T20:01:44.365480589Z
+== Python in ac14_pub-order image: 3.12.16 Linux-6.12.76-linuxkit-aarch64-with-glibc2.41
+== Installed packages (pip freeze, direct and transitive) in ac14_pub-order; payment and inventory images identical:
+googleapis-common-protos==1.76.0
+grpcio==1.86.1
+opentelemetry-api==1.46.1
+opentelemetry-exporter-otlp-common==0.67b1
+opentelemetry-exporter-otlp-proto-common==1.46.1
+opentelemetry-exporter-otlp-proto-grpc==1.46.1
+opentelemetry-proto==1.46.1
+opentelemetry-sdk==1.46.1
+opentelemetry-semantic-conventions==0.67b1
+protobuf==7.37.0
+typing_extensions==4.16.0
+   (ac14_pub-payment: identical package list)
+   (ac14_pub-inventory: identical package list)

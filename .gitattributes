@@ -1,0 +1,6 @@
+# Requirement documents and validators always use LF line endings.
+docs/requirements/** text eol=lf
+
+# Frozen Section 4: preserve its exact raw bytes (validated by SHA-256), no conversion.
+# This rule comes last so that it overrides the one above.
+docs/requirements/04-functional-requirements.md -text

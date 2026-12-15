@@ -1,0 +1,45 @@
+path	bytes	sha256	origin
+ENVIRONMENT_captured_after_run.txt	1090	77ef8e0bf0c2011231c9fb830651de9a30457775b6277c988707550d75f2f1b6	captured after the runs (docker inspect, docker run --rm <image>, host commands)
+README.md	7715	d8ec53c6dd847013d123927f5392cb38ffdc5edc466fbdc4bdc914b695abcdd1	written for this archive (documentation, not evidence)
+public-api-sdk-1.46.1/ac14_eval.py	3019	4709974acb8d6d351aca7c5dc41d937944127be04c8beb20eba3d72f3c479a6b	copied from scratchpad ac14pub/ac14_eval.py
+public-api-sdk-1.46.1/ac14_eval2.py	2906	740e7ea52905f7b200ba83432cafe46be69abcbe4fe5d1456d1e297a8719a7be	copied from scratchpad ac14pub/ac14_eval2.py
+public-api-sdk-1.46.1/collector.log	30712	8e80cc9a8e0e9276347e9fff04f77f90909912c992801159dfe3744fe767197c	copied from scratchpad ac14pub/collector.log
+public-api-sdk-1.46.1/collector.yaml	474	70923a94568baf526e87dfab347930354b3f0eeaefcb655ed933bd1c5ffa0667	copied from scratchpad ac14pub/collector.yaml
+public-api-sdk-1.46.1/compose.pub.yaml	760	64dd14e07a78fc69ea6e88aba2ffa3109142001f2634e6ac2cf4de3016332b57	copied from scratchpad ac14pub/compose.pub.yaml
+public-api-sdk-1.46.1/config_hashes_before.txt	638	7f5aeaf46153d0cdcac07a420660169301ef2a51f0997eab8bf0dcf508030b2c	copied from scratchpad ac14pub/config_hashes_before.txt
+public-api-sdk-1.46.1/environment_captured_after_run.txt	1790	9bb2ed31cfd1b77f9e95b038c3d2989631072e9f08735de6d4a8a9c048efaee2	captured after the runs (docker inspect, docker run --rm <image>, host commands)
+public-api-sdk-1.46.1/gen/Dockerfile	314	96e04a96216de9a3d8497f99b3137b5e50e6a297a6809d05fe9f38ef53fdfead	copied from scratchpad ac14pub/gen/Dockerfile
+public-api-sdk-1.46.1/gen/app.py	1482	10204fad96435bcfff4b52b8b3cee2c045297d7c7df096ef675e4b1ac02aafa2	copied from scratchpad ac14pub/gen/app.py
+public-api-sdk-1.46.1/per_alignment.py	697	7ad40db0b104a854af7696897d29d69fe7089e153cb1ecce2360e3eacfe83249	copied from scratchpad ac14pub/per_alignment.py
+public-api-sdk-1.46.1/prometheus.yml	196	e247dbae3fc1dfc75f892c77435da95f2b756a79a32e0a8fbe01cbdd46ca2956	copied from scratchpad ac14pub/prometheus.yml
+public-api-sdk-1.46.1/raw_samples_pub.json	13636	dd6c3bde48cd715f60852055c343f7045c36f08ca4cbb82e19091a6976b5820c	copied from scratchpad ac14pub/raw_samples_pub.json
+public-api-sdk-1.46.1/review_readings.py	1302	a2b624090981a60cbd9d6a78a2bfd05f399e378417c2aef6bab16fb0347f1f43	copied from scratchpad ac14/review_readings.py (duplicate, identical bytes in both folders)
+public-api-sdk-1.46.1/svc_inventory.log	44571	aaa1bbe47e827a2682a7be7cd16d44a76daac16dd9aa57e22aa9f14a10135146	copied from scratchpad ac14pub/svc_inventory.log
+public-api-sdk-1.46.1/svc_order.log	44854	b20cb2bcc2365ee531ee15704140a3867939c40b11403b75e9fb4b77c553c586	copied from scratchpad ac14pub/svc_order.log
+public-api-sdk-1.46.1/svc_payment.log	45715	beb8d69e94d6e9c89fdd3d31c893093343df067dbd67d5aad8b3e6700ac84ce7	copied from scratchpad ac14pub/svc_payment.log
+public-api-sdk-1.46.1/trials.sh	788	793de05898ec750d5b2e2775c7ea9ea737c1c46eb055966e2783157d57ab7858	copied from scratchpad ac14pub/trials.sh
+public-api-sdk-1.46.1/trials_pub.log	838	b0b4be94df61a43e1abed70bf1ec6592479bac43c7d9504cf991fb7764291c1f	copied from scratchpad ac14pub/trials_pub.log
+sdk-1.29.0-private-internals/ac14_detail.py	1601	d61f50bbf00ebe868b339ebc4275fdcc39c945f0608adbead2afd760cd392fc7	copied from scratchpad ac14/ac14_detail.py
+sdk-1.29.0-private-internals/ac14_eval.py	3019	4709974acb8d6d351aca7c5dc41d937944127be04c8beb20eba3d72f3c479a6b	copied from scratchpad ac14/ac14_eval.py
+sdk-1.29.0-private-internals/ac14_margin.py	819	606b044e1f615b8862562096faa72f90748d2f0b28d5ba0ed9bd505d90023fd6	copied from scratchpad ac14/ac14_margin.py
+sdk-1.29.0-private-internals/collector.yaml	474	70923a94568baf526e87dfab347930354b3f0eeaefcb655ed933bd1c5ffa0667	copied from scratchpad ac14/collector.yaml
+sdk-1.29.0-private-internals/compose.base.yaml	803	ceb6a4b3299f61bf6e95240bbab943cabb4628d4c31961ae1bf984d54bc30a62	copied from scratchpad ac14/compose.base.yaml
+sdk-1.29.0-private-internals/compose.bounded.yaml	806	82d35618f0e6ebb314c7cd77ef9224004e333ffe4a9bf6366a12e6e2a25ed812	copied from scratchpad ac14/compose.bounded.yaml
+sdk-1.29.0-private-internals/container_logs/base_collector.log	31733	5ed95d7220ce8226028e02661a67f2f8ab64d6265841dd5ac31b9a598aa8ca49	extracted after the run: docker logs --timestamps ac14_base-collector-1 (stopped container, not started)
+sdk-1.29.0-private-internals/container_logs/base_inventory.log	15236	1aed20b9f492867fc38a80dcc9f49cd9e01d551a161a846ff1be6200b56bebe9	extracted after the run: docker logs --timestamps ac14_base-inventory-1 (stopped container, not started)
+sdk-1.29.0-private-internals/container_logs/base_order.log	14104	054ccd33ca01054f8bd61607700d9d277fabed8378bae049ad8158d82c29082c	extracted after the run: docker logs --timestamps ac14_base-order-1 (stopped container, not started)
+sdk-1.29.0-private-internals/container_logs/base_payment.log	15517	151b9232aef59290bf7e30c32a06ec2236d822754a4bd420420bec939afef369	extracted after the run: docker logs --timestamps ac14_base-payment-1 (stopped container, not started)
+sdk-1.29.0-private-internals/container_logs/bounded_collector.log	31733	47cfd1248a1b0a7e434d3476311667bf287135ddf030368417d3ff38335d639e	extracted after the run: docker logs --timestamps ac14_bounded-collector-1 (stopped container, not started)
+sdk-1.29.0-private-internals/container_logs/bounded_inventory.log	24155	6cead0bfdfb51e9df048b31abab65a02c2e9e87229383b5016c04b1905006c88	extracted after the run: docker logs --timestamps ac14_bounded-inventory-1 (stopped container, not started)
+sdk-1.29.0-private-internals/container_logs/bounded_order.log	24155	f5552c300df51c2f786fac13c9c4635e808cfd2ea966f018e60b9e85fdc72113	extracted after the run: docker logs --timestamps ac14_bounded-order-1 (stopped container, not started)
+sdk-1.29.0-private-internals/container_logs/bounded_payment.log	24860	e7700332e7f66bb35acb80d37505c9c96d6662b705d1732fb9fc026d0c336562	extracted after the run: docker logs --timestamps ac14_bounded-payment-1 (stopped container, not started)
+sdk-1.29.0-private-internals/environment_captured_after_run.txt	3454	fe6d59cca41ab9aa7781823b6ecba6c33d835bf541a59d28108dea54726a0345	captured after the runs (docker inspect, docker run --rm <image>, host commands)
+sdk-1.29.0-private-internals/gen/Dockerfile	178	8caf05931e9dccef2610997b0a86b3135a7bfb4d421716ac1ea575e189a9c4cb	copied from scratchpad ac14/gen/Dockerfile
+sdk-1.29.0-private-internals/gen/app.py	1753	e4817bb0f10624f4880301e6e8b14392ccae22568ea38b45dd77946a5d06d45a	copied from scratchpad ac14/gen/app.py
+sdk-1.29.0-private-internals/prometheus.yml	196	e247dbae3fc1dfc75f892c77435da95f2b756a79a32e0a8fbe01cbdd46ca2956	copied from scratchpad ac14/prometheus.yml
+sdk-1.29.0-private-internals/raw_samples_base.json	12581	a6d70982b3779c0688430c89476d8b9591e0b2be74a3bd7584e00e0fb5dce8db	copied from scratchpad ac14/raw_samples_base.json
+sdk-1.29.0-private-internals/raw_samples_bounded.json	13246	0478969f9df9c1ced45015d1010d3f9cd6a7b93323964048f6f4505748ff3fa8	copied from scratchpad ac14/raw_samples_bounded.json
+sdk-1.29.0-private-internals/review_readings.py	1302	a2b624090981a60cbd9d6a78a2bfd05f399e378417c2aef6bab16fb0347f1f43	copied from scratchpad ac14/review_readings.py
+sdk-1.29.0-private-internals/trials.sh	788	793de05898ec750d5b2e2775c7ea9ea737c1c46eb055966e2783157d57ab7858	copied from scratchpad ac14/trials.sh
+sdk-1.29.0-private-internals/trials_base.log	838	887f606ad2ecc6bce9afc3608e0560f40cd9063fb9c0c75fc5ead824fea66840	copied from scratchpad ac14/trials_base.log
+sdk-1.29.0-private-internals/trials_bounded.log	838	d55560fb45c49a2445cbd0180800290ba8127f773690960d83c769b8eb855717	copied from scratchpad ac14/trials_bounded.log
