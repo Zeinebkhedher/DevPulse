@@ -73,9 +73,9 @@ It also covers the historical figures under both readings.
 ## Provenance
 
 - **Runs** (host clock, UTC): historical 2026-12-15 18:23–18:59, public-API 19:25–20:00. The two historical stacks ran in parallel; the public-API stack ran afterwards, alone.
-- **Copied unchanged** from a temporary working directory. The "scratchpad" paths in the `origin` column of `MANIFEST.tsv` name that directory. Every file was verified by SHA-256 against its source.
+- **Copied unchanged** from a temporary working directory: the 32 entries whose `MANIFEST.tsv` origin is 'copied from scratchpad' (the name of that directory). Each was verified by SHA-256 against its source. The manifest gives the origin of the other entries: environment snapshots captured after the runs, container logs extracted after the run, and this README.
 - **`README.md` (this file)** is documentation, not evidence. It was revised after archiving to prepare the repository for publication. Its `MANIFEST.tsv` entry records the hash of the original version, so this file no longer matches that entry. The original version is kept in the Git history. Every other manifest entry still applies.
-- `config_hashes_before.txt` holds the configuration hashes taken before the public-API run. They were re-checked after the run and matched (the re-check is not archived; see below).
+- `config_hashes_before.txt` holds the configuration hashes taken before the public-API run. They were re-checked after the run and matched. The output of that re-check isn't archived, but the check can be repeated: `shasum -a 256 -c config_hashes_before.txt` in this folder compares them with the archived files, whose `MANIFEST.tsv` hashes match.
 - **Extracted afterwards:** `sdk-1.29.0-private-internals/container_logs/` was taken with `docker logs --timestamps` from the stopped `ac14_base-*` and `ac14_bounded-*` containers, without starting or changing them. Each container ran the image its tag still points to. The `app.py` inside every image is byte-identical to the `gen/app.py` here.
 - `review_readings.py` is **duplicated on purpose** (identical bytes in both folders), so each experiment folder is self-contained.
 
@@ -89,13 +89,12 @@ It also covers the historical figures under both readings.
 
 ## Not archived
 
-- **Capture procedure.** The commands that exported the Prometheus samples into `raw_samples_*.json` are not archived. Neither are the commands that captured the public-API run's `collector.log` and `svc_*.log` files. The archived files are the record of the data, but those export steps can't be repeated exactly from this archive. The `container_logs/` extraction described above is the only capture step that is recorded.
+- **Capture procedure.** The commands that exported the Prometheus samples into `raw_samples_*.json` are not archived. Neither are the commands that captured the public-API run's `collector.log` and `svc_*.log` files. The archived files are the record of the data, but those export steps can't be repeated exactly from this archive. `MANIFEST.tsv` records how the `container_logs/` files and the environment snapshots were obtained.
 - **Checks that were only printed to the terminal:**
-  - the post-run re-check of `config_hashes_before.txt`
   - the static check that `gen/app.py` uses no private SDK names
   - the pip `RECORD` hash check of the installed SDK files
   - the effective exporter settings
   - a one-restart smoke test (not counted as a trial)
 
-  All of these checks except the configuration-hash re-check can be repeated against the images while those exist.
+  They can be repeated against the images while those exist.
 - **Lost runs:** an interrupted first run on 2026-12-14 and an earlier 30-minute sampling experiment, both lost when the temporary directory was cleared. Section 5 cites neither.
