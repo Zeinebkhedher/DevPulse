@@ -23,9 +23,25 @@ The planned v1 scope, as defined in the requirements:
 | 4: Functional requirements | [`docs/requirements/04-functional-requirements.md`](docs/requirements/04-functional-requirements.md) | v6 | **Frozen** |
 | 5: Non-functional requirements | [`docs/requirements/05-non-functional-requirements.md`](docs/requirements/05-non-functional-requirements.md) | v11 | **DRAFT, not approved** |
 
-- Section 4 is frozen. Its raw-byte SHA-256 is recorded in Section 5 (§5.0.6) and checked by the Section 5 validator.
-- Section 5 is under review. It records one open item: decision D58 is proposed and not satisfied by the current experimental evidence (see NFR-062).
-- Later sections and the implementation have not started.
+- **Section 4 v6 is frozen.** The document's internal status line still reads "DRAFT v6, awaiting final validation". Its v6 content was later frozen, and its raw-byte SHA-256 is recorded in Section 5 (§5.0.6). The Section 5 validator checks that hash and fails on any byte change. The hash was recorded after the freeze, not at the moment of approval (see §5.0.6).
+- **Section 5 v11 is a DRAFT and has not been approved.** It records one open item: decision D58 is proposed and not satisfied by the current experimental evidence (see NFR-062).
+- **D60** is a reading of FR-117 AC14 that is used for Section 5 verification. It applies to AC14 only. FR-117 and the rest of Section 4 are unchanged.
+- **Later sections and the implementation have not started.**
+
+### Sections 1–3 are not included
+
+Both documents refer to Sections 1–3 and to decisions D1–D21 from the Decision Register. **That material is not part of this public repository and is not available here.** The references are kept as written, because Sections 4 and 5 are recorded as they were reviewed. Section 4 lists D22–D34, and Section 5 lists D35 onwards.
+
+## Experiment evidence
+
+[`docs/requirements/evidence/nfr-062-ac14-restart/`](docs/requirements/evidence/nfr-062-ac14-restart/) archives the Collector-restart experiments cited by NFR-062 and D58. It contains:
+
+- the raw Prometheus samples and trial logs
+- the evaluation scripts
+- the stand-in service code, plus the Compose, Collector and Prometheus configurations
+- container logs, environment snapshots, and a SHA-256 manifest
+
+The published evaluation figures can be reproduced offline with Python 3. Its [README](docs/requirements/evidence/nfr-062-ac14-restart/README.md) describes the results, how to reproduce them, their provenance and their limitations. These are throwaway experiments with stand-in services, not DevPulse code.
 
 ## Validating the requirements
 
@@ -43,3 +59,7 @@ python3 docs/requirements/tools/validate_nfr.py
 Exit code `0` means every check passed.
 
 **Passing validators do not mean that Section 5 is approved.** The validators check structure, consistency and traceability. They can't judge whether the requirements are correct or complete. Section 5 is approved only by an explicit review decision, recorded in the document's status line.
+
+## License
+
+DevPulse is licensed under the [Apache License 2.0](LICENSE) (SPDX: `Apache-2.0`). See also [`NOTICE`](NOTICE).

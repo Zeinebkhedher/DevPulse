@@ -35,7 +35,7 @@ The acceptance reading used for D58 is **D60 (Option B)**: at most **one** non-`
 
 ## Reproducing the evaluation offline
 
-Python 3 with the standard library is enough. Docker and Prometheus are not needed. Run from the repository root:
+Every figure reported above can be reproduced offline from the archived raw samples, without rerunning the trials. Python 3 with the standard library is enough. Docker and Prometheus are not needed. Run from the repository root:
 
 ```sh
 cd docs/requirements/evidence/nfr-062-ac14-restart/public-api-sdk-1.46.1
@@ -49,9 +49,17 @@ python3 -I review_readings.py raw_samples_bounded.json   # patched internals: re
 
 Reading A means at most 2 non-`healthy` steps; reading B (D60) means at most 1. Scripts must be run from their own folder: they load `ac14_eval.py` from the current directory.
 
-### Reproducible from the raw samples (offline)
+**Platform note:** `review_readings.py` opens `/dev/null`, which exists on macOS and Linux. On Windows, run it under WSL or a similar POSIX environment. `ac14_eval2.py` has no such reference.
 
-Everything reported above for the public-API run: pass/fail per trial, non-`healthy` step counts at all 15 alignments, recovery times, first post-restart H2 sample time, the 768 outage steps with 0 false `healthy`, and 0 relapses. Also the historical figures under both readings.
+**What this covers.** For the public-API run:
+- pass/fail per trial
+- non-`healthy` step counts at all 15 alignments
+- recovery times
+- the first post-restart H2 sample time
+- the 768 outage steps with 0 false `healthy`
+- 0 relapses
+
+It also covers the historical figures under both readings.
 
 `raw_samples_*.json` holds the raw Prometheus samples of the four FR-117 health signals (H1–H4) over the whole run, plus the trial log. The FR-117 rule core is `ac14_eval.py`. `ac14_eval2.py` and `review_readings.py` execute its rules unchanged, so offline and live evaluations apply identical rules.
 
@@ -60,12 +68,14 @@ Everything reported above for the public-API run: pass/fail per trial, non-`heal
 - `ac14_eval.py`, `per_alignment.py`, `ac14_detail.py` and `ac14_margin.py` query a running Prometheus (`<prometheus_url> <trials log>`). They were run against the experiment stacks, which are now stopped.
 - Prometheus ran with `--storage.tsdb.retention.time=2d`, so the live data will be discarded if those containers are ever started again after that period. The JSON files are the durable record.
 - Re-running the trials (`docker compose -f <compose file> build`, then `./trials.sh <variant>`) produces **new** samples, not the same ones. These are real-time experiments with random offsets.
+- **Do not rerun the trials inside the committed evidence folders.** `trials.sh` empties its trial log (`trials_<variant>.log`) in its own folder before writing to it, so a rerun there overwrites the archived log. Copy the experiment folder to a separate working directory outside the repository, and run it there.
 
 ## Provenance
 
 - **Runs** (host clock, UTC): historical 2026-12-15 18:23–18:59, public-API 19:25–20:00. The two historical stacks ran in parallel; the public-API stack ran afterwards, alone.
-- **Copied unchanged** from the session's scratchpad. Every file was verified by SHA-256 against its source (see `MANIFEST.tsv`).
-- `config_hashes_before.txt` holds the configuration hashes taken before the public-API run. They were re-checked after the run and matched, but that re-check was printed in the session and is not stored as a file.
+- **Copied unchanged** from a temporary working directory. The "scratchpad" paths in the `origin` column of `MANIFEST.tsv` name that directory. Every file was verified by SHA-256 against its source.
+- **`README.md` (this file)** is documentation, not evidence. It was revised after archiving to prepare the repository for publication. Its `MANIFEST.tsv` entry records the hash of the original version, so this file no longer matches that entry. The original version is kept in the Git history. Every other manifest entry still applies.
+- `config_hashes_before.txt` holds the configuration hashes taken before the public-API run. They were re-checked after the run and matched (the re-check is not archived; see below).
 - **Extracted afterwards:** `sdk-1.29.0-private-internals/container_logs/` was taken with `docker logs --timestamps` from the stopped `ac14_base-*` and `ac14_bounded-*` containers, without starting or changing them. Each container ran the image its tag still points to. The `app.py` inside every image is byte-identical to the `gen/app.py` here.
 - `review_readings.py` is **duplicated on purpose** (identical bytes in both folders), so each experiment folder is self-contained.
 
@@ -76,5 +86,16 @@ Everything reported above for the public-API run: pass/fail per trial, non-`heal
 - Single host: macOS on arm64, Docker Desktop (linux/arm64). Timing results depend on host load and Collector start-up time.
 - Stand-in services export **metrics only**, in Python. Real DevPulse services also export traces and logs and may behave differently.
 - Service logs record failed exports, not successful ones. Post-restart export times are therefore inferred from the last failure times and the SDK's export loop.
-- Some checks were printed in the session only and are **not** archived as files: the static check that `gen/app.py` uses no private SDK names, the pip `RECORD` hash check of the installed SDK files, the effective exporter settings, and a one-restart smoke test (not counted as a trial). They can be repeated against the images while those exist.
-- Not archived because they no longer exist: an interrupted first run on 2026-12-14 and an earlier 30-minute sampling experiment, both lost when the temporary directory was cleared. Section 5 cites neither.
+
+## Not archived
+
+- **Capture procedure.** The commands that exported the Prometheus samples into `raw_samples_*.json` are not archived. Neither are the commands that captured the public-API run's `collector.log` and `svc_*.log` files. The archived files are the record of the data, but those export steps can't be repeated exactly from this archive. The `container_logs/` extraction described above is the only capture step that is recorded.
+- **Checks that were only printed to the terminal:**
+  - the post-run re-check of `config_hashes_before.txt`
+  - the static check that `gen/app.py` uses no private SDK names
+  - the pip `RECORD` hash check of the installed SDK files
+  - the effective exporter settings
+  - a one-restart smoke test (not counted as a trial)
+
+  All of these checks except the configuration-hash re-check can be repeated against the images while those exist.
+- **Lost runs:** an interrupted first run on 2026-12-14 and an earlier 30-minute sampling experiment, both lost when the temporary directory was cleared. Section 5 cites neither.

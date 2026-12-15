@@ -1,0 +1,20 @@
+DevPulse
+Copyright 2026 Zeineb Kheder
+
+This product is licensed under the Apache License, Version 2.0.
+See the LICENSE file for the full license text.
+
+All files in this repository were written for the DevPulse project.
+The experiment evidence under docs/requirements/evidence/ also contains
+logs and environment snapshots produced while running third-party
+software. These records are kept unchanged as evidence.
+
+Third-party software referenced by this repository is not included in it.
+This covers the container images and Python packages named in the
+experiment files, for example the OpenTelemetry Collector, Prometheus,
+the OpenTelemetry Python SDK and grpcio. Each is installed separately and
+is distributed under its own license.
+
+No dependency license audit has been performed yet. NFR-059 requires an
+automated license report in CI. It will be added together with the
+implementation.
