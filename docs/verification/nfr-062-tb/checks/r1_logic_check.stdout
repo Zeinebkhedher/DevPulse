@@ -1,0 +1,6 @@
+K1 preimage-form exclusion holds for every clock (tautology): True
+K2 counterexample (h constant on preimage; window empty by reading; sample in real interval): (True, [], [25000])
+K3 constancy on I => real-interval samples subset of window samples: True
+K4 constancy on I + exclusion => equality: True
+K5 exclusion is not implied by constancy on I (example trial, sample): (9, [412315])
+K6 empty-window non-healthy preserved on subsets: True | presence-based counterexample (H1 with a 0 dropped -> R6): True
