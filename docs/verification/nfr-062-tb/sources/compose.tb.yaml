@@ -1,0 +1,23 @@
+name: tbq35
+# TB stack. Same images as E0 (e0q35) and the archived public-API run; same collector.yaml / prometheus.yml bytes as the
+# archive (SHA-256 70923a94... / e247dbae...). Differences from E0, all for measurement only:
+#   - collector publishes 127.0.0.1:14317 -> 4317 for the host-side probe
+#   - prometheus publishes 127.0.0.1:19095 -> 9090 for post-run verification queries
+# Revision 2: the in-network probe (probevm) of the pilot is removed, so the host probe is the only probe client.
+services:
+  prometheus:
+    image: prom/prometheus:v3.4.0
+    pull_policy: never
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--web.enable-otlp-receiver", "--storage.tsdb.retention.time=2d"]
+    volumes: ["./config/prometheus.yml:/etc/prometheus/prometheus.yml:ro"]
+    ports: ["127.0.0.1:19095:9090"]
+  collector:
+    image: otel/opentelemetry-collector:0.128.0
+    pull_policy: never
+    command: ["--config=/etc/otelcol/config.yaml"]
+    volumes: ["./config/collector.yaml:/etc/otelcol/config.yaml:ro"]
+    ports: ["127.0.0.1:14317:4317"]
+    depends_on: [prometheus]
+  order:     {image: "ac14_pub-order:latest",     pull_policy: never, environment: {SVC: order},     depends_on: [collector]}
+  payment:   {image: "ac14_pub-payment:latest",   pull_policy: never, environment: {SVC: payment},   depends_on: [collector]}
+  inventory: {image: "ac14_pub-inventory:latest", pull_policy: never, environment: {SVC: inventory}, depends_on: [collector]}

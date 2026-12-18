@@ -1,0 +1,5 @@
+Collector image otel/opentelemetry-collector:0.128.0 (image ID sha256:580cc87f5ea6c9e3969c37f3c5394b7a8385abb8189df0ddc63b9575a00f52fc)
+read with `docker save` only (no container created). Binary otelcol sha256 below. Go buildinfo: go1.24.4, vcs.revision b0d9e8d7e498b639eb4de16023a44871542230c1, vcs.modified=false.
+Module zips from proxy.golang.org; computed Go dirhash h1 == buildinfo h1 for otlpreceiver, service, zap, configgrpc (all v0.128.0 / zap v1.27.0).
+Go stdlib time/format.go: github.com/golang/go tag go1.24.4 (not hash-linked to binary).
+moby daemon/logger/copier.go: github.com/moby/moby tag docker-v29.6.1 (not hash-linked to running dockerd).

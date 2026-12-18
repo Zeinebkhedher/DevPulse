@@ -1,0 +1,70 @@
+== L6 input representation
+public-API: 515 sample values; (ts, value) JSON types [('Decimal', 'str')]; all ts on 1 ms grid: True; non-integer values: 0; log embedded equals trials log file: True
+base: 469 sample values; (ts, value) JSON types [('Decimal', 'str')]; all ts on 1 ms grid: True; non-integer values: 0; log embedded equals trials log file: True
+bounded: 499 sample values; (ts, value) JSON types [('Decimal', 'str')]; all ts on 1 ms grid: True; non-integer values: 0; log embedded equals trials log file: True
+
+== per-restart quantities (exact; seconds)
+-- public-API: UP=1797362704 END=1797364836; first 'Starting otelcol...' c=1797362703.991 -> V-W lower endpoint c_start,0 - (UP+1) = -1.009
+  restart  1: c_done-T -30.168 | A3 -0.168 | A1 0.144709252 (d binds) | A2 0.222278169 (d binds) | T-S-27 to nearest integer 0.314 | nxt-T 76.103 | S-anchored breakpoints in VM-3 range +-1 ms: 1
+  restart  2: c_done-T -45.156 | A3 -0.156 | A1 0.112 (c+1ms binds) | A2 0.185104211 (d binds) | T-S-27 to nearest integer 0.269 | nxt-T 75.886 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  3: c_done-T -60.163 | A3 -0.163 | A1 0.110 (c+1ms binds) | A2 0.185852594 (d binds) | T-S-27 to nearest integer 0.273 | nxt-T 78.307 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  4: c_done-T -75.179 | A3 -0.179 | A1 0.142567338 (d binds) | A2 0.187863929 (d binds) | T-S-27 to nearest integer 0.323 | nxt-T 84.334 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  5: c_done-T -90.171 | A3 -0.171 | A1 0.146 (c+1ms binds) | A2 0.264462301 (d binds) | T-S-27 to nearest integer 0.319 | nxt-T 75.471 | S-anchored breakpoints in VM-3 range +-1 ms: 10
+  restart  6: c_done-T -105.178 | A3 -0.178 | A1 0.111 (c+1ms binds) | A2 0.244422551 (d binds) | T-S-27 to nearest integer 0.290 | nxt-T 79.343 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  7: c_done-T -120.165 | A3 -0.165 | A1 0.112561546 (d binds) | A2 0.199449171 (d binds) | T-S-27 to nearest integer 0.279 | nxt-T 84.196 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  8: c_done-T -135.165 | A3 -0.165 | A1 0.143 (c+1ms binds) | A2 0.245489426 (d binds) | T-S-27 to nearest integer 0.309 | nxt-T 83.171 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  9: c_done-T -150.162 | A3 -0.162 | A1 0.102 (c+1ms binds) | A2 0.230539339 (d binds) | T-S-27 to nearest integer 0.265 | nxt-T 79.279 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart 10: c_done-T -60.142 | A3 -0.142 | A1 0.105554334 (d binds) | A2 0.209259334 (d binds) | T-S-27 to nearest integer 0.249 | nxt-T 84.541 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart 11: c_done-T -90.170 | A3 -0.170 | A1 0.112660804 (d binds) | A2 0.264662555 (d binds) | T-S-27 to nearest integer 0.284 | nxt-T 81.501 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart 12: c_done-T -120.151 | A3 -0.151 | A1 0.109 (c+1ms binds) | A2 0.244 (c+1ms binds) | T-S-27 to nearest integer 0.261 | nxt-T 75.189 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  V-W upper endpoint min_i min(A1_i, A2_i) = 0.102 (restart 9, A1, c+1ms binds); band [-1.009, 0.102]; ambiguous matches: none
+    V-W: restart 1: 1 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 2: 6 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 3: 7 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 4: 9 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 5: 10 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 6: 11 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 7: 13 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 8: 14 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 9: 15 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 10: 7 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 11: 10 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 12: 13 S-anchored breakpoints within the band +-0.5 ms
+    V-W: last restart END - T = 75.189 (END truncated: real loop end in [END, END+1))
+-- base: UP=1797359044 END=1797361180; first 'Starting otelcol...' c=1797359044.815 -> V-W lower endpoint c_start,0 - (UP+1) = -0.185
+  restart  1: c_done-T -30.144 | A3 -0.144 | A1 0.099 (c+1ms binds) | A2 0.214622709 (d binds) | T-S-27 to nearest integer 0.245 | nxt-T 80.017 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  2: c_done-T -45.157 | A3 -0.157 | A1 0.113652802 (d binds) | A2 0.217917586 (d binds) | T-S-27 to nearest integer 0.271 | nxt-T 83.746 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  3: c_done-T -60.176 | A3 -0.176 | A1 0.125 (c+1ms binds) | A2 0.271289958 (d binds) | T-S-27 to nearest integer 0.303 | nxt-T 84.864 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  4: c_done-T -75.149 | A3 -0.149 | A1 0.077914845 (d binds) | A2 0.172750588 (d binds) | T-S-27 to nearest integer 0.227 | nxt-T 77.727 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  5: c_done-T -90.095 | A3 -0.095 | A1 0.084 (c+1ms binds) | A2 0.164343597 (d binds) | T-S-27 to nearest integer 0.180 | nxt-T 83.127 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  6: c_done-T -105.139 | A3 -0.139 | A1 0.064360427 (d binds) | A2 0.153191336 (d binds) | T-S-27 to nearest integer 0.204 | nxt-T 83.069 | S-anchored breakpoints in VM-3 range +-1 ms: 12
+  restart  7: c_done-T -120.140 | A3 -0.140 | A1 0.120404958 (d binds) | A2 0.219468125 (d binds) | T-S-27 to nearest integer 0.261 | nxt-T 77.517 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  8: c_done-T -135.143 | A3 -0.143 | A1 0.068513300 (d binds) | A2 0.159329709 (d binds) | T-S-27 to nearest integer 0.212 | nxt-T 82.341 | S-anchored breakpoints in VM-3 range +-1 ms: 14
+  restart  9: c_done-T -150.126 | A3 -0.126 | A1 0.072549387 (d binds) | A2 0.177761304 (d binds) | T-S-27 to nearest integer 0.199 | nxt-T 81.133 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart 10: c_done-T -60.134 | A3 -0.134 | A1 0.072928466 (d binds) | A2 0.139225424 (d binds) | T-S-27 to nearest integer 0.207 | nxt-T 76.700 | S-anchored breakpoints in VM-3 range +-1 ms: 7
+  restart 11: c_done-T -90.146 | A3 -0.146 | A1 0.075842751 (d binds) | A2 0.148350668 (d binds) | T-S-27 to nearest integer 0.222 | nxt-T 75.880 | S-anchored breakpoints in VM-3 range +-1 ms: 10
+  restart 12: c_done-T -120.163 | A3 -0.163 | A1 0.130 (c+1ms binds) | A2 0.210401593 (d binds) | T-S-27 to nearest integer 0.294 | nxt-T 74.281 (< 75; to nearest integer 0.281) | S-anchored breakpoints in VM-3 range +-1 ms: 13
+  V-W upper endpoint min_i min(A1_i, A2_i) = 0.064360427 (restart 6, A1, d binds); band [-0.185, 0.064360427]; ambiguous matches: none
+    V-W: restart 6: 12 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 8: 14 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 10: 7 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 12: 13 S-anchored breakpoints within the band +-0.5 ms
+    V-W: last restart END - T = 74.281 (END truncated: real loop end in [END, END+1))
+-- bounded: UP=1797359044 END=1797361186; first 'Starting otelcol...' c=1797359044.814 -> V-W lower endpoint c_start,0 - (UP+1) = -0.186
+  restart  1: c_done-T -30.142 | A3 -0.142 | A1 0.079482544 (d binds) | A2 0.140479086 (d binds) | T-S-27 to nearest integer 0.226 | nxt-T 79.945 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  2: c_done-T -45.146 | A3 -0.146 | A1 0.062761679 (d binds) | A2 0.152565088 (d binds) | T-S-27 to nearest integer 0.209 | nxt-T 81.569 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  3: c_done-T -60.150 | A3 -0.150 | A1 0.068299167 (d binds) | A2 0.153071751 (d binds) | T-S-27 to nearest integer 0.219 | nxt-T 78.006 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  4: c_done-T -75.170 | A3 -0.170 | A1 0.124 (c+1ms binds) | A2 0.252393211 (d binds) | T-S-27 to nearest integer 0.295 | nxt-T 79.737 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  5: c_done-T -90.122 | A3 -0.122 | A1 0.136661970 (d binds) | A2 0.251535595 (d binds) | T-S-27 to nearest integer 0.261 | nxt-T 76.121 | S-anchored breakpoints in VM-3 range +-1 ms: 3
+  restart  6: c_done-T -105.163 | A3 -0.163 | A1 0.135518255 (d binds) | A2 0.255 (c+1ms binds) | T-S-27 to nearest integer 0.300 | nxt-T 80.539 | S-anchored breakpoints in VM-3 range +-1 ms: 7
+  restart  7: c_done-T -120.174 | A3 -0.174 | A1 0.167979800 (d binds) | A2 0.283295258 (d binds) | T-S-27 to nearest integer 0.342 | nxt-T 78.051 | S-anchored breakpoints in VM-3 range +-1 ms: 13
+  restart  8: c_done-T -135.163 | A3 -0.163 | A1 0.116 (c+1ms binds) | A2 0.218707885 (d binds) | T-S-27 to nearest integer 0.280 | nxt-T 82.542 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart  9: c_done-T -150.154 | A3 -0.154 | A1 0.102652715 (d binds) | A2 0.284267965 (d binds) | T-S-27 to nearest integer 0.257 | nxt-T 81.502 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart 10: c_done-T -60.177 | A3 -0.177 | A1 0.118700961 (d binds) | A2 0.258 (c+1ms binds) | T-S-27 to nearest integer 0.296 | nxt-T 85.232 | S-anchored breakpoints in VM-3 range +-1 ms: 7
+  restart 11: c_done-T -90.168 | A3 -0.168 | A1 0.106 (c+1ms binds) | A2 0.208479792 (d binds) | T-S-27 to nearest integer 0.275 | nxt-T 83.791 | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  restart 12: c_done-T -120.121 | A3 -0.121 | A1 0.069 (c+1ms binds) | A2 0.160251512 (d binds) | T-S-27 to nearest integer 0.190 | nxt-T 74.700 (< 75; to nearest integer 0.300) | S-anchored breakpoints in VM-3 range +-1 ms: 0
+  V-W upper endpoint min_i min(A1_i, A2_i) = 0.062761679 (restart 2, A1, d binds); band [-0.186, 0.062761679]; ambiguous matches: none
+    V-W: restart 6: 12 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 7: 13 S-anchored breakpoints within the band +-0.5 ms
+    V-W: restart 10: 7 S-anchored breakpoints within the band +-0.5 ms
+    V-W: last restart END - T = 74.700 (END truncated: real loop end in [END, END+1))
