@@ -1,5 +1,5 @@
 path	sha256	bytes	class	source	source_sha256	transformation
-M1_ANALYSIS_REPORT.md	e3d3883c856f8149b0cf1f12343536885f83e63e26a2270d146b28e21ca401ef	23116	N	written in M1	-	none
+M1_ANALYSIS_REPORT.md	524ce8fecaa62cf22d5152fe18d953bb59a3baffbf3325a608f6642c6f93dbbb	25873	N	written in M1	-	none
 README.md	7b22173a185ac4b7a64445c0d071b6d1ce1151f0545395504ba48837b0880125	3846	N	written in M1	-	none
 chain_tokenized/aggregate.py	fbaaffe632ffc0889c3c267df1ac4746d278b3a60bcecb5d3171a10ade06624b	2471	K-T	transcript T1 L218 (Write, never edited; 2545 bytes; no historical hash; v5 dependency omitted from the rev5.4 register)	9beba66bb586c3214f857145001f2114efe02f6d7ca106ff2a409c65cb15f96e	path tokens only: 2 x @SCRATCHPAD@, 0 x @EVIDENCE@/
 chain_tokenized/audit_exact_v6.py	fd26dd40284fc9d18e0c23168411f71b0895bf629148200ed9e2b0b758f214d1	6853	K-R✓	TB_rev5_4_review_2026-12-18 recovery/replay_root/audit_exact_v6.py	0bc6f3316fb81f28c1fd65ae7bf6ea917a00f86f818475a27be832ce05ed4959	path tokens only: 3 x @SCRATCHPAD@, 1 x @EVIDENCE@/

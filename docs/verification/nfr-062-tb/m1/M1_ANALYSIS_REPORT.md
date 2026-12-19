@@ -13,7 +13,7 @@ Date: 2026-12-18. Branch: `analysis/tb-m1-offline`, from `main` at `db9121a3a7ae
 
 | Item | Conclusion |
 |---|---|
-| **A1** (rev5.5 §14; S/T rounding, §7.6 R3) | **No reported verdict, count or value set changes in AC, VM-3 or VW.** The T-anchored witness statement of v8b (d) was not re-evaluated on the widened VW range (§8 item 8). This is conditional on the stated bound η < 0.5 ms (§4.1) and on the protocol's existing model assumptions. VM-3 and VW: no evaluated pair changes at all. AC: count-only changes; no outcome outside the reported value sets; D60 flips only at two S-anchored transitions (public-API restart 2 at −123.486 s, base restart 2 at −132.524 s), each displaced by at most 1 ms + 2η. |
+| **A1** (rev5.5 §14; S/T rounding, §7.6 R3) | **No rev5.5-reported conclusions change, and no per-range outcome value set changes occur in AC, VM-3 or VW.** The per-range value sets are those of the historical evaluation (v6). The T-anchored witness statement of v8b (d) was not re-evaluated on the widened VW range (§8 item 8). This is conditional on the stated bound η < 0.5 ms (§4.1) and on the protocol's existing model assumptions. VM-3 and VW: no evaluated pair changes at all. AC: at a fixed θ close to an S-anchored boundary, the outcome can change (pointwise changes, §4.5). 28,734 of 160,836 evaluated pairs change, all of them in the outage-healthy count. Of those, 96 also change the limit-2 verdict, at 16 S-anchored limit-2 transitions, and 12 of the 96 also change D60, at two S-anchored D60 transitions (public-API restart 2 at −123.486 s, base restart 2 at −132.524 s). These verdict changes shift existing transition boundaries by at most 1 ms + 2η. Neither the pointwise limit-2 changes nor the D60 changes introduce any new outcome into the reported value sets. |
 | **A2** (rev5.5 §14; END truncation, §7.6 N1) | **Count changes only; no D60 verdict changes.** Only restart 12 of base and bounded, only in AC, only `worst` (+1) and `relapse` (+1). D60 and the limit-2 verdict are unchanged at every representative. VM-3 and VW: nothing changes. |
 | **B12** (rev5.5 §12 (b) and (c)) | **Reproduced.** The audit chain v5 → v8c was regenerated offline from the committed evidence, using reconstructed scripts (R✓/R?) and two transcript-recovered scripts (K-T). All 10 outputs with a historical reference hash match it byte for byte. All 10 reference hashes were recorded in T1, and seven are also published in rev5.5 §7.4. The 46 checked rev5.5 claims hold against the regenerated outputs. The §5 simulation counts are reproduced by rerunning the reconstructed [R?] seeded simulation, which reads no evidence. Its stdout is byte-identical to the T1 quotation; this validates the script's behaviour, not the simulation model. The identified transcript-only material (§7) remains outside independent reproduction. |
 
@@ -99,13 +99,18 @@ Passes:
 | VW (widened range) | 230 | 304 | 0 / 0 | 0 | 0 |
 | **Total** | **67,545** | **93,291** | | | |
 
-The two transitions that move (AC only):
+**Nature of the AC changes.** There are three distinct levels:
+- **Pointwise changes at a fixed θ.** At a fixed θ within 1 ms + 2η of an S-anchored boundary, the rounding can change the outcome at that θ. 28,734 of the 160,836 evaluated pairs change. All of them change the outage-healthy count, and 28,638 change only that count. 96 pairs also change the limit-2 verdict, 6 at each of 16 S-anchored limit-2 transitions (15 distinct; public-API restart 12 appears under both END cases): base 1, 2, 3, 5, 7; bounded 2, 3, 7; public-API 1, 2, 3, 6, 7, 8, 12. rev5.5 reports no limit-2 verdict. 12 of those 96 pairs also change D60, at two transitions. This field breakdown is derived from `results/a1a2/m1_a1_coverage.json.gz` and is not in the summary tables.
+- **Shifts in existing transition boundaries.** Each limit-2 or D60 change lies right at an existing transition, with the same six-pair pattern. It moves that transition by up to 1 ms + 2η and creates no new verdict: both outcomes were already reported for each of these restarts.
+- **Unchanged conclusions and per-range value sets.** No pointwise change, including the limit-2 and D60 changes, introduces a new outcome into the reported value set of its range (`a1_pairs.tsv`, column `values_new_vs_reported`, 0 in all 117 rows). Apart from the §7.7 qualification for base restart 2 described below, no rev5.5 conclusion depends on the exact position of these transitions. That qualification concerns base restart 2's §7.7 float/decimal point at −132.524 s: its labels remain valid for the recorded inputs, but the true outcome at that θ is not decidable under rounding (below).
+
+The two D60 transitions that move (AC only):
 - **Public-API restart 2**, S-anchored transition FAIL → PASS at θ = −123.486 s. The possible transition zone in θ is (−123.487 − 2η, −123.485 + 2η]. rev5.5 does not state this transition, and no rev5.5 claim depends on it.
 - **Base restart 2**, S-anchored transition FAIL → PASS at θ = −132.524 s, zone (−132.525 − 2η, −132.523 + 2η]. This is the S-anchored point of §7.7. Its float/decimal disagreement (about 10⁻¹⁴ s) is far below this rounding uncertainty, so the recorded inputs cannot decide it. Both labels stay documented and neither is changed.
 
 Every other unperturbed D60 transition (56 of 58, `a1_d60_transitions.tsv`) is unchanged under A1.
 
-**A1 conclusion:** no reported verdict, count or value set changes in AC, VM-3 or VW, conditional on η < 0.5 ms and on the protocol's model assumptions (§8). The T-anchored witness statement of v8b (d) was not re-evaluated on the widened VW range (§8 item 8).
+**A1 conclusion:** No rev5.5-reported conclusions change, and no per-range outcome value set changes occur in AC, VM-3 or VW. This is conditional on η < 0.5 ms and on the protocol's model assumptions (§8). In AC, outcomes at a fixed θ near S-anchored boundaries can change (outage-healthy count; limit-2 verdict at 16 transitions and D60 at 2). These verdict changes are shifts of existing transition boundaries by at most 1 ms + 2η, and no pointwise change, limit-2 and D60 included, introduces a new outcome into the reported value sets. The T-anchored witness statement of v8b (d) was not re-evaluated on the widened VW range (§8 item 8).
 
 ## 5. A2: truncation of END (restart 12)
 
@@ -213,11 +218,12 @@ The §12 (a) items were re-derived on 2026-12-18 and printed only. Those that th
 ## 10. Documentation findings for the future revision milestone (not applied; rev5.5 unchanged)
 1. Line 101 and §7.5 M2 state |δ| ≤ 0.5 ms; it should be 0.5 ms + η. §7.6 R3 states |δT − δS| < 1 ms; it should be ≤ 1 ms + 2η.
 2. §7.5 M2, "VW results are not re-verified for δ ≠ 0": VW verdicts, counts and value sets are now verified, with no change (for η < 0.5 ms). The T-anchored witness statement of v8b (d) on the widened range remains unverified. That range adds cells above U in every run: one 1 ms cell for base and bounded (U off the lattice), and one 1 ms cell plus a sliver of width 2η of the next for public-API (U = +0.102 on the lattice) (§8 item 8).
-3. §14 A1 can be marked analysed (no reported verdict, count or value set change; §8 item 8), and §14 A2 analysed (count-only changes in AC).
+3. §14 A1 can be marked analysed (no rev5.5-reported conclusions change, and no per-range outcome value set changes occur; §8 item 8), and §14 A2 analysed (count-only changes in AC).
 4. §12 (b) and (c) and §7.4: the chain is regenerated and hash-matched. The §5 simulation stdout matches the T1 quotation (behaviour of the [R?] script only; no hash was ever recorded). The v5/v6/v7 JSON hashes recorded in T1 should be listed.
 5. The rev5.4 recovery register and §12 (b) omit `aggregate.py`.
 6. The public-API restart 2 AC transition at −123.486 s is not stated. Base restart 2's −132.524 s point lies within the rounding uncertainty.
 7. For base and bounded restart 12, AC counts (`worst`, `relapse`) depend on the END case.
+8. Under S/T rounding, 16 S-anchored AC limit-2 transitions and 2 D60 transitions are located only to within 1 ms + 2η. rev5.5 states none of them, except base restart 2's §7.7 point.
 
 ## 11. Recommended next steps
 1. Review of this folder, and of the M1 pull request once authorized.
