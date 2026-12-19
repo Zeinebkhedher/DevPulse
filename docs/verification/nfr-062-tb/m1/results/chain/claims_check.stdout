@@ -1,0 +1,48 @@
+PASS	§7 AC	public-API: no restart fails at every tested offset	[]
+PASS	§7 AC	public-API 11: single D60 transition PASS->FAIL at -158.826 (passes on [-160,-158.826], fails above)	[['-158.826', ['PASS', 'PASS', 0, 15, 0, 0], ['FAIL', 'FAIL', 0, 15, 0, 1]]]
+PASS	§7 AC	base: 4, 6, 8, 9, 11, 12 fail at every tested offset	[4, 6, 8, 9, 11, 12]
+PASS	§7 AC	bounded: no restart fails at every tested offset	[]
+PASS	§7 AC-T	public-API: no restart has W at every offset	[]
+PASS	§7 AC-T	public-API 11: W for theta in (-112.826, A2] (highest no-witness offset -112.826)	-112.826
+PASS	§7 AC-T	base: restart 9 only	[9]
+PASS	§7 AC-T	bounded: no restart	[]
+PASS	§7 VM-1	public-API: restart 11 has W at every offset	[11]
+PASS	§7 VM-1	base: 3, 4, 6, 8, 9, 10, 11, 12	[3, 4, 6, 8, 9, 10, 11, 12]
+PASS	§7 VM-1	bounded: 10	[10]
+PASS	§7 VM-2	public-API: restart 11 has W at every offset	[11]
+PASS	§7 VM-2	base: 3, 4, 6, 8, 9, 10, 11, 12	[3, 4, 6, 8, 9, 10, 11, 12]
+PASS	§7 VM-2	bounded: 10	[10]
+PASS	§7 VM-3	public-API: 11/12 pass; restart 11 fails at every offset	([11], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12])
+PASS	§7 VM-3	public-API 11: worst 2, within limit 13-14	([2], [13, 14])
+PASS	§7 VM-3	public-API: no outage-healthy steps, no relapses	
+PASS	§7 VM-3	base: 3, 4, 6, 8, 9, 10, 11, 12 fail; 1, 2, 5, 7 pass	([3, 4, 6, 8, 9, 10, 11, 12], [1, 2, 5, 7])
+PASS	§7 VM-3	base: restart 3 worst 3-4; within limit 4 -> 4-5, 9 -> 9-10, 11 -> 7-8	([3, 4], [4, 5], [9, 10], [7, 8])
+PASS	§7 VM-3	bounded: 10 fails at every offset; 2 fails for theta <= +0.106 and passes above it (band to +0.153)	([10], [['0.106', ['FAIL', 'PASS', 2, 14, 0, 0], ['PASS', 'PASS', 1, 15, 0, 0]]], [-0.146, 0.152565088])
+PASS	§7 VM-3	bounded: every other restart passes	[1, 3, 4, 5, 6, 7, 8, 9, 11, 12]
+PASS	§7 VW	public-API band [-1.009, +0.102]: 11/12; restart 11 fails (worst 2, within limit 12-13)	([-1.009, 0.102], [11], [12, 13])
+PASS	§7 VW	base band [-0.185, +0.064360427]: same 8 fail; restart 11 within limit 7-8	([-0.185, 0.064360427], [3, 4, 6, 8, 9, 10, 11, 12], [7, 8])
+PASS	§7 VW	bounded band [-0.186, +0.062761679]: 2 and 10 fail	([-0.186, 0.062761679], [2, 10])
+PASS	§7 invariant	base restart 9 fails in every scenario (AC, AC-T, VM-1, VM-2, VM-3, VW)	
+PASS	§7 v6 fidelity	v6 cross-check against the full pipeline: 0 mismatches of 12 per run	[0, 0, 0]
+PASS	§7 Method	171,247 breakpoint entries	171247
+PASS	§7 Method	no point value outside its two adjacent intervals; no reported result set changed	[(0, 0), (0, 0), (0, 0)]
+PASS	§7 Method / §7.1	1,123 disagreement entries (float(beta) takes the value of the interval above)	1123
+PASS	§7.1	at every disagreement float(beta) equals the value of the interval above beta	
+PASS	§7.1	1,089 count-only, 34 verdict-changing	(1089, 34)
+PASS	§7.1	verdict-changing: public-API 17 (restarts 1, 4, 7, 12); base 4 (2, 4, 11); bounded 13 (1, 4, 7)	{'pub': (17, [1, 4, 7, 12]), 'base': (4, [2, 4, 11]), 'bounded': (13, [1, 4, 7])}
+PASS	§7.1	320,500 subtractions correctly rounded; 20,664 window edges exact	{'subtractions_checked': 320500, 'not_correctly_rounded': 0, 'reduction_mismatches_off_tie': 0, 'tie_not_even': 0, 'edges_checked': 20664, 'edges_not_exact': 0}
+PASS	§7.1	restart 11, public-API: 64 disagreements, 0 verdict-changing, all AC (OBS), beta -148.547 .. -85.547	(64, 0, [-148.547, -85.547])
+PASS	§7.1	restart 11, base: 31 disagreements; 1 verdict-changing (W, AC-T, beta -143.116); 28 AC incl. -0.123 and -143.116; 1 VM-3 and 1 VW at -0.123	(31, [('W', 'OBS', '-143.116')], 28)
+PASS	§7.1	restart 11, bounded: 0 disagreements	0
+PASS	§7.1	five public-API restart 11 points inside [-90.170, +0.2647]: -89.547 .. -85.547	[-89.547, -88.547, -87.547, -86.547, -85.547]
+PASS	§7.1	v8c: 287 full-pipeline evaluations (theta = 0 once per run + 3 per restart 11 entry), D60 FAIL at every one	(287, True)
+PASS	§7.1	v8c: 278 distinct (run, theta) values: public-API 193, base 85	{'pub': 193, 'base': 85}
+PASS	§7.1	base 11 at beta -143.116: float(beta) = -5035446595865281/2^45; full pipeline FAIL at float(beta) and both adjacent doubles	('-5035446595865281/35184372088832', ['FAIL', 'FAIL', 'FAIL'])
+PASS	§7.1	base 11 at beta -143.116: interval below (-143.117, -143.116], above (-143.116, -142.898]	(['-143.117', '-143.116'], ['-143.116', '-142.898'])
+PASS	§7 Method	public-API 11 float transition: tie at -158.82599985599518; x_f - (T_f + 75) = -158.82599997520447	('-158.82599997520447', [[-2.5, '-158.82600057125092', 'PASS'], [-1.5, '-158.82600033283234', 'PASS'], [-0.5, '-158.82600009441376', 'PASS'], [0.5, '-158.82599985599518', 'FAIL']])
+PASS	§7.3	witness over [-90.170, +0.2647]: 9,617 points; alignment +0 s witnesses at every point; codes R2/R2, R2/R3, R3/R3	(9617, [0], [['R2', 'R2'], ['R2', 'R3'], ['R3', 'R3']])
+PASS	§7.2 / §7.6 R2	v8b (d): T-anchored witness at every evaluated point of each V-W band for public-API 11; base 3, 4, 6, 8, 9, 10, 11, 12; bounded 2, 10	[[11], [3, 4, 6, 8, 9, 10, 11, 12], [2, 10]]
+PASS	§7.6 R2	v8b evaluated the base V-W witness over the exact band [-0.185, 0.064360427]	[-0.185, 0.064360427]
+PASS	§7.3	public-API 11 at theta = 0: steps T and T + 15 code R3; nxt - T = 81.501; loop end T + 75	('R3', 'R3', 81.50099992752075)
+
+46/46 claims hold

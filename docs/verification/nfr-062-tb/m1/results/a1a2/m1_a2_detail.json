@@ -1,0 +1,349 @@
+{
+ "base": {
+  "AC": {
+   "D60_set_counted": [
+    "FAIL"
+   ],
+   "D60_set_not_counted": [
+    "FAIL"
+   ],
+   "affected_extent": [
+    "-160",
+    "-44.276"
+   ],
+   "change_distribution_by_field": {
+    "relapse": {
+     "1": 441
+    },
+    "worst": {
+     "1": 1159
+    }
+   },
+   "n_changed_by_field": {
+    "D60": 0,
+    "limit2": 0,
+    "outage_healthy": 0,
+    "relapse": 441,
+    "within": 0,
+    "worst": 1159
+   },
+   "n_representatives": 2055,
+   "n_representatives_changed": 1600,
+   "range": [
+    "-160",
+    "0.210401593"
+   ],
+   "relapse_max_counted": 46,
+   "relapse_max_not_counted": 45,
+   "worst_set_counted": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "worst_set_not_counted": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  "END_minus_T12": "74.281",
+  "VM-3": {
+   "D60_set_counted": [
+    "FAIL"
+   ],
+   "D60_set_not_counted": [
+    "FAIL"
+   ],
+   "affected_extent": null,
+   "change_distribution_by_field": {},
+   "n_changed_by_field": {
+    "D60": 0,
+    "limit2": 0,
+    "outage_healthy": 0,
+    "relapse": 0,
+    "within": 0,
+    "worst": 0
+   },
+   "n_representatives": 8,
+   "n_representatives_changed": 0,
+   "range": [
+    "-0.163",
+    "0.210401593"
+   ],
+   "relapse_max_counted": 0,
+   "relapse_max_not_counted": 0,
+   "worst_set_counted": [
+    2
+   ],
+   "worst_set_not_counted": [
+    2
+   ]
+  },
+  "VW": {
+   "D60_set_counted": [
+    "FAIL"
+   ],
+   "D60_set_not_counted": [
+    "FAIL"
+   ],
+   "affected_extent": null,
+   "change_distribution_by_field": {},
+   "n_changed_by_field": {
+    "D60": 0,
+    "limit2": 0,
+    "outage_healthy": 0,
+    "relapse": 0,
+    "within": 0,
+    "worst": 0
+   },
+   "n_representatives": 8,
+   "n_representatives_changed": 0,
+   "range": [
+    "-0.185",
+    "0.064360427"
+   ],
+   "relapse_max_counted": 0,
+   "relapse_max_not_counted": 0,
+   "worst_set_counted": [
+    2
+   ],
+   "worst_set_not_counted": [
+    2
+   ]
+  }
+ },
+ "bounded": {
+  "AC": {
+   "D60_set_counted": [
+    "FAIL",
+    "PASS"
+   ],
+   "D60_set_not_counted": [
+    "FAIL",
+    "PASS"
+   ],
+   "affected_extent": [
+    "-160",
+    "-49.762"
+   ],
+   "change_distribution_by_field": {
+    "relapse": {
+     "1": 399
+    },
+    "worst": {
+     "1": 1297
+    }
+   },
+   "n_changed_by_field": {
+    "D60": 0,
+    "limit2": 0,
+    "outage_healthy": 0,
+    "relapse": 399,
+    "within": 0,
+    "worst": 1297
+   },
+   "n_representatives": 2372,
+   "n_representatives_changed": 1696,
+   "range": [
+    "-160",
+    "0.160251512"
+   ],
+   "relapse_max_counted": 46,
+   "relapse_max_not_counted": 45,
+   "worst_set_counted": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "worst_set_not_counted": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "END_minus_T12": "74.700",
+  "VM-3": {
+   "D60_set_counted": [
+    "PASS"
+   ],
+   "D60_set_not_counted": [
+    "PASS"
+   ],
+   "affected_extent": null,
+   "change_distribution_by_field": {},
+   "n_changed_by_field": {
+    "D60": 0,
+    "limit2": 0,
+    "outage_healthy": 0,
+    "relapse": 0,
+    "within": 0,
+    "worst": 0
+   },
+   "n_representatives": 3,
+   "n_representatives_changed": 0,
+   "range": [
+    "-0.121",
+    "0.160251512"
+   ],
+   "relapse_max_counted": 0,
+   "relapse_max_not_counted": 0,
+   "worst_set_counted": [
+    1
+   ],
+   "worst_set_not_counted": [
+    1
+   ]
+  },
+  "VW": {
+   "D60_set_counted": [
+    "PASS"
+   ],
+   "D60_set_not_counted": [
+    "PASS"
+   ],
+   "affected_extent": null,
+   "change_distribution_by_field": {},
+   "n_changed_by_field": {
+    "D60": 0,
+    "limit2": 0,
+    "outage_healthy": 0,
+    "relapse": 0,
+    "within": 0,
+    "worst": 0
+   },
+   "n_representatives": 3,
+   "n_representatives_changed": 0,
+   "range": [
+    "-0.186",
+    "0.062761679"
+   ],
+   "relapse_max_counted": 0,
+   "relapse_max_not_counted": 0,
+   "worst_set_counted": [
+    1
+   ],
+   "worst_set_not_counted": [
+    1
+   ]
+  }
+ },
+ "pub": {
+  "AC": {
+   "D60_set_counted": [
+    "FAIL",
+    "PASS"
+   ],
+   "D60_set_not_counted": [
+    "FAIL",
+    "PASS"
+   ],
+   "affected_extent": null,
+   "change_distribution_by_field": {},
+   "n_changed_by_field": {
+    "D60": 0,
+    "limit2": 0,
+    "outage_healthy": 0,
+    "relapse": 0,
+    "within": 0,
+    "worst": 0
+   },
+   "n_representatives": 1938,
+   "n_representatives_changed": 0,
+   "range": [
+    "-160",
+    "0.244"
+   ],
+   "relapse_max_counted": 46,
+   "relapse_max_not_counted": 46,
+   "worst_set_counted": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "worst_set_not_counted": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "END_minus_T12": "75.189",
+  "VM-3": {
+   "D60_set_counted": [
+    "PASS"
+   ],
+   "D60_set_not_counted": [
+    "PASS"
+   ],
+   "affected_extent": null,
+   "change_distribution_by_field": {},
+   "n_changed_by_field": {
+    "D60": 0,
+    "limit2": 0,
+    "outage_healthy": 0,
+    "relapse": 0,
+    "within": 0,
+    "worst": 0
+   },
+   "n_representatives": 3,
+   "n_representatives_changed": 0,
+   "range": [
+    "-0.151",
+    "0.244"
+   ],
+   "relapse_max_counted": 0,
+   "relapse_max_not_counted": 0,
+   "worst_set_counted": [
+    1
+   ],
+   "worst_set_not_counted": [
+    1
+   ]
+  },
+  "VW": {
+   "D60_set_counted": [
+    "PASS"
+   ],
+   "D60_set_not_counted": [
+    "PASS"
+   ],
+   "affected_extent": null,
+   "change_distribution_by_field": {},
+   "n_changed_by_field": {
+    "D60": 0,
+    "limit2": 0,
+    "outage_healthy": 0,
+    "relapse": 0,
+    "within": 0,
+    "worst": 0
+   },
+   "n_representatives": 15,
+   "n_representatives_changed": 0,
+   "range": [
+    "-1.009",
+    "0.102"
+   ],
+   "relapse_max_counted": 0,
+   "relapse_max_not_counted": 0,
+   "worst_set_counted": [
+    1
+   ],
+   "worst_set_not_counted": [
+    1
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+run	scenario	range	END_minus_T12	representatives	representatives_changed	D60_changed	limit2_changed	worst_changed	within_changed	outage_healthy_changed	relapse_changed	change_distribution	affected_extent	D60_set_not_counted	D60_set_counted	worst_set_not_counted	worst_set_counted	relapse_max_not_counted	relapse_max_counted	FLT_equals_DEC	code_of_step_T+60
+public-API	AC	[-160, 0.244]	75.189	1938	0	0	0	0	0	0	0	{}	-	FAIL,PASS	FAIL,PASS	0,1,2,3,4,5	0,1,2,3,4,5	46	46	yes	R2,R3,R6
+public-API	VM-3	[-0.151, 0.244]	75.189	3	0	0	0	0	0	0	0	{}	-	PASS	PASS	1	1	0	0	yes	R6
+public-API	VW	[-1.009, 0.102]	75.189	15	0	0	0	0	0	0	0	{}	-	PASS	PASS	1	1	0	0	yes	R6
+base	AC	[-160, 0.210401593]	74.281	2055	1600	0	0	1159	0	0	441	{"relapse": {"1": 441}, "worst": {"1": 1159}}	[-160, -44.276]	FAIL	FAIL	0,2,3,4	0,2,3,4,5	45	46	yes	R2,R3,R6
+base	VM-3	[-0.163, 0.210401593]	74.281	8	0	0	0	0	0	0	0	{}	-	FAIL	FAIL	2	2	0	0	yes	R6
+base	VW	[-0.185, 0.064360427]	74.281	8	0	0	0	0	0	0	0	{}	-	FAIL	FAIL	2	2	0	0	yes	R6
+bounded	AC	[-160, 0.160251512]	74.700	2372	1696	0	0	1297	0	0	399	{"relapse": {"1": 399}, "worst": {"1": 1297}}	[-160, -49.762]	FAIL,PASS	FAIL,PASS	0,1,2,3,4	0,1,2,3,4,5	45	46	yes	R2,R3,R6
+bounded	VM-3	[-0.121, 0.160251512]	74.700	3	0	0	0	0	0	0	0	{}	-	PASS	PASS	1	1	0	0	yes	R6
+bounded	VW	[-0.186, 0.062761679]	74.700	3	0	0	0	0	0	0	0	{}	-	PASS	PASS	1	1	0	0	yes	R6

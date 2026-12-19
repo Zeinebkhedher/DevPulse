@@ -1,0 +1,2 @@
+{"model": "V-M", "cases": 200000, "with_negative_step": 106497, "with_positive_step": 106243, "true_offset_outside_bounds": {"F1": 0, "F2": 0, "F2s": 59949, "F0": 49918}}
+{"model": "V-W", "cases": 200000, "with_negative_step": 106561, "with_positive_step": 106411, "true_offset_outside_bounds": {"F1": 49626, "F2": 4, "F2s": 59194, "F0": 113}}
