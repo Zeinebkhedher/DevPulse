@@ -1,0 +1,22 @@
+evcopy: 1 MANIFEST mismatch(es): ['README.md'] (README.md is the documented exception)
+[v5] audit_recheck_v5.py: exit 0, 206 s
+   audit_recheck_v5.json	80547 bytes	47034bc52d38b274ea80177f3a191841fd9dcacddcfc809cd6635443ac37abd4	MATCH	(recorded: 47034bc52d38b274ea80177f3a191841fd9dcacddcfc809cd6635443ac37abd4; transcript L1334 (shasum, 2026-12-17T19:05Z))
+   audit_recheck_v5.stdout	32 bytes	bb41461405159b6251898e62c42691fcf9250487f2321acddd9d274a80ed9e1f	no recorded hash	(recorded: -; never hashed)
+[v6] audit_exact_v6.py: exit 0, 69 s
+   audit_exact_v6.json	473580 bytes	913564fbbca7059a524c4bb928c0e02559c4147c7113b661be30faa3b38d5f1e	MATCH	(recorded: 913564fbbca7059a524c4bb928c0e02559c4147c7113b661be30faa3b38d5f1e; transcript L1520 (shasum after the run))
+   audit_exact_v6.stdout	2061 bytes	62a664b4c621dbaebbaea54642df56024a339514fb98d8bc43b8ea928f0ae061	no recorded hash	(recorded: -; not hashed individually; full text quoted in transcript L1520)
+[v7] audit_exact_v7.py: exit 0, 2 s
+   audit_exact_v7.json	41840 bytes	abbdbed9a01e8d1f9ff091f6b15594ecf3454cbec01e47e708eeda3e65fcdcc5	MATCH	(recorded: abbdbed9a01e8d1f9ff091f6b15594ecf3454cbec01e47e708eeda3e65fcdcc5; transcript L1648 (shasum after the run))
+   audit_exact_v7.stdout	799 bytes	e06838273efde374d04e9b4edb3d1172bb2f164c16a00a56ba09b898e0641fff	no recorded hash	(recorded: -; not hashed individually; full text quoted in transcript L1648)
+[v8] audit_points_v8.py: exit 0, 792 s
+   audit_points_v8.json	184823 bytes	c4d2f928eda5393b0eaa1ec2830a7fde884cae0933b33e51abecb6dfd801453d	MATCH	(recorded: c4d2f928eda5393b0eaa1ec2830a7fde884cae0933b33e51abecb6dfd801453d; rev5.5 §7.4 / rev5.3 UNAVAILABLE.md)
+   audit_points_v8.stdout	1688 bytes	6ef4ca821e67b8ddd681fa6b270d2fdf365a47dde8b6e0ed664b4a9921c897cc	MATCH	(recorded: 6ef4ca821e67b8ddd681fa6b270d2fdf365a47dde8b6e0ed664b4a9921c897cc; rev5.5 §7.4 / rev5.3 UNAVAILABLE.md)
+[v8b] audit_points_v8b.py: exit 0, 2 s
+   audit_points_v8b.json	6485 bytes	3cecaf9b009c511e444d8fcc84d05f344b8c18e4febff5f56c92d315e39b2c69	MATCH	(recorded: 3cecaf9b009c511e444d8fcc84d05f344b8c18e4febff5f56c92d315e39b2c69; rev5.5 §7.4 / rev5.3 UNAVAILABLE.md)
+   audit_points_v8b.stdout	1664 bytes	9d4dd27a5fa19c04b5b4ad6b093e60adf607f023109bb942e0b25efd56263042	MATCH	(recorded: 9d4dd27a5fa19c04b5b4ad6b093e60adf607f023109bb942e0b25efd56263042; rev5.5 §7.4 / rev5.3 UNAVAILABLE.md)
+[vp] v8b_verdict_points_extract.py: exit 0, 0 s
+   audit_points_v8b_verdict_points.txt	3734 bytes	3bdf4f380789e6ab51dd1dd1a3d9b218e2ae40c443307c9dcc23caa5526fa139	MATCH	(recorded: 3bdf4f380789e6ab51dd1dd1a3d9b218e2ae40c443307c9dcc23caa5526fa139; rev5.5 §7.4 / §7.7)
+[v8c] audit_points_v8c.py: exit 0, 11 s
+   audit_points_v8c.json	261929 bytes	1cd9ac23a3f215cae9211b73e6033847206061caa6aa940844b664ea98770524	MATCH	(recorded: 1cd9ac23a3f215cae9211b73e6033847206061caa6aa940844b664ea98770524; rev5.5 §7.4 / rev5.3 UNAVAILABLE.md)
+   audit_points_v8c.stdout	26750 bytes	d95fa45f9728f2c7f1b8471c785e6df60517633db0d9d9ea677b1269fc0eb8f7	MATCH	(recorded: d95fa45f9728f2c7f1b8471c785e6df60517633db0d9d9ea677b1269fc0eb8f7; rev5.5 §7.4 / rev5.3 UNAVAILABLE.md)
+exit 0

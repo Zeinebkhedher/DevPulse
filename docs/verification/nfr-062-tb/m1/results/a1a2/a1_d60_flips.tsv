@@ -1,0 +1,13 @@
+run	restart	scenario	phi_T_cell_top	d_ms	D60_unperturbed	D60_perturbed
+public-API	2	AC	-123.487	+2	FAIL	PASS
+public-API	2	AC	-123.486	+1	FAIL	PASS
+public-API	2	AC	-123.486	+2	FAIL	PASS
+public-API	2	AC	-123.485	-2	PASS	FAIL
+public-API	2	AC	-123.485	-1	PASS	FAIL
+public-API	2	AC	-123.484	-2	PASS	FAIL
+base	2	AC	-132.525	+2	FAIL	PASS
+base	2	AC	-132.524	+1	FAIL	PASS
+base	2	AC	-132.524	+2	FAIL	PASS
+base	2	AC	-132.523	-2	PASS	FAIL
+base	2	AC	-132.523	-1	PASS	FAIL
+base	2	AC	-132.522	-2	PASS	FAIL
