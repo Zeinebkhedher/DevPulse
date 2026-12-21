@@ -1,0 +1,10 @@
+pub OBS: T-anchored failure witness at every offset for restarts []
+pub L: T-anchored failure witness at every offset for restarts [11]
+pub A3: T-anchored failure witness at every offset for restarts [11]
+   pub T11: L -90.170..+0.2647 witness [True] (highest offset without witness None); OBS highest without witness -112.826
+base OBS: T-anchored failure witness at every offset for restarts [9]
+base L: T-anchored failure witness at every offset for restarts [3, 4, 6, 8, 9, 10, 11, 12]
+base A3: T-anchored failure witness at every offset for restarts [3, 4, 6, 8, 9, 10, 11, 12]
+bounded OBS: T-anchored failure witness at every offset for restarts []
+bounded L: T-anchored failure witness at every offset for restarts [10]
+bounded A3: T-anchored failure witness at every offset for restarts [10]

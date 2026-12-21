@@ -1,0 +1,59 @@
+run	restart	scenario	breakpoint_theta	D60_below	D60_above	anchor
+public-API	1	AC	-125.387	FAIL	PASS	unchanged under A1
+public-API	1	AC	-95.383	PASS	FAIL	unchanged under A1
+public-API	1	AC	-5.383	FAIL	PASS	unchanged under A1
+public-API	2	AC	-123.486	FAIL	PASS	S (moves under A1)
+public-API	2	AC	-116.753	PASS	FAIL	unchanged under A1
+public-API	2	AC	-6.756	FAIL	PASS	unchanged under A1
+public-API	3	AC	-142.915	FAIL	PASS	unchanged under A1
+public-API	3	AC	-132.893	PASS	FAIL	unchanged under A1
+public-API	3	AC	-2.888	FAIL	PASS	unchanged under A1
+public-API	4	AC	-156.518	FAIL	PASS	unchanged under A1
+public-API	4	AC	-146.519	PASS	FAIL	unchanged under A1
+public-API	4	AC	-6.521	FAIL	PASS	unchanged under A1
+public-API	5	AC	-1.170	FAIL	PASS	unchanged under A1
+public-API	6	AC	-11.928	FAIL	PASS	unchanged under A1
+public-API	7	AC	-11.550	FAIL	PASS	unchanged under A1
+public-API	8	AC	-11.055	FAIL	PASS	unchanged under A1
+public-API	9	AC	-4.476	FAIL	PASS	unchanged under A1
+public-API	10	AC	-144.004	FAIL	PASS	unchanged under A1
+public-API	10	AC	-134.001	PASS	FAIL	unchanged under A1
+public-API	10	AC	-4.006	FAIL	PASS	unchanged under A1
+public-API	11	AC	-158.826	PASS	FAIL	unchanged under A1
+public-API	12	AC	-10.589	FAIL	PASS	unchanged under A1
+public-API	12	AC | END := T12 + 75	-10.589	FAIL	PASS	unchanged under A1
+base	1	AC	-120.504	FAIL	PASS	unchanged under A1
+base	1	AC	-100.507	PASS	FAIL	unchanged under A1
+base	1	AC	-10.510	FAIL	PASS	unchanged under A1
+base	2	AC	-132.524	FAIL	PASS	S (moves under A1)
+base	2	AC	-115.798	PASS	FAIL	unchanged under A1
+base	2	AC	-5.795	FAIL	PASS	unchanged under A1
+base	3	AC	-149.844	FAIL	PASS	unchanged under A1
+base	3	AC	-129.844	PASS	FAIL	unchanged under A1
+base	5	AC	-7.906	FAIL	PASS	unchanged under A1
+base	7	AC	-9.576	FAIL	PASS	unchanged under A1
+base	10	AC	-136.194	FAIL	PASS	unchanged under A1
+base	10	AC	-126.193	PASS	FAIL	unchanged under A1
+bounded	1	AC	-124.738	FAIL	PASS	unchanged under A1
+bounded	1	AC	-104.740	PASS	FAIL	unchanged under A1
+bounded	1	AC	-4.735	FAIL	PASS	unchanged under A1
+bounded	2	AC	-129.889	FAIL	PASS	unchanged under A1
+bounded	2	AC	-119.894	PASS	FAIL	unchanged under A1
+bounded	2	AC	0.106	FAIL	PASS	unchanged under A1
+bounded	2	VM-3	0.106	FAIL	PASS	unchanged under A1
+bounded	3	AC	-141.682	FAIL	PASS	unchanged under A1
+bounded	3	AC	-131.682	PASS	FAIL	unchanged under A1
+bounded	3	AC	-1.682	FAIL	PASS	unchanged under A1
+bounded	4	AC	-154.983	FAIL	PASS	unchanged under A1
+bounded	4	AC	-144.981	PASS	FAIL	unchanged under A1
+bounded	4	AC	-4.984	FAIL	PASS	unchanged under A1
+bounded	5	AC	-5.042	FAIL	PASS	unchanged under A1
+bounded	6	AC	-6.469	FAIL	PASS	unchanged under A1
+bounded	7	AC	-7.353	FAIL	PASS	unchanged under A1
+bounded	8	AC	-0.688	FAIL	PASS	unchanged under A1
+bounded	9	AC	-3.492	FAIL	PASS	unchanged under A1
+bounded	10	AC	-145.290	FAIL	PASS	unchanged under A1
+bounded	10	AC	-125.288	PASS	FAIL	unchanged under A1
+bounded	11	AC	-0.803	FAIL	PASS	unchanged under A1
+bounded	12	AC	-4.762	FAIL	PASS	unchanged under A1
+bounded	12	AC | END := T12 + 75	-4.762	FAIL	PASS	unchanged under A1

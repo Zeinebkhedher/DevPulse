@@ -1,0 +1,7 @@
+item	public-API	base	bounded
+min_nxt_minus_T_minus_75_s_restarts_1_11	0.471	0.880	1.121
+min_distance_T_minus_S_minus_27_to_integer_s	0.249	0.180	0.190
+END_minus_T12	75.189	74.281	74.700
+VW_band	[-1.009, 0.102]	[-0.185, 0.064360427]	[-0.186, 0.062761679]
+fidelity_DEC_vs_v6_FLT-H_unequal_value_sets	0 of 36	0 of 36	0 of 36
+T_rounding_identity_check	25930 evaluations (8650 stored first-pass pairs), 0 failures		

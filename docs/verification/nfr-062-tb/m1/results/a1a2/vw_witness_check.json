@@ -1,0 +1,1155 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "detail": {
+    "actual": "565511be7dc0aacdd77af2d3183bf4b7761352430ef1a0be130f5ad0125db4d1",
+    "expected": "565511be7dc0aacdd77af2d3183bf4b7761352430ef1a0be130f5ad0125db4d1"
+   },
+   "id": "C1.0",
+   "kind": "integrity",
+   "name": "evidence MANIFEST.tsv SHA-256 equals the hash recorded in rev5.5 (lines 304, 675)",
+   "passed": true
+  },
+  {
+   "detail": {
+    "mismatch": []
+   },
+   "id": "C1.1",
+   "kind": "integrity",
+   "name": "11 evidence files used match MANIFEST.tsv",
+   "passed": true
+  },
+  {
+   "detail": {
+    "sha256": "3cecaf9b009c511e444d8fcc84d05f344b8c18e4febff5f56c92d315e39b2c69"
+   },
+   "id": "C1.2",
+   "kind": "integrity",
+   "name": "audit_points_v8b.json SHA-256 equals the historical record",
+   "passed": true
+  },
+  {
+   "detail": {
+    "missing": [],
+    "win_calls_in_ev": 3
+   },
+   "id": "C2.1",
+   "kind": "structural",
+   "name": "archived ev() reads samples only through win() over [s, s+15) and [s-20, s); eval2 loop and pass rule as used in C7",
+   "passed": true
+  },
+  {
+   "detail": {
+    "off_lattice": 0
+   },
+   "id": "C2.2",
+   "kind": "exhaustive",
+   "name": "every sample stamp, S and T lies on the 1 ms lattice",
+   "passed": true
+  },
+  {
+   "detail": null,
+   "id": "C2.3",
+   "kind": "exhaustive",
+   "name": "trials and UP in raw_samples log equal the trials_*.log files",
+   "passed": true
+  },
+  {
+   "detail": {
+    "events": [
+     {
+      "expected_signals": 12,
+      "expected_starts": 13,
+      "final_shutdown_signal": false,
+      "order_ok": true,
+      "restarts": 12,
+      "run": "pub",
+      "signals": 12,
+      "starts": 13
+     },
+     {
+      "expected_signals": 13,
+      "expected_starts": 13,
+      "final_shutdown_signal": true,
+      "order_ok": true,
+      "restarts": 12,
+      "run": "base",
+      "signals": 13,
+      "starts": 13
+     },
+     {
+      "expected_signals": 13,
+      "expected_starts": 13,
+      "final_shutdown_signal": true,
+      "order_ok": true,
+      "restarts": 12,
+      "run": "bounded",
+      "signals": 13,
+      "starts": 13
+     }
+    ],
+    "runs_skipped": []
+   },
+   "id": "C3.0",
+   "kind": "exhaustive",
+   "name": "Collector start/signal counts and order match the restart structure (13 starts; 12 signals, plus the final shutdown for base and bounded)",
+   "passed": true
+  },
+  {
+   "detail": null,
+   "id": "C3.1",
+   "kind": "exhaustive",
+   "name": "recomputed [L, U] equals the v8b (d) band exactly, all runs",
+   "passed": true
+  },
+  {
+   "detail": null,
+   "id": "C4.1",
+   "kind": "mathematical+exhaustive",
+   "name": "every 1 ms cell meeting the widened domain and the band has an evaluated point inside it",
+   "passed": true
+  },
+  {
+   "detail": null,
+   "id": "C4.2",
+   "kind": "exhaustive",
+   "name": "the exact upper end hi_i is evaluated by all three evaluators, all restarts",
+   "passed": true
+  },
+  {
+   "detail": null,
+   "id": "C5.1",
+   "kind": "exhaustive",
+   "name": "archived ev() exact == archived ev() float == independent evaluator at every point",
+   "passed": true
+  },
+  {
+   "detail": null,
+   "id": "C6.1",
+   "kind": "exhaustive",
+   "name": "witness classes on [L, U] equal v8b (d) (every / somewhere only / none), all runs",
+   "passed": true
+  },
+  {
+   "detail": null,
+   "id": "C6.2",
+   "kind": "exhaustive",
+   "name": "witness-at-every-point set unchanged on the widened domain, all runs",
+   "passed": true
+  },
+  {
+   "detail": null,
+   "id": "C7.1",
+   "kind": "mathematical+exhaustive",
+   "name": "W implies D60 FAIL for every loop end (n = 0 .. n_max steps), hence every eps, nxt and END",
+   "passed": true
+  }
+ ],
+ "inherited_assumptions": [
+  "eta < 0.5 ms (conversion error of the recorded S, T), so |dT_i| <= 0.5 ms + eta < 1 ms",
+  "rev5.5 VW band model: B0 and H non-decreasing on the band intervals (sec. 7.2); L exact (UP truncation covered by +1 s)",
+  "the true upper band end exceeds U by at most 0.5 ms + eta (rev5.5 sec. 7.6 R2); phi_T <= A2_i is exact (A2_i is referenced to the recorded T)",
+  "for the real-time reading of W: H-C and H-X on the witnessing interval I_ph (rev5.5 sec. 7.2)"
+ ],
+ "inputs": {
+  "MANIFEST.tsv": {
+   "bytes": 7745,
+   "expected_sha256": "565511be7dc0aacdd77af2d3183bf4b7761352430ef1a0be130f5ad0125db4d1",
+   "sha256": "565511be7dc0aacdd77af2d3183bf4b7761352430ef1a0be130f5ad0125db4d1"
+  },
+  "audit_points_v8b.json": {
+   "bytes": 6485,
+   "sha256": "3cecaf9b009c511e444d8fcc84d05f344b8c18e4febff5f56c92d315e39b2c69"
+  },
+  "public-api-sdk-1.46.1/ac14_eval.py": {
+   "bytes": 3019,
+   "sha256": "4709974acb8d6d351aca7c5dc41d937944127be04c8beb20eba3d72f3c479a6b"
+  },
+  "public-api-sdk-1.46.1/ac14_eval2.py": {
+   "bytes": 2906,
+   "sha256": "740e7ea52905f7b200ba83432cafe46be69abcbe4fe5d1456d1e297a8719a7be"
+  },
+  "public-api-sdk-1.46.1/collector.log": {
+   "bytes": 30712,
+   "sha256": "8e80cc9a8e0e9276347e9fff04f77f90909912c992801159dfe3744fe767197c"
+  },
+  "public-api-sdk-1.46.1/raw_samples_pub.json": {
+   "bytes": 13636,
+   "sha256": "dd6c3bde48cd715f60852055c343f7045c36f08ca4cbb82e19091a6976b5820c"
+  },
+  "public-api-sdk-1.46.1/trials_pub.log": {
+   "bytes": 838,
+   "sha256": "b0b4be94df61a43e1abed70bf1ec6592479bac43c7d9504cf991fb7764291c1f"
+  },
+  "sdk-1.29.0-private-internals/container_logs/base_collector.log": {
+   "bytes": 31733,
+   "sha256": "5ed95d7220ce8226028e02661a67f2f8ab64d6265841dd5ac31b9a598aa8ca49"
+  },
+  "sdk-1.29.0-private-internals/container_logs/bounded_collector.log": {
+   "bytes": 31733,
+   "sha256": "47cfd1248a1b0a7e434d3476311667bf287135ddf030368417d3ff38335d639e"
+  },
+  "sdk-1.29.0-private-internals/raw_samples_base.json": {
+   "bytes": 12581,
+   "sha256": "a6d70982b3779c0688430c89476d8b9591e0b2be74a3bd7584e00e0fb5dce8db"
+  },
+  "sdk-1.29.0-private-internals/raw_samples_bounded.json": {
+   "bytes": 13246,
+   "sha256": "0478969f9df9c1ced45015d1010d3f9cd6a7b93323964048f6f4505748ff3fa8"
+  },
+  "sdk-1.29.0-private-internals/trials_base.log": {
+   "bytes": 838,
+   "sha256": "887f606ad2ecc6bce9afc3608e0560f40cd9063fb9c0c75fc5ead824fea66840"
+  },
+  "sdk-1.29.0-private-internals/trials_bounded.log": {
+   "bytes": 838,
+   "sha256": "d55560fb45c49a2445cbd0180800290ba8127f773690960d83c769b8eb855717"
+  }
+ },
+ "not_verified": [
+  "the value of eta",
+  "the sec. 7.2 clock assumptions",
+  "interpreters other than the one used"
+ ],
+ "runs": {
+  "base": {
+   "A1": [
+    "0.099",
+    "0.113652802",
+    "0.125",
+    "0.077914845",
+    "0.084",
+    "0.064360427",
+    "0.120404958",
+    "0.068513300",
+    "0.072549387",
+    "0.072928466",
+    "0.075842751",
+    "0.130"
+   ],
+   "A2": [
+    "0.214622709",
+    "0.217917586",
+    "0.271289958",
+    "0.172750588",
+    "0.164343597",
+    "0.153191336",
+    "0.219468125",
+    "0.159329709",
+    "0.177761304",
+    "0.139225424",
+    "0.148350668",
+    "0.210401593"
+   ],
+   "L": "-0.185",
+   "U": "0.064360427",
+   "UP": 1797359044,
+   "band_equals_v8b": true,
+   "band_every": [
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "band_none": [
+    1,
+    2,
+    5,
+    7
+   ],
+   "band_somewhere_only": [],
+   "restarts": {
+    "1": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "10": {
+     "C7_cases": 38532,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "11": {
+     "C7_cases": 18887,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "12": {
+     "C7_cases": 3042,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "2": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "3": {
+     "C7_cases": 38532,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "4": {
+     "C7_cases": 28392,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "5": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "6": {
+     "C7_cases": 10647,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "7": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "8": {
+     "C7_cases": 38532,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "9": {
+     "C7_cases": 15717,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 254,
+     "disagreements": [],
+     "domain": [
+      "-0.186",
+      "0.066360427"
+     ],
+     "every_cell_covered": true,
+     "points": 507,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    }
+   },
+   "sets_equal_v8b": true,
+   "v8b_band": [
+    "-0.185",
+    "0.064360427"
+   ],
+   "widened_every": [
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "bounded": {
+   "A1": [
+    "0.079482544",
+    "0.062761679",
+    "0.068299167",
+    "0.124",
+    "0.136661970",
+    "0.135518255",
+    "0.167979800",
+    "0.116",
+    "0.102652715",
+    "0.118700961",
+    "0.106",
+    "0.069"
+   ],
+   "A2": [
+    "0.140479086",
+    "0.152565088",
+    "0.153071751",
+    "0.252393211",
+    "0.251535595",
+    "0.255",
+    "0.283295258",
+    "0.218707885",
+    "0.284267965",
+    "0.258",
+    "0.208479792",
+    "0.160251512"
+   ],
+   "L": "-0.186",
+   "U": "0.062761679",
+   "UP": 1797359044,
+   "band_equals_v8b": true,
+   "band_every": [
+    2,
+    10
+   ],
+   "band_none": [
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+   ],
+   "band_somewhere_only": [],
+   "restarts": {
+    "1": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "10": {
+     "C7_cases": 13156,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "11": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "12": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "2": {
+     "C7_cases": 3036,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "3": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "4": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "5": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "6": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "7": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "8": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "9": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 253,
+     "disagreements": [],
+     "domain": [
+      "-0.187",
+      "0.064761679"
+     ],
+     "every_cell_covered": true,
+     "points": 506,
+     "points_outside_band": 7,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    }
+   },
+   "sets_equal_v8b": true,
+   "v8b_band": [
+    "-0.186",
+    "0.062761679"
+   ],
+   "widened_every": [
+    2,
+    10
+   ]
+  },
+  "pub": {
+   "A1": [
+    "0.144709252",
+    "0.112",
+    "0.110",
+    "0.142567338",
+    "0.146",
+    "0.111",
+    "0.112561546",
+    "0.143",
+    "0.102",
+    "0.105554334",
+    "0.112660804",
+    "0.109"
+   ],
+   "A2": [
+    "0.222278169",
+    "0.185104211",
+    "0.185852594",
+    "0.187863929",
+    "0.264462301",
+    "0.244422551",
+    "0.199449171",
+    "0.245489426",
+    "0.230539339",
+    "0.209259334",
+    "0.264662555",
+    "0.244"
+   ],
+   "L": "-1.009",
+   "U": "0.102",
+   "UP": 1797362704,
+   "band_equals_v8b": true,
+   "band_every": [
+    11
+   ],
+   "band_none": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "band_somewhere_only": [],
+   "restarts": {
+    "1": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "10": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "11": {
+     "C7_cases": 26364,
+     "C7_cases_not_failing": [],
+     "W_on_band": [
+      true
+     ],
+     "W_outside_band": [
+      true
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "12": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "2": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "3": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "4": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "5": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "6": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "7": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "8": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    },
+    "9": {
+     "W_on_band": [
+      false
+     ],
+     "W_outside_band": [
+      false
+     ],
+     "band_cells_covered": true,
+     "cells": 1115,
+     "disagreements": [],
+     "domain": [
+      "-1.010",
+      "0.104"
+     ],
+     "every_cell_covered": true,
+     "points": 2229,
+     "points_outside_band": 6,
+     "upper_bound_binding": "U + 2 ms",
+     "upper_end_checked_by_all_three": true
+    }
+   },
+   "sets_equal_v8b": true,
+   "v8b_band": [
+    "-1.009",
+    "0.102"
+   ],
+   "widened_every": [
+    11
+   ]
+  }
+ },
+ "verifier": {
+  "bytes": 20133,
+  "file": "m1_vw_witness_check.py",
+  "sha256": "eeec73574375ce96a6041b611c55d7f809a2e25748e605e96d5ee23aa07e1ec3"
+ }
+}
