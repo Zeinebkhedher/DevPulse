@@ -130,7 +130,7 @@ def analyse(R, i, sc, lo, hi, ext_lo=None, ext_hi=None, end=None, count_t60=Fals
     for b in sb:
         for rep, eps in ((b, MS), (b + MS, -MS)):
             cell_lo, cell_hi = rep - MS, rep            # phi_T cell (cell_lo, cell_hi]; evaluated only if it meets the range
-            if not (cell_hi > elo and cell_lo < ehi): continue
+            if not (cell_hi >= elo and cell_lo < ehi): continue
             ref = R.classify(i, rep, end=end); per = R.classify(i, rep, eps, end=end); pairs += 1
             allv |= {ref, per}
             if per != ref: changed.append([str(rep), str(eps), list(ref), list(per)])

@@ -33,7 +33,7 @@ def cover(R, i, lo, hi, elo, ehi, end, c60):
     for b in sb:
         for d, tops in ((1, (b,)), (2, (b - MS, b)), (-1, (b + MS,)), (-2, (b + MS, b + 2 * MS))):
             for t in tops:
-                if not (t > elo and t - MS < ehi): continue          # phi_T cell (t - 1 ms, t] must meet the phi_T range
+                if not (t >= elo and t - MS < ehi): continue          # phi_T cell (t - 1 ms, t] must meet the phi_T range
                 if (t, d) in pairs: continue
                 pairs.add((t, d)); ref = R.classify(i, t, end=end); per = R.classify(i, t, d * MS, end=end); allv |= {ref, per}
                 if per != ref: changed.append([str(t), d, list(ref), list(per)])

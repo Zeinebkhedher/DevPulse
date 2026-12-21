@@ -12,7 +12,7 @@ Start with [`M1_ANALYSIS_REPORT.md`](M1_ANALYSIS_REPORT.md).
 | Path | Contents |
 |---|---|
 | `M1_ANALYSIS_REPORT.md` | Methodology, sources and hashes, A1/A2/B12 results, [FLT-H] vs [DEC], assumptions, limitations, unrecoverable evidence, next steps |
-| `PROVENANCE.tsv` | Every published file: SHA-256, provenance class (report §3), source and transformation |
+| `PROVENANCE.tsv` | Every published file except itself and `SHA256SUMS`: SHA-256, provenance class (report §3), source and transformation |
 | `SHA256SUMS` | Checksums of every file in this folder except itself (`shasum -a 256 -c SHA256SUMS`) |
 | `chain_tokenized/` | Path-neutral copies of the archived audit-chain scripts and the §5 simulation (classes K-R✓, K-R?, K-T) |
 | `scripts/` | M1 scripts (class N) and `tokenization.tsv` |
@@ -25,7 +25,7 @@ Start with [`M1_ANALYSIS_REPORT.md`](M1_ANALYSIS_REPORT.md).
 - The prefixes are passed as arguments and are not published.
 - The source and tokenized SHA-256 of each file are in `scripts/tokenization.tsv`. The two transcript-recovered scripts are tokenized the same way.
 - No other byte is changed.
-- Logs are published as `*.log.txt`, because the repository `.gitignore` excludes `*.log`. Their content is unchanged.
+- Logs are published as `*.log.txt`, because the repository `.gitignore` excludes `*.log`. Their content is unchanged: each holds the script's stdout followed by an `exit N` line with its exit status.
 
 ## Reproduction
 Offline and read-only on its inputs. Every command writes only new files and uses the same interpreter as the original runs (Python 3.9.6). In the commands:
@@ -45,10 +45,19 @@ python3 -I -B $M1/scripts/m1_a1_coverage.py --evidence $EV --dec $M1/scripts/m1_
 python3 -I -B $M1/scripts/m1_a1_tcheck.py --evidence $EV --dec $M1/scripts/m1_a1_a2_dec.py --a1 $W/a1a2/m1_a1_a2_dec.json --out $W/m1_a1_tcheck.json
 python3 -I -B $M1/scripts/m1_a2_detail.py --evidence $EV --dec $M1/scripts/m1_a1_a2_dec.py --out $W/m1_a2_detail.json
 python3 -I -B $M1/scripts/m1_vp_anchor.py --evidence $EV --dec $M1/scripts/m1_a1_a2_dec.py --points $M1/results/chain/audit_points_v8b_verdict_points.txt --out $W/verdict_points_anchor.tsv
+# VW witness of v8b (d) on the widened VW range (about 10 s); exit 0 = all checks pass, 1 = a check fails, 2 = error
+python3 -I -B $M1/scripts/m1_vw_witness_check.py --evidence $EV --v8b $M1/results/chain/audit_points_v8b.json --out $W/vw_witness_check.json
 # Summary tables: verify the published hashes and tables (no evaluator needed)
 python3 -I -B $M1/scripts/m1_summarize.py --results $M1/results/a1a2 --check
 ```
 
 Each regenerated JSON should equal the SHA-256 in `results/a1a2/JSON_HASHES.tsv`. Each regenerated chain output should equal the file in `results/chain/`.
+
+`scripts/m1_vw_witness_check.py` (report §4.5):
+- **Inputs, read-only:** the evidence `MANIFEST.tsv`; the 11 evidence files it uses (`ac14_eval.py`, `ac14_eval2.py`, the three `raw_samples_*.json`, the three Collector logs and the three `trials_*.log`); `results/chain/audit_points_v8b.json`.
+- **Environment:** Python 3.9 standard library only; verified with Python 3.9.6. It imports and executes no M1 script; it executes only the archived `ac14_eval.py` head, with the same one-line `--json` substitution that `ac14_eval2.py` applies (its line 11) and, in exact mode, `float` bound to `Decimal`; no other byte is changed.
+- **Output:** one new JSON, deterministic, with no paths, times or interpreter version. It should equal `results/a1a2/vw_witness_check.json` (SHA-256 in `SHA256SUMS`). Its stdout, followed by an `exit N` status line, is published as `results/a1a2/vw_witness_check.log.txt`.
+- **Exit codes:** 0 when all 14 checks pass; 1 when any check fails; 2 on an error.
+- **Scope:** it checks the witness and the implication W ⇒ D60 FAIL under rev5.5's model. It does not test the inherited assumptions (η < 0.5 ms, the VW band model, H-C and H-X); it lists them in its output.
 
 The transcript is not published. `scripts/textract.py` documents how the two transcript-recovered scripts were extracted from it.
