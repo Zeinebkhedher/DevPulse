@@ -1,0 +1,30 @@
+PASS static a3_clock_events.py: no duplicate keys or functions, unreachable statements or repeated lines 
+PASS static a3_compare.py: no duplicate keys or functions, unreachable statements or repeated lines 
+PASS static a3_impact.py: no duplicate keys or functions, unreachable statements or repeated lines 
+PASS static a3_validate.py: no duplicate keys or functions, unreachable statements or repeated lines 
+PASS evidence MANIFEST.tsv has the SHA-256 recorded in rev5.5 
+PASS evidence files against MANIFEST.tsv: only README.md differs (documented there) 43 of 44 match
+PASS docs/verification/nfr-062-tb/SHA256SUMS 15 of 15 OK
+PASS docs/verification/nfr-062-tb/m1/SHA256SUMS 60 of 60 OK
+PASS docs/verification/nfr-062-tb/a3/SHA256SUMS 14 of 14 OK; this script's own log is listed but not checked here
+PASS a3 SHA256SUMS lists every a3 file 15 files
+PASS impact log and JSON agree entry by entry 446 entries
+PASS impact and clock-event logs end with exit 0 
+PASS impact inputs recorded in the JSON still have the same hashes 17 files
+PASS VW, VM-3 and amplitude: 0 changes of any kind [6365940, 1902810, 17436000]
+PASS AC: no D60 outcome that was not already reported {"D60": 138, "D60_outcomes_not_reported": 0, "evaluated": 1169112, "limit2": 222, "new_value": 87, "pointwise": 50849, "witness": 38}
+PASS random fields at eta: 0 verdict changes {"fields": 108000, "fields_with_eta_0": 1500, "ranges": 72, "verdict_changes": 0}
+PASS a3_compare.py reproduces its published log 
+PASS a3_clock_events.py reproduces its published JSON 
+PASS a3_clock_events.py refuses an altered input 
+PASS a3_impact.py refuses an altered input 
+PASS M1 m1_summarize.py --check 10 items OK
+PASS M1 VW witness verifier output identical to the published file
+PASS validate_fr.py Summary: 117 FRs (Must 84, Should 23, Could 10); 12/12 checks passed
+PASS validate_nfr.py Summary: 62 NFRs (Must 37, Should 24, Could 1); 16/16 checks passed; 89/89 self-tests passed
+PASS no tracked file outside a3/ differs from the base commit 5ef2c083f684742d0e583762661d7df66568b935
+PASS no untracked file outside a3/ 
+PASS no local paths or e-mail addresses in a3/ 
+PASS status statements present: A3 open, rev5.5 not approved 
+ALL CHECKS PASSED
+exit 0
