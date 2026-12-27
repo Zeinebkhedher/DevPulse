@@ -1,0 +1,117 @@
+## Baseline value sets
+156 of 156 original entries unchanged; 39 AC entries added
+## Observed events, VW superset and VM-3
+24 of 24 entries unchanged in every original field (new entries: 0)
+## Observed events, AC: evaluated / pointwise / D60 / witness / new_value, original -> corrected; new count combinations with offset range (ms)
+base:11:AC:H+V | 16779/0/0/0/0 -> 22701/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+base:11:AC:V-only | 16779/0/0/0/0 -> 22701/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+base:12:AC | END := T12 + 75:H+V | 35719/1792/0/0/0 -> 48034/1951/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+base:12:AC | END := T12 + 75:V-only | 35719/2509/0/0/0 -> 48034/2758/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+base:12:AC:H+V | 35719/1792/0/0/0 -> 48034/1951/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+base:12:AC:V-only | 35719/2509/0/0/0 -> 48034/2758/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+base:5:AC:H+V | 30537/992/0/0/0 -> 41925/1355/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+base:5:AC:V-only | 30537/1636/0/0/0 -> 41925/2297/0/0/0 | limit2 44 -> 60 | [] | unreported D60 outcomes 0
+base:6:AC:H+V | 18981/3121/0/0/27 -> 26234/4215/0/0/37 | limit2 0 -> 0 | [[['FAIL', 'FAIL', 0, 15, 6, 17], -160000, -159965]] | unreported D60 outcomes 0
+base:6:AC:V-only | 18981/0/0/0/0 -> 26234/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+bounded:11:AC:H+V | 16009/0/0/0/0 -> 21111/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+bounded:11:AC:V-only | 16009/0/0/0/0 -> 21111/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+bounded:12:AC | END := T12 + 75:H+V | 41146/2335/0/0/0 -> 54943/2949/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+bounded:12:AC | END := T12 + 75:V-only | 41146/2737/0/0/0 -> 54943/3191/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+bounded:12:AC:H+V | 41146/2335/0/0/0 -> 54943/2949/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+bounded:12:AC:V-only | 41146/2737/0/0/0 -> 54943/3191/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+bounded:5:AC:H+V | 30821/947/0/0/0 -> 42041/1253/0/0/0 | limit2 12 -> 12 | [] | unreported D60 outcomes 0
+bounded:5:AC:V-only | 30821/1115/0/0/0 -> 42041/1505/0/0/0 | limit2 12 -> 12 | [] | unreported D60 outcomes 0
+bounded:6:AC:H+V | 23208/3367/0/0/0 -> 31889/4399/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+bounded:6:AC:V-only | 23208/0/0/0/0 -> 31889/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+pub:2:AC:H+V | 15931/0/0/0/0 -> 28926/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+pub:2:AC:V-only | 15931/0/0/0/0 -> 28926/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+pub:3:AC:H+V | 44712/3837/65/19/21 -> 82242/4051/69/19/25 | limit2 65 -> 69 | [[['FAIL', 'FAIL', 1, 15, 0, 6], -127938, -127915]] | unreported D60 outcomes 0
+pub:3:AC:V-only | 44712/4254/65/19/21 -> 82242/4415/69/19/25 | limit2 65 -> 69 | [[['FAIL', 'FAIL', 1, 15, 0, 6], -127938, -127915]] | unreported D60 outcomes 0
+pub:4:AC:H+V | 2832/0/0/0/0 -> 5638/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+pub:4:AC:V-only | 2832/0/0/0/0 -> 5638/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+pub:8:AC:H+V | 2576/0/0/0/0 -> 5003/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+pub:8:AC:V-only | 2576/0/0/0/0 -> 5003/0/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+pub:9:AC:H+V | 37132/3733/0/0/0 -> 70892/3733/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+pub:9:AC:V-only | 37132/1928/0/0/0 -> 70892/1928/0/0/0 | limit2 0 -> 0 | [] | unreported D60 outcomes 0
+original entries missing now: []
+total {'evaluated': (786496, 1169112), 'pointwise': (43676, 50849), 'D60': (130, 138), 'witness': (38, 38), 'new_value': (69, 87), 'limit2': (198, 222)}
+## Tolerance (ms), original -> corrected; * = search limit
+base:10:VM-3 FAIL 850 -> 2000* raised
+base:10:VW widened (M1 4.3) FAIL 850 -> 2000* raised
+base:11:VM-3 FAIL 440 -> 2000* raised
+base:11:VW widened (M1 4.3) FAIL 440 -> 2000* raised
+base:12:VM-3 FAIL 512 -> 512 
+base:12:VW widened (M1 4.3) FAIL 656 -> 656 
+base:1:VM-3 PASS 2000 -> 2000* 
+base:1:VW widened (M1 4.3) PASS 2000 -> 2000* 
+base:2:VM-3 PASS 2000 -> 2000* 
+base:2:VW widened (M1 4.3) PASS 2000 -> 2000* 
+base:3:VM-3 FAIL 2000 -> 2000* 
+base:3:VW widened (M1 4.3) FAIL 2000 -> 2000* 
+base:4:VM-3 FAIL 1363 -> 2000* raised
+base:4:VW widened (M1 4.3) FAIL 1363 -> 2000* raised
+base:5:VM-3 PASS 2000 -> 2000* 
+base:5:VW widened (M1 4.3) PASS 2000 -> 2000* 
+base:6:VM-3 FAIL 2000 -> 2000* 
+base:6:VW widened (M1 4.3) FAIL 2000 -> 2000* 
+base:7:VM-3 PASS 1258 -> 2000* raised
+base:7:VW widened (M1 4.3) PASS 1258 -> 2000* raised
+base:8:VM-3 FAIL 2000 -> 2000* 
+base:8:VW widened (M1 4.3) FAIL 2000 -> 2000* 
+base:9:VM-3 FAIL 2000 -> 2000* 
+base:9:VW widened (M1 4.3) FAIL 2000 -> 2000* 
+bounded:10:VM-3 FAIL 2000 -> 2000* 
+bounded:10:VW widened (M1 4.3) FAIL 2000 -> 2000* 
+bounded:11:VM-3 PASS 634 -> 634 
+bounded:11:VW widened (M1 4.3) PASS 615 -> 615 
+bounded:12:VM-3 PASS 2000 -> 2000* 
+bounded:12:VW widened (M1 4.3) PASS 2000 -> 2000* 
+bounded:1:VM-3 PASS 2000 -> 2000* 
+bounded:1:VW widened (M1 4.3) PASS 2000 -> 2000* 
+bounded:2:VM-3 both 0 -> 0 
+bounded:2:VW widened (M1 4.3) FAIL 40 -> 40 
+bounded:3:VM-3 PASS 1503 -> 1531 raised
+bounded:3:VW widened (M1 4.3) PASS 1494 -> 1494 
+bounded:4:VM-3 PASS 2000 -> 2000* 
+bounded:4:VW widened (M1 4.3) PASS 2000 -> 2000* 
+bounded:5:VM-3 PASS 560 -> 2000* raised
+bounded:5:VW widened (M1 4.3) PASS 560 -> 2000* raised
+bounded:6:VM-3 PASS 2000 -> 2000* 
+bounded:6:VW widened (M1 4.3) PASS 2000 -> 2000* 
+bounded:7:VM-3 PASS 1525 -> 2000* raised
+bounded:7:VW widened (M1 4.3) PASS 1525 -> 2000* raised
+bounded:8:VM-3 PASS 524 -> 524 
+bounded:8:VW widened (M1 4.3) PASS 500 -> 500 
+bounded:9:VM-3 PASS 2000 -> 2000* 
+bounded:9:VW widened (M1 4.3) PASS 2000 -> 2000* 
+pub:10:VM-3 PASS 2000 -> 2000* 
+pub:10:VW widened (M1 4.3) PASS 2000 -> 2000* 
+pub:11:VM-3 FAIL 908 -> 908 
+pub:11:VW widened (M1 4.3) FAIL 1069 -> 1069 
+pub:12:VM-3 PASS 2000 -> 2000* 
+pub:12:VW widened (M1 4.3) PASS 2000 -> 2000* 
+pub:1:VM-3 PASS 551 -> 2000* raised
+pub:1:VW widened (M1 4.3) PASS 551 -> 2000* raised
+pub:2:VM-3 PASS 443 -> 2000* raised
+pub:2:VW widened (M1 4.3) PASS 443 -> 2000* raised
+pub:3:VM-3 PASS 1653 -> 2000* raised
+pub:3:VW widened (M1 4.3) PASS 1653 -> 1877 raised
+pub:4:VM-3 PASS 2000 -> 2000* 
+pub:4:VW widened (M1 4.3) PASS 2000 -> 2000* 
+pub:5:VM-3 PASS 235 -> 998 raised
+pub:5:VW widened (M1 4.3) PASS 159 -> 159 
+pub:6:VM-3 PASS 2000 -> 2000* 
+pub:6:VW widened (M1 4.3) PASS 2000 -> 2000* 
+pub:7:VM-3 PASS 2000 -> 2000* 
+pub:7:VW widened (M1 4.3) PASS 2000 -> 2000* 
+pub:8:VM-3 PASS 2000 -> 2000* 
+pub:8:VW widened (M1 4.3) PASS 2000 -> 2000* 
+pub:9:VM-3 PASS 2000 -> 2000* 
+pub:9:VW widened (M1 4.3) PASS 2000 -> 2000* 
+72 ranges: 20 raised, 0 lowered, 52 unchanged; verdicts identical
+6 original END-variant rows, now covered by displacing END: ['base:12:VM-3 | END := T12 + 75', 'base:12:VW widened (M1 4.3) | END := T12 + 75', 'bounded:12:VM-3 | END := T12 + 75', 'bounded:12:VW widened (M1 4.3) | END := T12 + 75', 'pub:12:VM-3 | END := T12 + 75', 'pub:12:VW widened (M1 4.3) | END := T12 + 75']
+## Amplitude sweep
+original: first change found: none (pointwise not recorded); corrected: {'D60': 0, 'evaluated': 17436000, 'limit2': 0, 'new_value': 0, 'pointwise': 0, 'witness': 0}
+## Random fields
+original at eta: 117000 fields, 0 verdict changes (loop end not displaced); corrected at eta: {'fields': 108000, 'fields_with_eta_0': 1500, 'ranges': 72, 'verdict_changes': 0} ; at 2 eta: {'fields': 7000, 'ranges': 14, 'ranges_with_changes': 14, 'verdict_changes': 2453}
+exit 0

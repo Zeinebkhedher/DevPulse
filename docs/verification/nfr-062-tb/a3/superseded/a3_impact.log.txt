@@ -1,0 +1,168 @@
+cross-check pub {'unshifted': 120, 'shifted': 119, 'mismatches': 0}
+cross-check base {'unshifted': 120, 'shifted': 120, 'mismatches': 0}
+cross-check bounded {'unshifted': 120, 'shifted': 120, 'mismatches': 0}
+baseline equals M1 pub
+baseline equals M1 base
+baseline equals M1 bounded
+amplitude pub 2 25 V-only -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 2 25 V-only 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 2 25 H+V -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 2 25 H+V 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 2 28 V-only -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 2 28 V-only 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 2 28 H+V -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 2 28 H+V 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 8 136 V-only -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 8 136 V-only 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 8 136 H+V -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude pub 8 136 H+V 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude base 5 68 V-only -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude base 5 68 V-only 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude base 5 68 H+V -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude base 5 68 H+V 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude base 11 188 V-only -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude base 11 188 V-only 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude base 11 188 H+V -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude base 11 188 H+V 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude bounded 5 68 V-only -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude bounded 5 68 V-only 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude bounded 5 68 H+V -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude bounded 5 68 H+V 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude bounded 11 188 V-only -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude bounded 11 188 V-only 1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude bounded 11 188 H+V -1 {'D60': None, 'witness': None, 'new_value': None}
+amplitude bounded 11 188 H+V 1 {'D60': None, 'witness': None, 'new_value': None}
+observed pub 2 VW superset V-only {'evaluated': 2857680, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-1109, 186], 'new_values': [], 'max_recovery_ms': 39000}
+observed pub 2 VW superset H+V {'evaluated': 2857680, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-1109, 186], 'new_values': [], 'max_recovery_ms': 39000}
+observed pub 2 VM-3 V-only {'evaluated': 756315, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-156, 186], 'new_values': [], 'max_recovery_ms': 38000}
+observed pub 2 VM-3 H+V {'evaluated': 756315, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-156, 186], 'new_values': [], 'max_recovery_ms': 38000}
+observed pub 8 VW superset V-only {'evaluated': 137760, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-1109, 202], 'new_values': [], 'max_recovery_ms': 35000}
+observed pub 8 VW superset H+V {'evaluated': 137760, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-1109, 202], 'new_values': [], 'max_recovery_ms': 35000}
+observed pub 8 VM-3 V-only {'evaluated': 43260, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-165, 246], 'new_values': [], 'max_recovery_ms': 34000}
+observed pub 8 VM-3 H+V {'evaluated': 43260, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-165, 246], 'new_values': [], 'max_recovery_ms': 34000}
+observed base 5 VW superset V-only {'evaluated': 47355, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-285, 165], 'new_values': [], 'max_recovery_ms': 37000}
+observed base 5 VW superset H+V {'evaluated': 47355, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-285, 165], 'new_values': [], 'max_recovery_ms': 37000}
+observed base 5 VM-3 V-only {'evaluated': 34545, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-163, 165], 'new_values': [], 'max_recovery_ms': 37000}
+observed base 5 VM-3 H+V {'evaluated': 34545, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-163, 165], 'new_values': [], 'max_recovery_ms': 37000}
+observed base 11 VW superset V-only {'evaluated': 45675, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-285, 149], 'new_values': [], 'max_recovery_ms': 52000}
+observed base 11 VW superset H+V {'evaluated': 45675, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-285, 149], 'new_values': [], 'max_recovery_ms': 52000}
+observed base 11 VM-3 V-only {'evaluated': 31080, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-146, 149], 'new_values': [], 'max_recovery_ms': 52000}
+observed base 11 VM-3 H+V {'evaluated': 31080, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-146, 149], 'new_values': [], 'max_recovery_ms': 52000}
+observed bounded 5 VW superset V-only {'evaluated': 47250, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-286, 163], 'new_values': [], 'max_recovery_ms': 40000}
+observed bounded 5 VW superset H+V {'evaluated': 47250, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-286, 163], 'new_values': [], 'max_recovery_ms': 40000}
+observed bounded 5 VM-3 V-only {'evaluated': 46515, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-190, 252], 'new_values': [], 'max_recovery_ms': 40000}
+observed bounded 5 VM-3 H+V {'evaluated': 46515, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-190, 252], 'new_values': [], 'max_recovery_ms': 40000}
+observed bounded 11 VW superset V-only {'evaluated': 47250, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-286, 163], 'new_values': [], 'max_recovery_ms': 44000}
+observed bounded 11 VW superset H+V {'evaluated': 47250, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-286, 163], 'new_values': [], 'max_recovery_ms': 44000}
+observed bounded 11 VM-3 V-only {'evaluated': 39690, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-168, 209], 'new_values': [], 'max_recovery_ms': 44000}
+observed bounded 11 VM-3 H+V {'evaluated': 39690, 'pointwise': 0, 'D60': 0, 'witness': 0, 'new_value': 0, 'range_ms': [-168, 209], 'new_values': [], 'max_recovery_ms': 44000}
+AC pub 2 False V-only {'evaluated': 15931, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC pub 2 False H+V {'evaluated': 15931, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC pub 3 False V-only {'evaluated': 44712, 'pointwise': 4254, 'D60': 65, 'limit2': 65, 'witness': 19, 'new_value': 21, 'new_values': [[['FAIL', 'FAIL', 1, 15, 0, 6], -127915]], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC pub 3 False H+V {'evaluated': 44712, 'pointwise': 3837, 'D60': 65, 'limit2': 65, 'witness': 19, 'new_value': 21, 'new_values': [[['FAIL', 'FAIL', 1, 15, 0, 6], -127915]], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC pub 4 False V-only {'evaluated': 2832, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC pub 4 False H+V {'evaluated': 2832, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC pub 8 False V-only {'evaluated': 2576, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False], [False]]}
+AC pub 8 False H+V {'evaluated': 2576, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False], [False]]}
+AC pub 9 False V-only {'evaluated': 37132, 'pointwise': 1928, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC pub 9 False H+V {'evaluated': 37132, 'pointwise': 3733, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC base 5 False V-only {'evaluated': 30537, 'pointwise': 1636, 'D60': 0, 'limit2': 44, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC base 5 False H+V {'evaluated': 30537, 'pointwise': 992, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC base 6 False V-only {'evaluated': 18981, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC base 6 False H+V {'evaluated': 18981, 'pointwise': 3121, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 27, 'new_values': [[['FAIL', 'FAIL', 0, 15, 6, 17], -160000]], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC base 11 False V-only {'evaluated': 16779, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL'], 'witness_values_reported_vs_shifted': [[True], [True]]}
+AC base 11 False H+V {'evaluated': 16779, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL'], 'witness_values_reported_vs_shifted': [[True], [True]]}
+AC base 12 False V-only {'evaluated': 35719, 'pointwise': 2509, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC base 12 False H+V {'evaluated': 35719, 'pointwise': 1792, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC base 12 True V-only {'evaluated': 35719, 'pointwise': 2509, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC base 12 True H+V {'evaluated': 35719, 'pointwise': 1792, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 5 False V-only {'evaluated': 30821, 'pointwise': 1115, 'D60': 0, 'limit2': 12, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 5 False H+V {'evaluated': 30821, 'pointwise': 947, 'D60': 0, 'limit2': 12, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 6 False V-only {'evaluated': 23208, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 6 False H+V {'evaluated': 23208, 'pointwise': 3367, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 11 False V-only {'evaluated': 16009, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 11 False H+V {'evaluated': 16009, 'pointwise': 0, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 12 False V-only {'evaluated': 41146, 'pointwise': 2737, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 12 False H+V {'evaluated': 41146, 'pointwise': 2335, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 12 True V-only {'evaluated': 41146, 'pointwise': 2737, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+AC bounded 12 True H+V {'evaluated': 41146, 'pointwise': 2335, 'D60': 0, 'limit2': 0, 'witness': 0, 'new_value': 0, 'new_values': [], 'D60_outcomes_not_reported': 0, 'D60_outcomes_not_reported_at_ms': None, 'reported_D60': ['FAIL', 'PASS'], 'witness_values_reported_vs_shifted': [[False, True], [False, True]]}
+tolerance pub 1 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 551}
+tolerance pub 1 False VM-3 {'verdict': 'PASS', 'eta_ms': 551}
+tolerance pub 2 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 443}
+tolerance pub 2 False VM-3 {'verdict': 'PASS', 'eta_ms': 443}
+tolerance pub 3 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 1653}
+tolerance pub 3 False VM-3 {'verdict': 'PASS', 'eta_ms': 1653}
+tolerance pub 4 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 4 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 5 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 159}
+tolerance pub 5 False VM-3 {'verdict': 'PASS', 'eta_ms': 235}
+tolerance pub 6 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 6 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 7 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 7 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 8 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 8 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 9 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 9 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 10 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 10 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 11 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 1069}
+tolerance pub 11 False VM-3 {'verdict': 'FAIL', 'eta_ms': 908}
+tolerance pub 12 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 12 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 12 True VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance pub 12 True VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance base 1 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance base 1 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance base 2 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance base 2 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance base 3 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance base 3 False VM-3 {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance base 4 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 1363}
+tolerance base 4 False VM-3 {'verdict': 'FAIL', 'eta_ms': 1363}
+tolerance base 5 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance base 5 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance base 6 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance base 6 False VM-3 {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance base 7 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 1258}
+tolerance base 7 False VM-3 {'verdict': 'PASS', 'eta_ms': 1258}
+tolerance base 8 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance base 8 False VM-3 {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance base 9 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance base 9 False VM-3 {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance base 10 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 850}
+tolerance base 10 False VM-3 {'verdict': 'FAIL', 'eta_ms': 850}
+tolerance base 11 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 440}
+tolerance base 11 False VM-3 {'verdict': 'FAIL', 'eta_ms': 440}
+tolerance base 12 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 656}
+tolerance base 12 False VM-3 {'verdict': 'FAIL', 'eta_ms': 512}
+tolerance base 12 True VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 656}
+tolerance base 12 True VM-3 {'verdict': 'FAIL', 'eta_ms': 512}
+tolerance bounded 1 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 1 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 2 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 40}
+tolerance bounded 2 False VM-3 {'verdict': 'both', 'eta_ms': 0}
+tolerance bounded 3 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 1494}
+tolerance bounded 3 False VM-3 {'verdict': 'PASS', 'eta_ms': 1503}
+tolerance bounded 4 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 4 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 5 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 560}
+tolerance bounded 5 False VM-3 {'verdict': 'PASS', 'eta_ms': 560}
+tolerance bounded 6 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 6 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 7 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 1525}
+tolerance bounded 7 False VM-3 {'verdict': 'PASS', 'eta_ms': 1525}
+tolerance bounded 8 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 500}
+tolerance bounded 8 False VM-3 {'verdict': 'PASS', 'eta_ms': 524}
+tolerance bounded 9 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 9 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 10 False VW widened (M1 4.3) {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance bounded 10 False VM-3 {'verdict': 'FAIL', 'eta_ms': 2000}
+tolerance bounded 11 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 615}
+tolerance bounded 11 False VM-3 {'verdict': 'PASS', 'eta_ms': 634}
+tolerance bounded 12 False VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 12 False VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 12 True VW widened (M1 4.3) {'verdict': 'PASS', 'eta_ms': 2000}
+tolerance bounded 12 True VM-3 {'verdict': 'PASS', 'eta_ms': 2000}
+random test 78 ranges, 117000 fields, verdict changes 0
+exit 0

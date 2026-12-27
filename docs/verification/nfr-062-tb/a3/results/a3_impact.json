@@ -1,0 +1,7126 @@
+{
+ "PAD_ms": 10,
+ "WIDE_ms": 100,
+ "amplitude": {
+  "base:11:gap 188:H+V:negative": {
+   "D60": 0,
+   "evaluated": 254000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "base:11:gap 188:H+V:positive": {
+   "D60": 0,
+   "evaluated": 254000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "base:11:gap 188:V-only:negative": {
+   "D60": 0,
+   "evaluated": 254000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "base:11:gap 188:V-only:positive": {
+   "D60": 0,
+   "evaluated": 254000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "base:5:gap 68:H+V:negative": {
+   "D60": 0,
+   "evaluated": 254000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "base:5:gap 68:H+V:positive": {
+   "D60": 0,
+   "evaluated": 254000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "base:5:gap 68:V-only:negative": {
+   "D60": 0,
+   "evaluated": 254000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "base:5:gap 68:V-only:positive": {
+   "D60": 0,
+   "evaluated": 254000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "bounded:11:gap 188:H+V:negative": {
+   "D60": 0,
+   "evaluated": 253000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "bounded:11:gap 188:H+V:positive": {
+   "D60": 0,
+   "evaluated": 253000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "bounded:11:gap 188:V-only:negative": {
+   "D60": 0,
+   "evaluated": 253000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "bounded:11:gap 188:V-only:positive": {
+   "D60": 0,
+   "evaluated": 253000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "bounded:5:gap 68:H+V:negative": {
+   "D60": 0,
+   "evaluated": 253000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "bounded:5:gap 68:H+V:positive": {
+   "D60": 0,
+   "evaluated": 253000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "bounded:5:gap 68:V-only:negative": {
+   "D60": 0,
+   "evaluated": 253000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "bounded:5:gap 68:V-only:positive": {
+   "D60": 0,
+   "evaluated": 253000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:2:gap 25:H+V:negative": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:2:gap 25:H+V:positive": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:2:gap 25:V-only:negative": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:2:gap 25:V-only:positive": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:2:gap 28:H+V:negative": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:2:gap 28:H+V:positive": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:2:gap 28:V-only:negative": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:2:gap 28:V-only:positive": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:8:gap 136:H+V:negative": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:8:gap 136:H+V:positive": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:8:gap 136:V-only:negative": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "pub:8:gap 136:V-only:positive": {
+   "D60": 0,
+   "evaluated": 1115000,
+   "first_ms": {
+    "D60": null,
+    "limit2": null,
+    "new_value": null,
+    "pointwise": null,
+    "witness": null
+   },
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  }
+ },
+ "baseline": {
+  "base:10:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2218,
+   "range_ms": [
+    -160000,
+    140
+   ],
+   "value_combinations": 148
+  },
+  "base:10:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 68000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -134,
+    140
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3
+   ]
+  },
+  "base:10:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 68000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3
+   ]
+  },
+  "base:10:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 69000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    140
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3
+   ]
+  },
+  "base:10:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 68000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3
+   ]
+  },
+  "base:11:AC": {
+   "D60": [
+    "FAIL"
+   ],
+   "offsets": 2699,
+   "range_ms": [
+    -160000,
+    149
+   ],
+   "value_combinations": 131
+  },
+  "base:11:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 52000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -146,
+    149
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    7,
+    8
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:11:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 52000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    7,
+    8
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:11:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 52000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    149
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    7,
+    8
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:11:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 52000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    7,
+    8
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:12:AC": {
+   "D60": [
+    "FAIL"
+   ],
+   "offsets": 2887,
+   "range_ms": [
+    -160000,
+    211
+   ],
+   "value_combinations": 124
+  },
+  "base:12:AC | END := T12 + 75": {
+   "D60": [
+    "FAIL"
+   ],
+   "offsets": 2887,
+   "range_ms": [
+    -160000,
+    211
+   ],
+   "value_combinations": 125
+  },
+  "base:12:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -163,
+    211
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:12:VM-3 | END := T12 + 75": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -163,
+    211
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:12:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:12:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 46000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    13,
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:12:VW superset | END := T12 + 75": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 46000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    13,
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:12:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:12:VW widened (M1 4.3) | END := T12 + 75": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:12:VW | END := T12 + 75": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:1:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 1435,
+   "range_ms": [
+    -160000,
+    215
+   ],
+   "value_combinations": 104
+  },
+  "base:1:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -144,
+    215
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:1:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:1:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:1:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:2:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 1840,
+   "range_ms": [
+    -160000,
+    218
+   ],
+   "value_combinations": 153
+  },
+  "base:2:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -157,
+    218
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:2:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:2:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:2:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:3:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2223,
+   "range_ms": [
+    -160000,
+    272
+   ],
+   "value_combinations": 153
+  },
+  "base:3:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 75000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -176,
+    272
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3,
+    4
+   ]
+  },
+  "base:3:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 75000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    4
+   ]
+  },
+  "base:3:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 75000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3,
+    4
+   ]
+  },
+  "base:3:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 75000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    4
+   ]
+  },
+  "base:4:AC": {
+   "D60": [
+    "FAIL"
+   ],
+   "offsets": 2211,
+   "range_ms": [
+    -160000,
+    173
+   ],
+   "value_combinations": 104
+  },
+  "base:4:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 55000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -149,
+    173
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    4,
+    5
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:4:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 55000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    4
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:4:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 55000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    4,
+    5
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:4:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 55000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    4
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:5:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2713,
+   "range_ms": [
+    -160000,
+    165
+   ],
+   "value_combinations": 160
+  },
+  "base:5:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 37000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -95,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:5:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 37000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:5:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 37000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:5:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 37000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:6:AC": {
+   "D60": [
+    "FAIL"
+   ],
+   "offsets": 2494,
+   "range_ms": [
+    -160000,
+    154
+   ],
+   "value_combinations": 167
+  },
+  "base:6:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 48000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -139,
+    154
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    11
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:6:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 48000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    11
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:6:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 49000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    154
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    10,
+    11
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:6:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 48000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    11
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:7:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2395,
+   "range_ms": [
+    -160000,
+    220
+   ],
+   "value_combinations": 136
+  },
+  "base:7:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -140,
+    220
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:7:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:7:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:7:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "base:8:AC": {
+   "D60": [
+    "FAIL"
+   ],
+   "offsets": 2382,
+   "range_ms": [
+    -160000,
+    160
+   ],
+   "value_combinations": 104
+  },
+  "base:8:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 72000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -143,
+    160
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3
+   ]
+  },
+  "base:8:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 72000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3
+   ]
+  },
+  "base:8:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 72000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    160
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3
+   ]
+  },
+  "base:8:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 72000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    0
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    3
+   ]
+  },
+  "base:9:AC": {
+   "D60": [
+    "FAIL"
+   ],
+   "offsets": 2111,
+   "range_ms": [
+    -160000,
+    178
+   ],
+   "value_combinations": 39
+  },
+  "base:9:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 50000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -126,
+    178
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    9,
+    10
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:9:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 50000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -185,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    9
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:9:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 50000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -285,
+    165
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    9,
+    10
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "base:9:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 50000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    67
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    9
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "bounded:10:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2245,
+   "range_ms": [
+    -160000,
+    258
+   ],
+   "value_combinations": 148
+  },
+  "bounded:10:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 49000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -177,
+    258
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    10
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "bounded:10:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 49000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    10
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "bounded:10:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 49000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    163
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    10
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "bounded:10:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 49000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    10
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "bounded:11:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2906,
+   "range_ms": [
+    -160000,
+    209
+   ],
+   "value_combinations": 175
+  },
+  "bounded:11:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -168,
+    209
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:11:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:11:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    163
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:11:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:12:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 3464,
+   "range_ms": [
+    -160000,
+    161
+   ],
+   "value_combinations": 125
+  },
+  "bounded:12:AC | END := T12 + 75": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 3464,
+   "range_ms": [
+    -160000,
+    161
+   ],
+   "value_combinations": 126
+  },
+  "bounded:12:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -121,
+    161
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:12:VM-3 | END := T12 + 75": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -121,
+    161
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:12:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:12:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    161
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:12:VW superset | END := T12 + 75": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    161
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:12:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:12:VW widened (M1 4.3) | END := T12 + 75": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:12:VW | END := T12 + 75": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:1:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 1345,
+   "range_ms": [
+    -160000,
+    141
+   ],
+   "value_combinations": 89
+  },
+  "bounded:1:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -142,
+    141
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:1:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:1:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    141
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:1:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:2:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2093,
+   "range_ms": [
+    -160000,
+    153
+   ],
+   "value_combinations": 146
+  },
+  "bounded:2:VM-3": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -146,
+    153
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14,
+    15
+   ],
+   "witness": [
+    false,
+    true
+   ],
+   "worst": [
+    1,
+    2
+   ]
+  },
+  "bounded:2:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "bounded:2:VW superset": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    153
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14,
+    15
+   ],
+   "witness": [
+    false,
+    true
+   ],
+   "worst": [
+    1,
+    2
+   ]
+  },
+  "bounded:2:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 45000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "bounded:3:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 1934,
+   "range_ms": [
+    -160000,
+    154
+   ],
+   "value_combinations": 154
+  },
+  "bounded:3:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 43000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -150,
+    154
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:3:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 43000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:3:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 43000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    154
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:3:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 43000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:4:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2234,
+   "range_ms": [
+    -160000,
+    253
+   ],
+   "value_combinations": 169
+  },
+  "bounded:4:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -170,
+    253
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:4:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:4:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    163
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:4:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:5:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2591,
+   "range_ms": [
+    -160000,
+    252
+   ],
+   "value_combinations": 171
+  },
+  "bounded:5:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -122,
+    252
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:5:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:5:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    163
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:5:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:6:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 3047,
+   "range_ms": [
+    -160000,
+    255
+   ],
+   "value_combinations": 159
+  },
+  "bounded:6:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 38000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -163,
+    255
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:6:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 38000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:6:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 38000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    163
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:6:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 38000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:7:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2368,
+   "range_ms": [
+    -160000,
+    284
+   ],
+   "value_combinations": 150
+  },
+  "bounded:7:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 37000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -174,
+    284
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:7:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 37000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:7:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 37000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    163
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:7:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 37000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:8:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2824,
+   "range_ms": [
+    -160000,
+    219
+   ],
+   "value_combinations": 123
+  },
+  "bounded:8:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -163,
+    219
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:8:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:8:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    163
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:8:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:9:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2992,
+   "range_ms": [
+    -160000,
+    285
+   ],
+   "value_combinations": 75
+  },
+  "bounded:9:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 41000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -154,
+    285
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:9:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 41000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -186,
+    63
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:9:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 41000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -286,
+    163
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "bounded:9:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 41000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -187,
+    65
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:10:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2186,
+   "range_ms": [
+    -160000,
+    210
+   ],
+   "value_combinations": 148
+  },
+  "pub:10:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 41000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -142,
+    210
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:10:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 42000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:10:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 42000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:10:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 42000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:11:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2002,
+   "range_ms": [
+    -160000,
+    265
+   ],
+   "value_combinations": 193
+  },
+  "pub:11:VM-3": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 46000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -170,
+    265
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    13,
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "pub:11:VW": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 47000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    12,
+    13
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "pub:11:VW superset": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 47000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    12,
+    13,
+    14
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "pub:11:VW widened (M1 4.3)": {
+   "D60": [
+    "FAIL"
+   ],
+   "max_recovery_ms": 47000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    12,
+    13
+   ],
+   "witness": [
+    true
+   ],
+   "worst": [
+    2
+   ]
+  },
+  "pub:12:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2404,
+   "range_ms": [
+    -160000,
+    244
+   ],
+   "value_combinations": 134
+  },
+  "pub:12:AC | END := T12 + 75": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2404,
+   "range_ms": [
+    -160000,
+    244
+   ],
+   "value_combinations": 134
+  },
+  "pub:12:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -151,
+    244
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:12:VM-3 | END := T12 + 75": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -151,
+    244
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:12:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:12:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:12:VW superset | END := T12 + 75": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:12:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:12:VW widened (M1 4.3) | END := T12 + 75": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:12:VW | END := T12 + 75": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:1:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 1228,
+   "range_ms": [
+    -160000,
+    223
+   ],
+   "value_combinations": 90
+  },
+  "pub:1:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -168,
+    223
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:1:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:1:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:1:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:2:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2188,
+   "range_ms": [
+    -160000,
+    186
+   ],
+   "value_combinations": 157
+  },
+  "pub:2:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 38000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -156,
+    186
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:2:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:2:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    186
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:2:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:3:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 3199,
+   "range_ms": [
+    -160000,
+    186
+   ],
+   "value_combinations": 178
+  },
+  "pub:3:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 42000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -163,
+    186
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:3:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 43000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:3:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 43000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    186
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:3:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 43000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:4:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2572,
+   "range_ms": [
+    -160000,
+    188
+   ],
+   "value_combinations": 169
+  },
+  "pub:4:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 38000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -179,
+    188
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:4:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:4:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    188
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:4:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 39000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:5:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2641,
+   "range_ms": [
+    -160000,
+    265
+   ],
+   "value_combinations": 192
+  },
+  "pub:5:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -171,
+    265
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:5:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:5:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:5:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 44000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:6:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2133,
+   "range_ms": [
+    -160000,
+    245
+   ],
+   "value_combinations": 164
+  },
+  "pub:6:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 33000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -178,
+    245
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:6:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:6:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:6:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:7:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2718,
+   "range_ms": [
+    -160000,
+    200
+   ],
+   "value_combinations": 141
+  },
+  "pub:7:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 33000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -165,
+    200
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:7:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:7:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    200
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:7:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:8:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 2372,
+   "range_ms": [
+    -160000,
+    246
+   ],
+   "value_combinations": 132
+  },
+  "pub:8:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -165,
+    246
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:8:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:8:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 35000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:8:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 34000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:9:AC": {
+   "D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "offsets": 3129,
+   "range_ms": [
+    -160000,
+    231
+   ],
+   "value_combinations": 85
+  },
+  "pub:9:VM-3": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 40000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -162,
+    231
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:9:VW": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 41000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1009,
+    102
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:9:VW superset": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 41000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  },
+  "pub:9:VW widened (M1 4.3)": {
+   "D60": [
+    "PASS"
+   ],
+   "max_recovery_ms": 41000,
+   "outage_healthy": [
+    0
+   ],
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "relapse": [
+    0
+   ],
+   "within": [
+    15
+   ],
+   "witness": [
+    false
+   ],
+   "worst": [
+    1
+   ]
+  }
+ },
+ "crosscheck": {
+  "base": {
+   "mismatches": 0,
+   "piecewise_cells": 10710,
+   "piecewise_mismatches": 0,
+   "shifted": 120,
+   "unshifted": 120
+  },
+  "bounded": {
+   "mismatches": 0,
+   "piecewise_cells": 10714,
+   "piecewise_mismatches": 0,
+   "shifted": 120,
+   "unshifted": 120
+  },
+  "pub": {
+   "mismatches": 0,
+   "piecewise_cells": 31392,
+   "piecewise_mismatches": 0,
+   "shifted": 119,
+   "unshifted": 120
+  }
+ },
+ "inputs_sha256": {
+  "a3/results/a3_clock_events.json": "3cd25ccf2c6c6643dfc7215809a3cb0e295d7939f33d9f9781a267e567f4ae5a",
+  "evidence/MANIFEST.tsv": "565511be7dc0aacdd77af2d3183bf4b7761352430ef1a0be130f5ad0125db4d1",
+  "evidence/public-api-sdk-1.46.1/ac14_eval.py": "4709974acb8d6d351aca7c5dc41d937944127be04c8beb20eba3d72f3c479a6b",
+  "evidence/public-api-sdk-1.46.1/ac14_eval2.py": "740e7ea52905f7b200ba83432cafe46be69abcbe4fe5d1456d1e297a8719a7be",
+  "evidence/public-api-sdk-1.46.1/collector.log": "8e80cc9a8e0e9276347e9fff04f77f90909912c992801159dfe3744fe767197c",
+  "evidence/public-api-sdk-1.46.1/raw_samples_pub.json": "dd6c3bde48cd715f60852055c343f7045c36f08ca4cbb82e19091a6976b5820c",
+  "evidence/public-api-sdk-1.46.1/trials_pub.log": "b0b4be94df61a43e1abed70bf1ec6592479bac43c7d9504cf991fb7764291c1f",
+  "evidence/sdk-1.29.0-private-internals/container_logs/base_collector.log": "5ed95d7220ce8226028e02661a67f2f8ab64d6265841dd5ac31b9a598aa8ca49",
+  "evidence/sdk-1.29.0-private-internals/container_logs/bounded_collector.log": "47cfd1248a1b0a7e434d3476311667bf287135ddf030368417d3ff38335d639e",
+  "evidence/sdk-1.29.0-private-internals/raw_samples_base.json": "a6d70982b3779c0688430c89476d8b9591e0b2be74a3bd7584e00e0fb5dce8db",
+  "evidence/sdk-1.29.0-private-internals/raw_samples_bounded.json": "0478969f9df9c1ced45015d1010d3f9cd6a7b93323964048f6f4505748ff3fa8",
+  "evidence/sdk-1.29.0-private-internals/trials_base.log": "887f606ad2ecc6bce9afc3608e0560f40cd9063fb9c0c75fc5ead824fea66840",
+  "evidence/sdk-1.29.0-private-internals/trials_bounded.log": "d55560fb45c49a2445cbd0180800290ba8127f773690960d83c769b8eb855717",
+  "m1/SHA256SUMS": "e03d25d557a84d394969e6d2860850aeab60d56dafbe9f4b5dc2956e80d65946",
+  "m1/results/a1a2/m1_a1_a2_dec.json.gz": "4907bd6f142c83a90290a066e779f307fe972a8e2e16f333e635b5da8d6596fd",
+  "m1/results/a1a2/vw_witness_check.json": "256d990c1484e73c5ecdcdba8f62e9d0f9320328f948a5a4d29ca46d56f4a0ab",
+  "m1/scripts/m1_a1_a2_dec.py": "6083d1d974ddf6fbf7d3957ed94961f098afd9c3bc48553267a4c254635bd1cc"
+ },
+ "observed_events": {
+  "base:11:VM-3:H+V": {
+   "D60": 0,
+   "evaluated": 31080,
+   "limit2": 0,
+   "max_recovery_ms": 52000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -146,
+    149
+   ],
+   "witness": 0
+  },
+  "base:11:VM-3:V-only": {
+   "D60": 0,
+   "evaluated": 31080,
+   "limit2": 0,
+   "max_recovery_ms": 52000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -146,
+    149
+   ],
+   "witness": 0
+  },
+  "base:11:VW superset:H+V": {
+   "D60": 0,
+   "evaluated": 45675,
+   "limit2": 0,
+   "max_recovery_ms": 52000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -285,
+    149
+   ],
+   "witness": 0
+  },
+  "base:11:VW superset:V-only": {
+   "D60": 0,
+   "evaluated": 45675,
+   "limit2": 0,
+   "max_recovery_ms": 52000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -285,
+    149
+   ],
+   "witness": 0
+  },
+  "base:5:VM-3:H+V": {
+   "D60": 0,
+   "evaluated": 34545,
+   "limit2": 0,
+   "max_recovery_ms": 37000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -163,
+    165
+   ],
+   "witness": 0
+  },
+  "base:5:VM-3:V-only": {
+   "D60": 0,
+   "evaluated": 34545,
+   "limit2": 0,
+   "max_recovery_ms": 37000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -163,
+    165
+   ],
+   "witness": 0
+  },
+  "base:5:VW superset:H+V": {
+   "D60": 0,
+   "evaluated": 47355,
+   "limit2": 0,
+   "max_recovery_ms": 37000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -285,
+    165
+   ],
+   "witness": 0
+  },
+  "base:5:VW superset:V-only": {
+   "D60": 0,
+   "evaluated": 47355,
+   "limit2": 0,
+   "max_recovery_ms": 37000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -285,
+    165
+   ],
+   "witness": 0
+  },
+  "bounded:11:VM-3:H+V": {
+   "D60": 0,
+   "evaluated": 39690,
+   "limit2": 0,
+   "max_recovery_ms": 44000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -168,
+    209
+   ],
+   "witness": 0
+  },
+  "bounded:11:VM-3:V-only": {
+   "D60": 0,
+   "evaluated": 39690,
+   "limit2": 0,
+   "max_recovery_ms": 44000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -168,
+    209
+   ],
+   "witness": 0
+  },
+  "bounded:11:VW superset:H+V": {
+   "D60": 0,
+   "evaluated": 47250,
+   "limit2": 0,
+   "max_recovery_ms": 44000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -286,
+    163
+   ],
+   "witness": 0
+  },
+  "bounded:11:VW superset:V-only": {
+   "D60": 0,
+   "evaluated": 47250,
+   "limit2": 0,
+   "max_recovery_ms": 44000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -286,
+    163
+   ],
+   "witness": 0
+  },
+  "bounded:5:VM-3:H+V": {
+   "D60": 0,
+   "evaluated": 46515,
+   "limit2": 0,
+   "max_recovery_ms": 40000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -190,
+    252
+   ],
+   "witness": 0
+  },
+  "bounded:5:VM-3:V-only": {
+   "D60": 0,
+   "evaluated": 46515,
+   "limit2": 0,
+   "max_recovery_ms": 40000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -190,
+    252
+   ],
+   "witness": 0
+  },
+  "bounded:5:VW superset:H+V": {
+   "D60": 0,
+   "evaluated": 47250,
+   "limit2": 0,
+   "max_recovery_ms": 40000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -286,
+    163
+   ],
+   "witness": 0
+  },
+  "bounded:5:VW superset:V-only": {
+   "D60": 0,
+   "evaluated": 47250,
+   "limit2": 0,
+   "max_recovery_ms": 40000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -286,
+    163
+   ],
+   "witness": 0
+  },
+  "pub:2:VM-3:H+V": {
+   "D60": 0,
+   "evaluated": 756315,
+   "limit2": 0,
+   "max_recovery_ms": 38000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -156,
+    186
+   ],
+   "witness": 0
+  },
+  "pub:2:VM-3:V-only": {
+   "D60": 0,
+   "evaluated": 756315,
+   "limit2": 0,
+   "max_recovery_ms": 38000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -156,
+    186
+   ],
+   "witness": 0
+  },
+  "pub:2:VW superset:H+V": {
+   "D60": 0,
+   "evaluated": 2857680,
+   "limit2": 0,
+   "max_recovery_ms": 39000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -1109,
+    186
+   ],
+   "witness": 0
+  },
+  "pub:2:VW superset:V-only": {
+   "D60": 0,
+   "evaluated": 2857680,
+   "limit2": 0,
+   "max_recovery_ms": 39000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -1109,
+    186
+   ],
+   "witness": 0
+  },
+  "pub:8:VM-3:H+V": {
+   "D60": 0,
+   "evaluated": 43260,
+   "limit2": 0,
+   "max_recovery_ms": 34000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -165,
+    246
+   ],
+   "witness": 0
+  },
+  "pub:8:VM-3:V-only": {
+   "D60": 0,
+   "evaluated": 43260,
+   "limit2": 0,
+   "max_recovery_ms": 34000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -165,
+    246
+   ],
+   "witness": 0
+  },
+  "pub:8:VW superset:H+V": {
+   "D60": 0,
+   "evaluated": 137760,
+   "limit2": 0,
+   "max_recovery_ms": 35000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "witness": 0
+  },
+  "pub:8:VW superset:V-only": {
+   "D60": 0,
+   "evaluated": 137760,
+   "limit2": 0,
+   "max_recovery_ms": 35000,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "range_ms": [
+    -1109,
+    202
+   ],
+   "witness": 0
+  }
+ },
+ "observed_events_AC": {
+  "base:11:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 22701,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     true
+    ],
+    [
+     true
+    ]
+   ]
+  },
+  "base:11:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 22701,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     true
+    ],
+    [
+     true
+    ]
+   ]
+  },
+  "base:12:AC | END := T12 + 75:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 48034,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 1951,
+   "reported_D60": [
+    "FAIL"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "base:12:AC | END := T12 + 75:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 48034,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 2758,
+   "reported_D60": [
+    "FAIL"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "base:12:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 48034,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 1951,
+   "reported_D60": [
+    "FAIL"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "base:12:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 48034,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 2758,
+   "reported_D60": [
+    "FAIL"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "base:5:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 41925,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 1355,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "base:5:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 41925,
+   "limit2": 60,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 2297,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "base:6:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 26234,
+   "limit2": 0,
+   "new_value": 37,
+   "new_values": [
+    [
+     [
+      "FAIL",
+      "FAIL",
+      0,
+      15,
+      6,
+      17
+     ],
+     -160000,
+     -159965
+    ]
+   ],
+   "pointwise": 4215,
+   "reported_D60": [
+    "FAIL"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "base:6:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 26234,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:11:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 21111,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:11:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 21111,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:12:AC | END := T12 + 75:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 54943,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 2949,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:12:AC | END := T12 + 75:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 54943,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 3191,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:12:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 54943,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 2949,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:12:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 54943,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 3191,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:5:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 42041,
+   "limit2": 12,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 1253,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:5:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 42041,
+   "limit2": 12,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 1505,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:6:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 31889,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 4399,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "bounded:6:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 31889,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "pub:2:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 28926,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "pub:2:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 28926,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "pub:3:AC:H+V": {
+   "D60": 69,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 82242,
+   "limit2": 69,
+   "new_value": 25,
+   "new_values": [
+    [
+     [
+      "FAIL",
+      "FAIL",
+      1,
+      15,
+      0,
+      6
+     ],
+     -127938,
+     -127915
+    ]
+   ],
+   "pointwise": 4051,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 19,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "pub:3:AC:V-only": {
+   "D60": 69,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 82242,
+   "limit2": 69,
+   "new_value": 25,
+   "new_values": [
+    [
+     [
+      "FAIL",
+      "FAIL",
+      1,
+      15,
+      0,
+      6
+     ],
+     -127938,
+     -127915
+    ]
+   ],
+   "pointwise": 4415,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 19,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "pub:4:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 5638,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "pub:4:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 5638,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "pub:8:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 5003,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false
+    ],
+    [
+     false
+    ]
+   ]
+  },
+  "pub:8:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 5003,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 0,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false
+    ],
+    [
+     false
+    ]
+   ]
+  },
+  "pub:9:AC:H+V": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 70892,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 3733,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  },
+  "pub:9:AC:V-only": {
+   "D60": 0,
+   "D60_outcomes_not_reported": 0,
+   "D60_outcomes_not_reported_at_ms": null,
+   "evaluated": 70892,
+   "limit2": 0,
+   "new_value": 0,
+   "new_values": [],
+   "pointwise": 1928,
+   "reported_D60": [
+    "FAIL",
+    "PASS"
+   ],
+   "witness": 0,
+   "witness_values_reported_vs_shifted": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ]
+   ]
+  }
+ },
+ "random_fields_at_2eta": {
+  "base:12:VM-3": {
+   "eta_ms": 1024,
+   "fields": 500,
+   "verdict_changes": 172
+  },
+  "base:12:VW widened (M1 4.3)": {
+   "eta_ms": 1312,
+   "fields": 500,
+   "verdict_changes": 181
+  },
+  "bounded:11:VM-3": {
+   "eta_ms": 1268,
+   "fields": 500,
+   "verdict_changes": 158
+  },
+  "bounded:11:VW widened (M1 4.3)": {
+   "eta_ms": 1230,
+   "fields": 500,
+   "verdict_changes": 177
+  },
+  "bounded:2:VW widened (M1 4.3)": {
+   "eta_ms": 80,
+   "fields": 500,
+   "verdict_changes": 36
+  },
+  "bounded:3:VM-3": {
+   "eta_ms": 3062,
+   "fields": 500,
+   "verdict_changes": 274
+  },
+  "bounded:3:VW widened (M1 4.3)": {
+   "eta_ms": 2988,
+   "fields": 500,
+   "verdict_changes": 265
+  },
+  "bounded:8:VM-3": {
+   "eta_ms": 1048,
+   "fields": 500,
+   "verdict_changes": 167
+  },
+  "bounded:8:VW widened (M1 4.3)": {
+   "eta_ms": 1000,
+   "fields": 500,
+   "verdict_changes": 197
+  },
+  "pub:11:VM-3": {
+   "eta_ms": 1816,
+   "fields": 500,
+   "verdict_changes": 181
+  },
+  "pub:11:VW widened (M1 4.3)": {
+   "eta_ms": 2138,
+   "fields": 500,
+   "verdict_changes": 165
+  },
+  "pub:3:VW widened (M1 4.3)": {
+   "eta_ms": 3754,
+   "fields": 500,
+   "verdict_changes": 285
+  },
+  "pub:5:VM-3": {
+   "eta_ms": 1996,
+   "fields": 500,
+   "verdict_changes": 172
+  },
+  "pub:5:VW widened (M1 4.3)": {
+   "eta_ms": 318,
+   "fields": 500,
+   "verdict_changes": 23
+  }
+ },
+ "random_fields_at_eta": {
+  "base:10:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:10:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:11:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:11:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:12:VM-3": {
+   "eta_ms": 512,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:12:VW widened (M1 4.3)": {
+   "eta_ms": 656,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:1:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:1:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:2:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:2:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:3:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:3:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:4:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:4:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:5:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:5:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:6:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:6:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:7:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:7:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:8:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:8:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:9:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "base:9:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:10:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:10:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:11:VM-3": {
+   "eta_ms": 634,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:11:VW widened (M1 4.3)": {
+   "eta_ms": 615,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:12:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:12:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:1:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:1:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:2:VM-3": {
+   "eta_ms": 0,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:2:VW widened (M1 4.3)": {
+   "eta_ms": 40,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:3:VM-3": {
+   "eta_ms": 1531,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:3:VW widened (M1 4.3)": {
+   "eta_ms": 1494,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:4:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:4:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:5:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:5:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:6:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:6:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:7:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:7:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:8:VM-3": {
+   "eta_ms": 524,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:8:VW widened (M1 4.3)": {
+   "eta_ms": 500,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:9:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "bounded:9:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:10:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:10:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:11:VM-3": {
+   "eta_ms": 908,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:11:VW widened (M1 4.3)": {
+   "eta_ms": 1069,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:12:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:12:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:1:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:1:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:2:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:2:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:3:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:3:VW widened (M1 4.3)": {
+   "eta_ms": 1877,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:4:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:4:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:5:VM-3": {
+   "eta_ms": 998,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:5:VW widened (M1 4.3)": {
+   "eta_ms": 159,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:6:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:6:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:7:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:7:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:8:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:8:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:9:VM-3": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  },
+  "pub:9:VW widened (M1 4.3)": {
+   "eta_ms": 2000,
+   "fields": 1500,
+   "verdict_changes": 0
+  }
+ },
+ "summary": {
+  "amplitude": {
+   "D60": 0,
+   "evaluated": 17436000,
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "baseline_value_sets_equal_to_M1": {
+   "AC": 39,
+   "VM-3": 39,
+   "VW": 39
+  },
+  "observed AC": {
+   "D60": 138,
+   "D60_outcomes_not_reported": 0,
+   "evaluated": 1169112,
+   "limit2": 222,
+   "new_value": 87,
+   "pointwise": 50849,
+   "witness": 38
+  },
+  "observed VM-3": {
+   "D60": 0,
+   "evaluated": 1902810,
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "observed VW superset": {
+   "D60": 0,
+   "evaluated": 6365940,
+   "limit2": 0,
+   "new_value": 0,
+   "pointwise": 0,
+   "witness": 0
+  },
+  "random_fields_at_2eta": {
+   "fields": 7000,
+   "ranges": 14,
+   "ranges_with_changes": 14,
+   "verdict_changes": 2453
+  },
+  "random_fields_at_eta": {
+   "fields": 108000,
+   "fields_with_eta_0": 1500,
+   "ranges": 72,
+   "verdict_changes": 0
+  },
+  "witness_restarts_VW_widened": {
+   "base": [
+    3,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "bounded": [
+    2,
+    10
+   ],
+   "pub": [
+    11
+   ]
+  }
+ },
+ "tolerance_ms": {
+  "base:10:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -134,
+    140
+   ],
+   "verdict": "FAIL"
+  },
+  "base:10:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "FAIL"
+  },
+  "base:11:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -146,
+    149
+   ],
+   "verdict": "FAIL"
+  },
+  "base:11:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "FAIL"
+  },
+  "base:12:VM-3": {
+   "at_search_limit": false,
+   "eta_ms": 512,
+   "range_ms": [
+    -163,
+    211
+   ],
+   "verdict": "FAIL"
+  },
+  "base:12:VW widened (M1 4.3)": {
+   "at_search_limit": false,
+   "eta_ms": 656,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "FAIL"
+  },
+  "base:1:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -144,
+    215
+   ],
+   "verdict": "PASS"
+  },
+  "base:1:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "PASS"
+  },
+  "base:2:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -157,
+    218
+   ],
+   "verdict": "PASS"
+  },
+  "base:2:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "PASS"
+  },
+  "base:3:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -176,
+    272
+   ],
+   "verdict": "FAIL"
+  },
+  "base:3:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "FAIL"
+  },
+  "base:4:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -149,
+    173
+   ],
+   "verdict": "FAIL"
+  },
+  "base:4:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "FAIL"
+  },
+  "base:5:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -163,
+    165
+   ],
+   "verdict": "PASS"
+  },
+  "base:5:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "PASS"
+  },
+  "base:6:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -139,
+    154
+   ],
+   "verdict": "FAIL"
+  },
+  "base:6:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "FAIL"
+  },
+  "base:7:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -140,
+    220
+   ],
+   "verdict": "PASS"
+  },
+  "base:7:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "PASS"
+  },
+  "base:8:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -143,
+    160
+   ],
+   "verdict": "FAIL"
+  },
+  "base:8:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "FAIL"
+  },
+  "base:9:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -126,
+    178
+   ],
+   "verdict": "FAIL"
+  },
+  "base:9:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -186,
+    67
+   ],
+   "verdict": "FAIL"
+  },
+  "bounded:10:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -177,
+    258
+   ],
+   "verdict": "FAIL"
+  },
+  "bounded:10:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "FAIL"
+  },
+  "bounded:11:VM-3": {
+   "at_search_limit": false,
+   "eta_ms": 634,
+   "range_ms": [
+    -168,
+    209
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:11:VW widened (M1 4.3)": {
+   "at_search_limit": false,
+   "eta_ms": 615,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:12:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -121,
+    161
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:12:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:1:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -142,
+    141
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:1:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:2:VM-3": {
+   "at_search_limit": false,
+   "eta_ms": 0,
+   "range_ms": [
+    -146,
+    153
+   ],
+   "verdict": "both"
+  },
+  "bounded:2:VW widened (M1 4.3)": {
+   "at_search_limit": false,
+   "eta_ms": 40,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "FAIL"
+  },
+  "bounded:3:VM-3": {
+   "at_search_limit": false,
+   "eta_ms": 1531,
+   "range_ms": [
+    -150,
+    154
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:3:VW widened (M1 4.3)": {
+   "at_search_limit": false,
+   "eta_ms": 1494,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:4:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -170,
+    253
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:4:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:5:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -190,
+    252
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:5:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:6:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -163,
+    255
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:6:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:7:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -174,
+    284
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:7:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:8:VM-3": {
+   "at_search_limit": false,
+   "eta_ms": 524,
+   "range_ms": [
+    -163,
+    219
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:8:VW widened (M1 4.3)": {
+   "at_search_limit": false,
+   "eta_ms": 500,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:9:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -154,
+    285
+   ],
+   "verdict": "PASS"
+  },
+  "bounded:9:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -187,
+    65
+   ],
+   "verdict": "PASS"
+  },
+  "pub:10:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -142,
+    210
+   ],
+   "verdict": "PASS"
+  },
+  "pub:10:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:11:VM-3": {
+   "at_search_limit": false,
+   "eta_ms": 908,
+   "range_ms": [
+    -170,
+    265
+   ],
+   "verdict": "FAIL"
+  },
+  "pub:11:VW widened (M1 4.3)": {
+   "at_search_limit": false,
+   "eta_ms": 1069,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "FAIL"
+  },
+  "pub:12:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -151,
+    244
+   ],
+   "verdict": "PASS"
+  },
+  "pub:12:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:1:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -168,
+    223
+   ],
+   "verdict": "PASS"
+  },
+  "pub:1:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:2:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -156,
+    186
+   ],
+   "verdict": "PASS"
+  },
+  "pub:2:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:3:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -163,
+    186
+   ],
+   "verdict": "PASS"
+  },
+  "pub:3:VW widened (M1 4.3)": {
+   "at_search_limit": false,
+   "eta_ms": 1877,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:4:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -179,
+    188
+   ],
+   "verdict": "PASS"
+  },
+  "pub:4:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:5:VM-3": {
+   "at_search_limit": false,
+   "eta_ms": 998,
+   "range_ms": [
+    -171,
+    265
+   ],
+   "verdict": "PASS"
+  },
+  "pub:5:VW widened (M1 4.3)": {
+   "at_search_limit": false,
+   "eta_ms": 159,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:6:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -178,
+    245
+   ],
+   "verdict": "PASS"
+  },
+  "pub:6:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:7:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -165,
+    200
+   ],
+   "verdict": "PASS"
+  },
+  "pub:7:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:8:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -165,
+    246
+   ],
+   "verdict": "PASS"
+  },
+  "pub:8:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  },
+  "pub:9:VM-3": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -162,
+    231
+   ],
+   "verdict": "PASS"
+  },
+  "pub:9:VW widened (M1 4.3)": {
+   "at_search_limit": true,
+   "eta_ms": 2000,
+   "range_ms": [
+    -1010,
+    104
+   ],
+   "verdict": "PASS"
+  }
+ },
+ "tolerance_search_limit_ms": 2000
+}
