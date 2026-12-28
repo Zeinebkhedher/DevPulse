@@ -1,0 +1,3102 @@
+{
+ "events": {
+  "E1": {
+   "gap": [
+    1797362965177,
+    1797362975193
+   ],
+   "observed_step": 16,
+   "tested": [
+    6,
+    26
+   ],
+   "after_restart_request": 2,
+   "before_next_stop": true
+  },
+  "E2": {
+   "gap": [
+    1797362995191,
+    1797363005201
+   ],
+   "observed_step": 10,
+   "tested": [
+    0,
+    20
+   ],
+   "after_restart_request": 2,
+   "before_next_stop": true
+  },
+  "E3": {
+   "gap": [
+    1797364075205,
+    1797364085218
+   ],
+   "observed_step": 13,
+   "tested": [
+    3,
+    23
+   ],
+   "after_restart_request": 8,
+   "before_next_stop": true
+  }
+ },
+ "baseline": {
+  "band_ms": [
+   -1009.0,
+   102.0
+  ],
+  "upper_endpoint_from": [
+   "A1",
+   9
+  ],
+  "restarts": {
+   "1": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "2": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "3": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "4": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "5": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "6": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "7": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "8": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "9": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "10": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   },
+   "11": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "FAIL"
+    ],
+    "worst": [
+     2
+    ],
+    "within": [
+     12,
+     13
+    ],
+    "witness_everywhere": true
+   },
+   "12": {
+    "equals_M1": true,
+    "second_evaluator_equal": true,
+    "equals_published_A3": true,
+    "D60": [
+     "PASS"
+    ],
+    "worst": [
+     1
+    ],
+    "within": [
+     15
+    ],
+    "witness_everywhere": false
+   }
+  },
+  "all_equal": true
+ },
+ "evaluator_check": {
+  "comparisons": 198,
+  "mismatches": 0
+ },
+ "phase": {
+  "raw_min_max": [
+   0,
+   56
+  ],
+  "at_T": {
+   "1": 0.0,
+   "2": 2.5,
+   "3": 25.0,
+   "4": 25.0,
+   "5": 27.5,
+   "6": 27.5,
+   "7": 31.0,
+   "8": 30.5,
+   "9": 42.0,
+   "10": 44.5,
+   "11": 46.5,
+   "12": 49.0
+  }
+ },
+ "scenarios": {
+  "P0 published: no correction, B0": {
+   "status": "reference; also covers a jump of the VM monotonic clock",
+   "c_ms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "V_minus_H_at_request_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     102.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -1009.0,
+     102.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -1009.0,
+     102.0
+    ]
+   },
+   "restarts": {
+    "1": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "2": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "3": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "4": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "5": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "6": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "7": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "8": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "9": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "10": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "11": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "FAIL"
+     ],
+     "worst": [
+      2
+     ],
+     "within": [
+      12,
+      13
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "12": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    }
+   },
+   "pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "fail": [
+    11
+   ],
+   "both": [],
+   "restarts_with_new_counts": {}
+  },
+  "P1 host step equals VM step at each event, B0": {
+   "status": "hypothetical; weakened by the small net host change",
+   "c_ms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "V_minus_H_at_request_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     102.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -1009.0,
+     102.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -1009.0,
+     102.0
+    ]
+   },
+   "restarts": {
+    "1": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "2": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "3": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "4": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "5": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "6": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "7": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "8": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "9": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "10": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "11": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "FAIL"
+     ],
+     "worst": [
+      2
+     ],
+     "within": [
+      12,
+      13
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "12": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    }
+   },
+   "pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "fail": [
+    11
+   ],
+   "both": [],
+   "restarts_with_new_counts": {}
+  },
+  "P2 VM step only, at E1 only": {
+   "status": "hypothetical isolation of one event",
+   "c_ms": [
+    [
+     6,
+     26
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "V_minus_H_at_request_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     96.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -1003.0,
+     102.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -1003.0,
+     102.0
+    ]
+   },
+   "restarts": {
+    "1": {
+     "range_ms": [
+      -1011,
+      98
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "2": {
+     "range_ms": [
+      -1011,
+      98
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "3": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "4": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "5": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "6": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "7": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "8": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "9": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "10": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "11": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "FAIL"
+     ],
+     "worst": [
+      2
+     ],
+     "within": [
+      12,
+      13
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "12": {
+     "range_ms": [
+      -1005,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    }
+   },
+   "band_at_observed_steps_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     86.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -993.0,
+     102.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -993.0,
+     102.0
+    ]
+   },
+   "pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "fail": [
+    11
+   ],
+   "both": [],
+   "restarts_with_new_counts": {}
+  },
+  "P3 VM step only, at E2 only": {
+   "status": "hypothetical isolation of one event",
+   "c_ms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     20
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "V_minus_H_at_request_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     102.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -1009.0,
+     102.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -1009.0,
+     102.0
+    ]
+   },
+   "restarts": {
+    "1": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "2": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "3": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "4": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "5": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "6": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "7": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "8": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "9": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "10": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "11": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "FAIL"
+     ],
+     "worst": [
+      2
+     ],
+     "within": [
+      12,
+      13
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "12": {
+     "range_ms": [
+      -1011,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    }
+   },
+   "band_at_observed_steps_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     92.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -999.0,
+     102.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -999.0,
+     102.0
+    ]
+   },
+   "pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "fail": [
+    11
+   ],
+   "both": [],
+   "restarts_with_new_counts": {}
+  },
+  "P4 VM step only, at E3 only": {
+   "status": "hypothetical isolation of one event",
+   "c_ms": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     3,
+     23
+    ]
+   ],
+   "V_minus_H_at_request_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     99.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -1009.0,
+     99.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -1006.0,
+     102.0
+    ]
+   },
+   "restarts": {
+    "1": {
+     "range_ms": [
+      -1011,
+      101
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "2": {
+     "range_ms": [
+      -1011,
+      101
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "3": {
+     "range_ms": [
+      -1011,
+      101
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "4": {
+     "range_ms": [
+      -1011,
+      101
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "5": {
+     "range_ms": [
+      -1011,
+      101
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "6": {
+     "range_ms": [
+      -1011,
+      101
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "7": {
+     "range_ms": [
+      -1011,
+      101
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "8": {
+     "range_ms": [
+      -1011,
+      101
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "9": {
+     "range_ms": [
+      -1008,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "10": {
+     "range_ms": [
+      -1008,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "11": {
+     "range_ms": [
+      -1008,
+      104
+     ],
+     "D60": [
+      "FAIL"
+     ],
+     "worst": [
+      2
+     ],
+     "within": [
+      12,
+      13
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "12": {
+     "range_ms": [
+      -1008,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    }
+   },
+   "band_at_observed_steps_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     89.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -1009.0,
+     89.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -996.0,
+     102.0
+    ]
+   },
+   "pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "fail": [
+    11
+   ],
+   "both": [],
+   "restarts_with_new_counts": {}
+  },
+  "P5 VM step only, at E1, E2 and E3": {
+   "status": "consistent with the evidence, not established",
+   "c_ms": [
+    [
+     6,
+     26
+    ],
+    [
+     0,
+     20
+    ],
+    [
+     3,
+     23
+    ]
+   ],
+   "V_minus_H_at_request_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     93.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -1003.0,
+     110.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -1000.0,
+     102.0
+    ]
+   },
+   "restarts": {
+    "1": {
+     "range_ms": [
+      -1011,
+      95
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "2": {
+     "range_ms": [
+      -1011,
+      95
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "3": {
+     "range_ms": [
+      -1005,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "4": {
+     "range_ms": [
+      -1005,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "5": {
+     "range_ms": [
+      -1005,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "6": {
+     "range_ms": [
+      -1005,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "7": {
+     "range_ms": [
+      -1005,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "8": {
+     "range_ms": [
+      -1005,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "9": {
+     "range_ms": [
+      -1002,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "10": {
+     "range_ms": [
+      -1002,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "11": {
+     "range_ms": [
+      -1002,
+      104
+     ],
+     "D60": [
+      "FAIL"
+     ],
+     "worst": [
+      2
+     ],
+     "within": [
+      12,
+      13
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "12": {
+     "range_ms": [
+      -1002,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    }
+   },
+   "band_at_observed_steps_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     63.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -983.0,
+     89.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -970.0,
+     102.0
+    ]
+   },
+   "pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "fail": [
+    11
+   ],
+   "both": [],
+   "restarts_with_new_counts": {}
+  },
+  "P6 V - H follows the measured scrape phase, steps and drift": {
+   "status": "consistent with the evidence, not established",
+   "c_ms": null,
+   "V_minus_H_at_request_ms": {
+    "before E1 (restarts 1-2)": [
+     -1018.0,
+     80.5
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -993.0,
+     109.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -976.0,
+     122.5
+    ]
+   },
+   "restarts": {
+    "1": {
+     "range_ms": [
+      -1020,
+      80
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "2": {
+     "range_ms": [
+      -1017,
+      83
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "3": {
+     "range_ms": [
+      -995,
+      105
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "4": {
+     "range_ms": [
+      -995,
+      105
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "5": {
+     "range_ms": [
+      -992,
+      108
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "6": {
+     "range_ms": [
+      -992,
+      108
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "7": {
+     "range_ms": [
+      -989,
+      111
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "8": {
+     "range_ms": [
+      -989,
+      111
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "9": {
+     "range_ms": [
+      -978,
+      122
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "10": {
+     "range_ms": [
+      -975,
+      125
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "11": {
+     "range_ms": [
+      -973,
+      115
+     ],
+     "D60": [
+      "FAIL"
+     ],
+     "worst": [
+      2
+     ],
+     "within": [
+      12,
+      13
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "12": {
+     "range_ms": [
+      -971,
+      111
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    }
+   },
+   "pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "fail": [
+    11
+   ],
+   "both": [],
+   "restarts_with_new_counts": {}
+  },
+  "P7 as P5, plus an unknown host change of up to 50 ms at each event": {
+   "status": "purely hypothetical",
+   "c_ms": [
+    [
+     -44,
+     76
+    ],
+    [
+     -50,
+     70
+    ],
+    [
+     -47,
+     73
+    ]
+   ],
+   "V_minus_H_at_request_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     112.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -1103.0,
+     110.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -1150.0,
+     102.0
+    ]
+   },
+   "restarts": {
+    "1": {
+     "range_ms": [
+      -1011,
+      114
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "2": {
+     "range_ms": [
+      -1011,
+      114
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "3": {
+     "range_ms": [
+      -1105,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "4": {
+     "range_ms": [
+      -1105,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "5": {
+     "range_ms": [
+      -1105,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "6": {
+     "range_ms": [
+      -1105,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "7": {
+     "range_ms": [
+      -1105,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "8": {
+     "range_ms": [
+      -1105,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "9": {
+     "range_ms": [
+      -1152,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "10": {
+     "range_ms": [
+      -1152,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "11": {
+     "range_ms": [
+      -1152,
+      104
+     ],
+     "D60": [
+      "FAIL"
+     ],
+     "worst": [
+      2
+     ],
+     "within": [
+      12,
+      13
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "12": {
+     "range_ms": [
+      -1152,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    }
+   },
+   "band_at_observed_steps_ms": null,
+   "pass": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "fail": [
+    11
+   ],
+   "both": [],
+   "restarts_with_new_counts": {}
+  },
+  "P7 as P5, plus an unknown host change of up to 100 ms at each event": {
+   "status": "purely hypothetical",
+   "c_ms": [
+    [
+     -94,
+     126
+    ],
+    [
+     -100,
+     120
+    ],
+    [
+     -97,
+     123
+    ]
+   ],
+   "V_minus_H_at_request_ms": {
+    "before E1 (restarts 1-2)": [
+     -1009.0,
+     112.0
+    ],
+    "between E2 and E3 (restarts 3-8)": [
+     -1203.0,
+     110.0
+    ],
+    "after E3 (restarts 9-12)": [
+     -1300.0,
+     102.0
+    ]
+   },
+   "restarts": {
+    "1": {
+     "range_ms": [
+      -1011,
+      114
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "2": {
+     "range_ms": [
+      -1011,
+      114
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "3": {
+     "range_ms": [
+      -1205,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "4": {
+     "range_ms": [
+      -1205,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "5": {
+     "range_ms": [
+      -1205,
+      112
+     ],
+     "D60": [
+      "FAIL",
+      "PASS"
+     ],
+     "worst": [
+      1,
+      2
+     ],
+     "within": [
+      14,
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": [
+      [
+       "FAIL",
+       "PASS",
+       2,
+       14,
+       0
+      ]
+     ]
+    },
+    "6": {
+     "range_ms": [
+      -1205,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "7": {
+     "range_ms": [
+      -1205,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "8": {
+     "range_ms": [
+      -1205,
+      112
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "9": {
+     "range_ms": [
+      -1302,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "10": {
+     "range_ms": [
+      -1302,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "11": {
+     "range_ms": [
+      -1302,
+      104
+     ],
+     "D60": [
+      "FAIL"
+     ],
+     "worst": [
+      2
+     ],
+     "within": [
+      12,
+      13
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    },
+    "12": {
+     "range_ms": [
+      -1302,
+      104
+     ],
+     "D60": [
+      "PASS"
+     ],
+     "worst": [
+      1
+     ],
+     "within": [
+      15
+     ],
+     "relapse": [
+      0
+     ],
+     "new_counts": []
+    }
+   },
+   "band_at_observed_steps_ms": null,
+   "pass": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+   ],
+   "fail": [
+    11
+   ],
+   "both": [
+    5
+   ],
+   "restarts_with_new_counts": {
+    "5": [
+     [
+      "FAIL",
+      "PASS",
+      2,
+      14,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ "free_V_minus_H": {
+  "D_searched_ms": 2000,
+  "loop_end_margin_ms": {
+   "1": 1103,
+   "2": 886,
+   "3": 3307,
+   "4": 9334,
+   "5": 471,
+   "6": 4343,
+   "7": 9196,
+   "8": 8171,
+   "9": 4279,
+   "10": 9541,
+   "11": 6501,
+   "12": 189
+  },
+  "no_extra_assumption": {
+   "1": {},
+   "2": {},
+   "3": {
+    "verdict": [
+     1877,
+     "offset -2888 ms"
+    ],
+    "count": [
+     1877,
+     "offset -2888 ms"
+    ]
+   },
+   "4": {},
+   "5": {
+    "verdict": [
+     159,
+     "offset -1170 ms"
+    ],
+    "count": [
+     159,
+     "offset -1170 ms"
+    ]
+   },
+   "6": {},
+   "7": {},
+   "8": {},
+   "9": {},
+   "10": {},
+   "11": {
+    "count": [
+     70,
+     "offset 174 ms"
+    ]
+   },
+   "12": {}
+  },
+  "with_sleep_assumption": {
+   "1": {},
+   "2": {},
+   "3": {},
+   "4": {},
+   "5": {},
+   "6": {},
+   "7": {},
+   "8": {},
+   "9": {},
+   "10": {},
+   "11": {
+    "count": [
+     70,
+     "offset 174 ms"
+    ]
+   },
+   "12": {}
+  }
+ },
+ "own_bounds": {
+  "restarts": {
+   "1": {
+    "A2_upper": 222.278169,
+    "lower_if_V_never_ran_backward": -30168.0,
+    "lower_with_sleep_assumption": -168.0
+   },
+   "2": {
+    "A2_upper": 185.104211,
+    "lower_if_V_never_ran_backward": -45156.0,
+    "lower_with_sleep_assumption": -156.0
+   },
+   "3": {
+    "A2_upper": 185.852594,
+    "lower_if_V_never_ran_backward": -60163.0,
+    "lower_with_sleep_assumption": -163.0
+   },
+   "4": {
+    "A2_upper": 187.863929,
+    "lower_if_V_never_ran_backward": -75179.0,
+    "lower_with_sleep_assumption": -179.0
+   },
+   "5": {
+    "A2_upper": 264.462301,
+    "lower_if_V_never_ran_backward": -90171.0,
+    "lower_with_sleep_assumption": -171.0
+   },
+   "6": {
+    "A2_upper": 244.422551,
+    "lower_if_V_never_ran_backward": -105178.0,
+    "lower_with_sleep_assumption": -178.0
+   },
+   "7": {
+    "A2_upper": 199.449171,
+    "lower_if_V_never_ran_backward": -120165.0,
+    "lower_with_sleep_assumption": -165.0
+   },
+   "8": {
+    "A2_upper": 245.489426,
+    "lower_if_V_never_ran_backward": -135165.0,
+    "lower_with_sleep_assumption": -165.0
+   },
+   "9": {
+    "A2_upper": 230.539339,
+    "lower_if_V_never_ran_backward": -150162.0,
+    "lower_with_sleep_assumption": -162.0
+   },
+   "10": {
+    "A2_upper": 209.259334,
+    "lower_if_V_never_ran_backward": -60142.0,
+    "lower_with_sleep_assumption": -142.0
+   },
+   "11": {
+    "A2_upper": 264.662555,
+    "lower_if_V_never_ran_backward": -90170.0,
+    "lower_with_sleep_assumption": -170.0
+   },
+   "12": {
+    "A2_upper": 244.0,
+    "lower_if_V_never_ran_backward": -120151.0,
+    "lower_with_sleep_assumption": -151.0
+   }
+  },
+  "highest_offset_at_which_a_passing_restart_fails_ms": {
+   "1": -5383,
+   "2": -6756,
+   "3": -2888,
+   "4": -6521,
+   "5": -1170,
+   "6": -11928,
+   "7": -11550,
+   "8": -11055,
+   "9": -4476,
+   "10": -4006,
+   "12": -10589
+  },
+  "restart11": {
+   "offsets_tested_ms": [
+    -90172,
+    266
+   ],
+   "both_first_steps_of_alignment_0_unhealthy_at_every_offset": true,
+   "D60": "FAIL",
+   "with_sleep_range_within": [
+    13,
+    14
+   ],
+   "last_event_before_T11_s": 473.831
+  }
+ },
+ "frozen_rule_checks": {
+  "restart 5 at -1169 ms": [
+   "PASS",
+   "PASS",
+   1,
+   15,
+   0,
+   0
+  ],
+  "restart 5 at -1170 ms": [
+   "FAIL",
+   "PASS",
+   2,
+   14,
+   0,
+   0
+  ],
+  "restart 3 at -2887 ms": [
+   "PASS",
+   "PASS",
+   1,
+   15,
+   0,
+   0
+  ],
+  "restart 3 at -2888 ms": [
+   "FAIL",
+   "PASS",
+   2,
+   14,
+   0,
+   0
+  ],
+  "restart 11, scrapes as recorded: 13 at 174 ms, 14 at 175 ms": [
+   [
+    "FAIL",
+    "PASS",
+    2,
+    13,
+    0,
+    0
+   ],
+   [
+    "FAIL",
+    "PASS",
+    2,
+    14,
+    0,
+    0
+   ]
+  ],
+  "restart 11, scrapes on an exact 10 s grid: 13 at 173 ms, 14 at 174 ms": [
+   [
+    "FAIL",
+    "PASS",
+    2,
+    13,
+    0,
+    0
+   ],
+   [
+    "FAIL",
+    "PASS",
+    2,
+    14,
+    0,
+    0
+   ]
+  ],
+  "restart 11, offsets checked / failing": [
+   152,
+   152
+  ]
+ },
+ "A3_tolerance_ms_for_comparison": {
+  "1": 2000,
+  "2": 2000,
+  "3": 1877,
+  "4": 2000,
+  "5": 159,
+  "6": 2000,
+  "7": 2000,
+  "8": 2000,
+  "9": 2000,
+  "10": 2000,
+  "11": 1069,
+  "12": 2000
+ },
+ "largest_difference_between_requests_with_sleep_assumption_ms": 443.662555
+}
