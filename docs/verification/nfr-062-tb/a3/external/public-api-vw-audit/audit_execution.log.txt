@@ -1,0 +1,120 @@
+Command: python3 -I -B independent_public_api_evaluator.py --repo ~/Desktop/devpulse --logs ~/Desktop/devpulse-a3-host-logs --out independent_results.json
+Python 3.9.6; evaluator SHA-256 0ba816f648530cec34b725bbffb1f15fb7e45230e1c8b7b4cf881c7b6cba90f1
+FAIL lines in section H are numeric differences from the original; in section I they are statements of the original report that do not hold as written.
+PASS [A] evidence MANIFEST.tsv has the hash printed in rev5.5 sec. 7.4 
+PASS [A] raw_samples_pub.json matches MANIFEST.tsv 
+PASS [A] trials_pub.log matches MANIFEST.tsv 
+PASS [A] collector.log matches MANIFEST.tsv 
+PASS [A] ac14_eval.py matches MANIFEST.tsv 
+PASS [A] ac14_eval2.py matches MANIFEST.tsv 
+PASS [A] trial log inside the samples file equals trials_pub.log 
+PASS [A] 12 restarts; 13 Collector starts, 12 signals, 12 shutdowns; events alternate 
+PASS [B] re-coded step rule equals the frozen ev(), exact arithmetic, including both sides of window edges 6486 steps, {'R6': 2405, 'R2': 3556, 'R3': 496, 'R4': 29}
+PASS [B] frozen ac14_eval2.py, run unchanged, equals the evaluator at offset 0 for all 12 restarts 
+PASS [B] README figures at offset 0: 11 of 12, restart 11 fails at +0 and +1 s only, 768 outage steps 
+PASS [B] cell method equals every whole ms, restart 5 [-2600, -900], 22 cells
+PASS [B] cell method equals every whole ms, restart 11 [-1011, 266], 22 cells
+PASS [B] cell method equals every whole ms, restart 2 [-1011, 104], 27 cells
+PASS [B] a real (non-integer) offset gives the result of the next whole ms above it 1500 rational offsets
+PASS [C] band is [-1009, +102] ms exactly; upper limit from stop 9 next tightest: A1 stop 10 at 105.554334
+PASS [C] events are causally ordered in every restart at every band offset 
+PASS [C] baseline: 11 of 12 pass with 15 of 15 alignments, no outage-healthy step or relapse 
+PASS [C] baseline: restart 11 fails at every band offset, worst 2, 12-13 within 
+PASS [D] exactly three gaps deviate by 9 ms or more: +16, +10, +13 ms largest other deviation 6 ms
+PASS [D] E1 and E2 lie after restart request 2 and E3 after 8, each before the next stop and outside every outage, at any band offset 
+PASS [D] host records: no reading during the run; net host change over the bracket is -2.2 ms bracket starts 4.7 min before UP and ends 9.6 min after END
+PASS [E] restart 11 fails (worst 2, 12-13 within) at every offset of all nine scenarios 
+PASS [E] P0 to P7a: no verdict or count outside the baseline 
+PASS [E] P7b: only restart 5 changes; both verdicts occur, 14-15 within 
+PASS [E] P6 with jitter also allowed at the start of the run: still no change 
+PASS [E] P1 in the wall frame (stamps unmoved) gives the same results as in the real frame 
+PASS [F] restart 5: first failing offset below the band is -1170 ms; -1169 passes 
+PASS [F] restart 5 fails at every offset from -1205 (P7b lowest) to -1170 
+PASS [F] 159 ms = distance from the limit with the 2 ms rounding allowance; the exact distance is 161 ms 
+PASS [F] restart 5 passes at every offset from -1169 up to its causal upper limit, so only a FALL of V - H can make it fail 
+PASS [F] free variation: only restarts 5 and 3 change verdict up to 2000 ms; with recorded stamps at 159 and 1877 ms {3: 1877, 5: 158}
+PASS [F] free variation: restart 11 keeps its verdict; with recorded stamps its count first reaches 14 at offset 175 (71 ms) {'recorded stamps': {'count': [71, 'offset 175']}, '10 s grid, phase rounded down': {'count': [69, 'offset 173']}, '10 s grid, phase rounded up': {'count': [70, 'offset 174']}}
+PASS [F] same thresholds if stop and loop end may move 60 ms more than V - H (H - M is not bounded by D) 
+PASS [F] with the sleep assumption: no verdict changes up to 2000 ms 
+PASS [F] wall frame, every sample free: restart 5 is guaranteed up to 158 ms, so 159 ms is not an artefact of the original's frame {1: None, 2: None, 3: 1876, 4: None, 5: 158, 6: None, 7: None, 8: None, 9: None, 10: None, 11: 1070, 12: None}
+PASS [G] restart 11: steps T and T + 15 s are both non-healthy at every offset in [-90172, 266] (recorded and grid stamps) 
+PASS [G] restart 11 passes at -158826 ms and just below, and fails above, as rev5.5 sec. 7 states [[-160000, -158826, 'PASS'], [1175, 11178, 'PASS']]
+PASS [G] each of the 11 passes has a failing offset inside its causal range, highest between -1170 and -11928 {1: -5383, 2: -6756, 3: -2888, 4: -6521, 5: -1170, 6: -11928, 7: -11550, 8: -11055, 9: -4476, 10: -4006, 12: -10589}
+PASS [G] with the sleep assumption all 11 pass and restart 11 fails with 13-14 within, over each restart's own range 
+PASS [G] last event is 474 s before restart request 11 473.831
+PASS [G] mutation: windows (lo, hi] would move restart 5's threshold by 1 ms, and are detected -1171
+PASS [G] mutation: the opposite sign of the offset changes results, and is detected 
+PASS [H] band 
+PASS [H] baseline outcomes, 12 restarts 
+PASS [H] P0: outcomes, 12 restarts 
+PASS [H] P0: offset ranges at the tested box 
+PASS [H] P0: pass, fail and mixed lists 
+PASS [H] P1: outcomes, 12 restarts 
+PASS [H] P1: offset ranges at the tested box 
+PASS [H] P1: pass, fail and mixed lists 
+PASS [H] P2: outcomes, 12 restarts 
+PASS [H] P2: offset ranges at the tested box 
+PASS [H] P2: ranges at the observed step sizes 
+PASS [H] P2: pass, fail and mixed lists 
+PASS [H] P3: outcomes, 12 restarts 
+PASS [H] P3: offset ranges at the tested box 
+PASS [H] P3: ranges at the observed step sizes 
+PASS [H] P3: pass, fail and mixed lists 
+PASS [H] P4: outcomes, 12 restarts 
+PASS [H] P4: offset ranges at the tested box 
+PASS [H] P4: ranges at the observed step sizes 
+PASS [H] P4: pass, fail and mixed lists 
+PASS [H] P5: outcomes, 12 restarts 
+FAIL [H] P5: offset ranges at the tested box independent [[-1009.0, 93.0], [-1003.0, 99.0], [-1000.0, 102.0]] | original [[-1009.0, 93.0], [-1003.0, 110.0], [-1000.0, 102.0]]
+PASS [H] P5: ranges at the observed step sizes 
+PASS [H] P5: pass, fail and mixed lists 
+PASS [H] P6: outcomes, 12 restarts 
+FAIL [H] P6: offset ranges at the tested box independent [[-1018.0, 80.5], [-993.0, 109.0], [-976.0, 127.0]] | original [[-1018.0, 80.5], [-993.0, 109.0], [-976.0, 122.5]]
+PASS [H] P6: pass, fail and mixed lists 
+PASS [H] P7a: outcomes, 12 restarts 
+PASS [H] P7a: offset ranges at the tested box 
+PASS [H] P7a: pass, fail and mixed lists 
+PASS [H] P7b: outcomes, 12 restarts 
+PASS [H] P7b: offset ranges at the tested box 
+PASS [H] P7b: pass, fail and mixed lists 
+PASS [H] cause of the P5 range difference: the original treats step sizes shared by two instants as unrelated. That reproduces its 110 
+PASS [H] cause of the P6 range difference: the original drops the jitter allowance when two phases are equal. That reproduces its 122.5; without it 127 
+FAIL [H] free variation, no extra assumption: smallest D, verdict and count, 12 restarts independent {'1': {}, '2': {}, '3': {'count': 1877, 'verdict': 1877}, '4': {}, '5': {'count': 158, 'verdict': 158}, '6': {}, '7': {}, '8': {}, '9': {}, '10': {}, '11': {'count': 69}, '12': {}} | original {'1': {}, '2': {}, '3': {'count': 1877, 'verdict': 1877}, '4': {}, '5': {'count': 159, 'verdict': 159}, '6': {}, '7': {}, '8': {}, '9': {}, '10': {}, '11': {'count': 70}, '12': {}}
+FAIL [H] free variation, sleep assumption: smallest D, verdict and count, 12 restarts independent {'1': {}, '2': {}, '3': {}, '4': {}, '5': {}, '6': {}, '7': {}, '8': {}, '9': {}, '10': {}, '11': {'count': 69}, '12': {}} | original {'1': {}, '2': {}, '3': {}, '4': {}, '5': {}, '6': {}, '7': {}, '8': {}, '9': {}, '10': {}, '11': {'count': 70}, '12': {}}
+PASS [H] own bounds, 12 restarts 
+PASS [H] highest failing offset of the 11 passes 
+PASS [H] restart 11 tested offsets 
+PASS [H] events 
+PASS [H] phase at each request 
+PASS [H] largest difference between requests, sleep assumption 
+FAIL [I] report sec. 5: 'In every other scenario the single band becomes three ranges' {'P2': 2, 'P3': 2, 'P4': 2, 'P5': 3}
+FAIL [I] report sec. 8: 159 ms 'is the distance from the lower band limit to an offset at which restart 5 fails' from the lower limit -1009 it is 161; from -1011, after the 2 ms allowance, 159
+FAIL [I] report sec. 6: V - H variation covering 'steps, drift and any mix' cannot change restart 11 up to 2000 ms, also in the wall frame guaranteed to 1070 ms; counterexample {'D': 1071, 'step': 1071, 'seconds_after_request': 6.2, 'offset_before': 104}
+FAIL [I] report sec. 6: stop and next stop move 'by up to D' (tested as D + 5 ms). True for every host change that fits the scrape phase in P1 D = 0 while the stop's clock moves. D limits V - H, not H - M. With V - M taken from the scrape phase (range 56 ms) the limit is D + 56 ms; tested with 60 ms: no result changes
+FAIL [I] report sec. 7: the assumptions listed for restart 11's failure include every one of rev5.5 V1-V7 V1 (one VM clock), V3 (no backward step from T to the start line's Docker stamp), V5 and V6 are not listed
+FAIL [I] report sec. 5: the lower limits of P6 allow the 9 ms jitter at the start of the run as well it does not: lower limits would be 9 ms lower ([-1027.0, -1002.0, -985.0]); no result changes
+band {"lower": -1009, "upper": 102, "upper_from": "A1 stop 9", "A1": {"1": 144.709252, "2": 112.0, "3": 110.0, "4": 142.567338, "5": 146.0, "6": 111.0, "7": 112.561546, "8": 143.0, "9": 102.0, "10": 105.554334, "11": 112.660804, "12": 109.0}, "A2": {"1": 222.278169, "2": 185.104211, "3": 185.852594, "4": 187.863929, "5": 264.462301, "6": 244.422551, "7": 199.449171, "8": 245.489426, "9": 230.539339, "10": 209.259334, "11": 264.662555, "12": 244.0}, "c_done_minus_T": {"1": -30168.0, "2": -45156.0, "3": -60163.0, "4": -75179.0, "5": -90171.0, "6": -105178.0, "7": -120165.0, "8": -135165.0, "9": -150162.0, "10": -60142.0, "11": -90170.0, "12": -120151.0}, "with_sleep_assumption": {"1": -168.0, "2": -156.0, "3": -163.0, "4": -179.0, "5": -171.0, "6": -178.0, "7": -165.0, "8": -165.0, "9": -162.0, "10": -142.0, "11": -170.0, "12": -151.0}}
+phase {"raw_range": [0, 56], "at_request": {"1": 0.0, "2": 2.5, "3": 25.0, "4": 25.0, "5": 27.5, "6": 27.5, "7": 31.0, "8": 30.5, "9": 42.0, "10": 44.5, "11": 46.5, "12": 49.0}, "last10_minus_first10": 49.0}
+host_net_change_ms -2.232
+threshold {"first_failing_offset": -1170, "from_exact_lower_limit": 161, "from_limit_with_2ms_allowance": 159}
+restart5_verdict_by_offset_ms_above_-6s [[-90173, -1170, "FAIL"], [-1169, 266, "PASS"]]
+restart5_failure_mechanism {"outcome": {"D60": "FAIL", "limit2": "PASS", "worst": 2, "within": 14, "never": 0, "relapse": 0, "outage_healthy": 0}, "alignments": [0], "second_step_code": ["R3"]}
+smallest_D_by_sample_model {"3": {"recorded stamps": {"verdict": [1877, "offset -2888"], "count": [1877, "offset -2888"]}, "10 s grid, phase rounded down": {"verdict": [1878, "offset -2889"], "count": [1878, "offset -2889"]}}, "5": {"recorded stamps": {"verdict": [159, "offset -1170"], "count": [159, "offset -1170"]}, "10 s grid, phase rounded down": {"verdict": [159, "offset -1170"], "count": [159, "offset -1170"]}, "10 s grid, phase rounded up": {"verdict": [158, "offset -1169"], "count": [158, "offset -1169"]}}, "11": {"recorded stamps": {"count": [71, "offset 175"]}, "10 s grid, phase rounded down": {"count": [69, "offset 173"]}, "10 s grid, phase rounded up": {"count": [70, "offset 174"]}}}
+free_variation {"D_max": 2000, "no_extra_assumption": {"1": {}, "2": {}, "3": {"verdict": [1877, "offset -2888"], "count": [1877, "offset -2888"]}, "4": {}, "5": {"verdict": [158, "offset -1169"], "count": [158, "offset -1169"]}, "6": {}, "7": {}, "8": {}, "9": {}, "10": {}, "11": {"count": [69, "offset 173"]}, "12": {}}, "stop_moves_D_plus_60": {"1": {}, "2": {}, "3": {"verdict": [1877, "offset -2888"], "count": [1877, "offset -2888"]}, "4": {}, "5": {"verdict": [158, "offset -1169"], "count": [158, "offset -1169"]}, "6": {}, "7": {}, "8": {}, "9": {}, "10": {}, "11": {"count": [69, "offset 173"]}, "12": {}}, "with_sleep_assumption": {"1": {}, "2": {}, "3": {}, "4": {}, "5": {}, "6": {}, "7": {}, "8": {}, "9": {}, "10": {}, "11": {"count": [69, "offset 173"]}, "12": {}}, "with_sleep_stop_moves_D_plus_60": {"1": {}, "2": {}, "3": {}, "4": {}, "5": {}, "6": {}, "7": {}, "8": {}, "9": {}, "10": {}, "11": {"count": [69, "offset 173"]}, "12": {}}}
+adversarial_wall_frame_guaranteed_up_to_ms {"1": null, "2": null, "3": 1876, "4": null, "5": 158, "6": null, "7": null, "8": null, "9": null, "10": null, "11": 1070, "12": null}
+restart11_wall_frame_counterexample {"D": 1071, "step": 1071, "seconds_after_request": 6.2, "offset_before": 104}
+restart11_verdict_by_offset_ms [[-160000, -158826, "PASS"], [-158825, 1174, "FAIL"], [1175, 11178, "PASS"], [11179, 60000, "FAIL"]]
+restart11_first_passing_offset_above_range 1175
+summary {"total": 92, "passed": 82, "failed": 10, "by_section": {"A": [8, 0], "B": [7, 0], "C": [4, 0], "D": [3, 0], "E": [5, 0], "F": [9, 0], "G": [7, 0], "H": [39, 4], "I": [0, 6]}}
+scenario P0 {"bands_tested_box": {"1-2": [-1009.0, 102.0], "3-8": [-1009.0, 102.0], "9-12": [-1009.0, 102.0]}, "bands_observed_sizes": {"1-2": [-1009.0, 102.0], "3-8": [-1009.0, 102.0], "9-12": [-1009.0, 102.0]}, "pass": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [], "new_outcomes": {}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+scenario P1 {"bands_tested_box": {"1-2": [-1009.0, 102.0], "3-8": [-1009.0, 102.0], "9-12": [-1009.0, 102.0]}, "bands_observed_sizes": {"1-2": [-1009.0, 102.0], "3-8": [-1009.0, 102.0], "9-12": [-1009.0, 102.0]}, "pass": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [], "new_outcomes": {}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+scenario P2 {"bands_tested_box": {"1-2": [-1009.0, 96.0], "3-8": [-1003.0, 102.0], "9-12": [-1003.0, 102.0]}, "bands_observed_sizes": {"1-2": [-1009.0, 86.0], "3-8": [-993.0, 102.0], "9-12": [-993.0, 102.0]}, "pass": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [], "new_outcomes": {}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+scenario P3 {"bands_tested_box": {"1-2": [-1009.0, 102.0], "3-8": [-1009.0, 102.0], "9-12": [-1009.0, 102.0]}, "bands_observed_sizes": {"1-2": [-1009.0, 92.0], "3-8": [-999.0, 102.0], "9-12": [-999.0, 102.0]}, "pass": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [], "new_outcomes": {}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+scenario P4 {"bands_tested_box": {"1-2": [-1009.0, 99.0], "3-8": [-1009.0, 99.0], "9-12": [-1006.0, 102.0]}, "bands_observed_sizes": {"1-2": [-1009.0, 89.0], "3-8": [-1009.0, 89.0], "9-12": [-996.0, 102.0]}, "pass": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [], "new_outcomes": {}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+scenario P5 {"bands_tested_box": {"1-2": [-1009.0, 93.0], "3-8": [-1003.0, 99.0], "9-12": [-1000.0, 102.0]}, "bands_observed_sizes": {"1-2": [-1009.0, 63.0], "3-8": [-983.0, 89.0], "9-12": [-970.0, 102.0]}, "pass": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [], "new_outcomes": {}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+scenario P7a {"bands_tested_box": {"1-2": [-1009.0, 112.0], "3-8": [-1103.0, 110.0], "9-12": [-1150.0, 102.0]}, "bands_observed_sizes": null, "pass": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [], "new_outcomes": {}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+scenario P7b {"bands_tested_box": {"1-2": [-1009.0, 112.0], "3-8": [-1203.0, 110.0], "9-12": [-1300.0, 102.0]}, "bands_observed_sizes": null, "pass": [1, 2, 3, 4, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [5], "new_outcomes": {"5": [["FAIL", "PASS", 2, 14, 0, 0, 0]]}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+scenario P6 {"bands_tested_box": {"1-2": [-1018.0, 80.5], "3-8": [-993.0, 109.0], "9-12": [-976.0, 127.0]}, "bands_observed_sizes": null, "pass": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [], "new_outcomes": {}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+scenario P6 symmetric jitter {"bands_tested_box": {"1-2": [-1027.0, 80.5], "3-8": [-1002.0, 109.0], "9-12": [-985.0, 127.0]}, "bands_observed_sizes": null, "pass": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12], "fail": [11], "both": [], "new_outcomes": {}} | restart 11 {"D60": ["FAIL"], "worst": [2], "within": [12, 13], "relapse": [0], "outage_healthy": [0], "never": [0]}
+exit 0
+Second run with the same command: JSON and output byte-identical.

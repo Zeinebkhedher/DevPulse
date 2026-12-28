@@ -1,0 +1,120 @@
+== base
+F1 {"scrape_gap": [1797359731508, 1797359741450], "S5": 1797359674173, "T5": 1797359764353, "S5_before_and_T5_after": true}
+evaluator_check {"comparisons": 180, "mismatches": 0}
+bounds {"L_ms": -185.0, "pre_upper": 77.914845, "post_upper": 64.360427, "pre_lower_sleep": -144.0, "post_lower_sleep": -126.0}
+restart5 {"theta_ms": {"VW band": [-187, 67], "all": [-287, 167]}, "VM_step_ms": [-68, -46], "host_change_searched_ms": [-1000, 1000], "combinations": 20940465, "results_if_no_outage_step_is_healthy": {"VW band": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "all": [[["PASS", "PASS", 1, 15, 0, 0], 36000, false], [["PASS", "PASS", 1, 15, 0, 0], 37000, false]]}, "host_changes_with_a_healthy_outage_step": {"VW band": [], "all": []}}
+first_host_change_that_changes_the_verdict_ms {"negative": -19534, "positive": null}
+restart11_with_F2 {"theta_ms": [-285, 149], "VM_step_ms": [9, 29], "next_stop_minus_T_ms": 75880, "results": [[["FAIL", "PASS", 2, 7, 0, 0], 52000, true], [["FAIL", "PASS", 2, 8, 0, 0], 51000, true]]}
+reconstruction {"band_ms": [-185.0, 64.360427], "upper_endpoint_from": ["A1", 6], "restarts_equal_to_M1": 12}
+VW restart 5 {"equals_M1": true, "results": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]]}
+scenario S0 no step (published VW) {"c_ms": [0, 0], "pairs_ab": 1, "V_minus_H_before_F1_ms": [-187, 67], "V_minus_H_after_F1_ms": [-187, 67], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "restarts_that_pass": [1, 2, 5, 7], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S1 equal steps (A3 H+V) {"c_ms": [0, 0], "pairs_ab": 23, "V_minus_H_before_F1_ms": [-187, 67], "V_minus_H_after_F1_ms": [-187, 67], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "restarts_that_pass": [1, 2, 5, 7], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S2 VM step only (A3 V-only) {"c_ms": [-68, -46], "pairs_ab": 23, "V_minus_H_before_F1_ms": [-187, 80], "V_minus_H_after_F1_ms": [-255, 34], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "restarts_that_pass": [1, 2, 5, 7], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {"4": [["FAIL", "PASS", 2, 5, 0, 0]], "6": [["FAIL", "PASS", 2, 10, 0, 0]]}}
+scenario S3 host -38 +/- 30 {"c_ms": [-60, 22], "pairs_ab": 1403, "V_minus_H_before_F1_ms": [-187, 80], "V_minus_H_after_F1_ms": [-247, 67], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "restarts_that_pass": [1, 2, 5, 7], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {"4": [["FAIL", "PASS", 2, 5, 0, 0]], "6": [["FAIL", "PASS", 2, 10, 0, 0]]}}
+scenario S4 host -55 +/- 22 {"c_ms": [-35, 31], "pairs_ab": 1035, "V_minus_H_before_F1_ms": [-187, 80], "V_minus_H_after_F1_ms": [-222, 67], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "restarts_that_pass": [1, 2, 5, 7], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {"4": [["FAIL", "PASS", 2, 5, 0, 0]]}}
+scenario S5 host -84 to -137 {"c_ms": [16, 91], "pairs_ab": 1242, "V_minus_H_before_F1_ms": [-187, 51], "V_minus_H_after_F1_ms": [-171, 67], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "restarts_that_pass": [1, 2, 5, 7], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S6 host -110 (whole net change) {"c_ms": [42, 65], "pairs_ab": 46, "V_minus_H_before_F1_ms": [-187, 25], "V_minus_H_after_F1_ms": [-145, 67], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "restarts_that_pass": [1, 2, 5, 7], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S7 every c the logs allow, with the sleep assumption {"c_ms": [-205, 210], "pairs_ab": 9568, "V_minus_H_before_F1_ms": [-146, 80], "V_minus_H_after_F1_ms": [-128, 67], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "restarts_that_pass": [1, 2, 5, 7], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {"4": [["FAIL", "PASS", 2, 5, 0, 0]]}}
+after F1, restart 6 {"VW_results": [[["FAIL", "PASS", 2, 11, 0, 0], 48000, true]], "same_verdict_ms": [-2000, 154], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-240, 154], "same_counts_ms_ends_at": ["change", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-139, 154], "own_range_results": [[["FAIL", "PASS", 2, 11, 0, 0], 48000, true]]}
+after F1, restart 7 {"VW_results": [[["PASS", "PASS", 1, 15, 0, 0], 35000, false]], "same_verdict_ms": [-2000, 220], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-2000, 220], "same_counts_ms_ends_at": ["search limit", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-140, 220], "own_range_results": [[["PASS", "PASS", 1, 15, 0, 0], 35000, false]]}
+after F1, restart 8 {"VW_results": [[["FAIL", "FAIL", 3, 0, 0, 0], 72000, true]], "same_verdict_ms": [-2000, 160], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-2000, 160], "same_counts_ms_ends_at": ["search limit", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-143, 160], "own_range_results": [[["FAIL", "FAIL", 3, 0, 0, 0], 72000, true]]}
+after F1, restart 9 {"VW_results": [[["FAIL", "PASS", 2, 9, 0, 0], 50000, true]], "same_verdict_ms": [-2000, 178], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-853, 146], "same_counts_ms_ends_at": ["change", "change"], "own_range_[A3,A2]_ms": [-126, 178], "own_range_results": [[["FAIL", "PASS", 2, 9, 0, 0], 50000, true], [["FAIL", "PASS", 2, 10, 0, 0], 49000, true]]}
+after F1, restart 10 {"VW_results": [[["FAIL", "FAIL", 3, 0, 0, 0], 68000, true]], "same_verdict_ms": [-2000, 140], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-2000, 140], "same_counts_ms_ends_at": ["search limit", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-134, 140], "own_range_results": [[["FAIL", "FAIL", 3, 0, 0, 0], 68000, true]]}
+after F1, restart 11 {"VW_results": [[["FAIL", "PASS", 2, 7, 0, 0], 52000, true], [["FAIL", "PASS", 2, 8, 0, 0], 51000, true]], "same_verdict_ms": [-2000, 149], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-1122, 149], "same_counts_ms_ends_at": ["change", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-146, 149], "own_range_results": [[["FAIL", "PASS", 2, 7, 0, 0], 52000, true], [["FAIL", "PASS", 2, 8, 0, 0], 51000, true]]}
+after F1, restart 12 {"VW_results": [[["FAIL", "PASS", 2, 14, 0, 0], 45000, true]], "same_verdict_ms": [-2000, 211], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-275, 211], "same_counts_ms_ends_at": ["change", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-163, 211], "own_range_results": [[["FAIL", "PASS", 2, 14, 0, 0], 45000, true]]}
+== bounded
+F1 {"scrape_gap": [1797359731601, 1797359741545], "S5": 1797359671321, "T5": 1797359761582, "S5_before_and_T5_after": true}
+evaluator_check {"comparisons": 180, "mismatches": 0}
+bounds {"L_ms": -186.0, "pre_upper": 62.761679, "post_upper": 102.652715, "pre_lower_sleep": -142.0, "post_lower_sleep": -154.0}
+restart5 {"theta_ms": {"VW band": [-188, 65], "all": [-288, 254]}, "VM_step_ms": [-68, -46], "host_change_searched_ms": [-1000, 1000], "combinations": 24990489, "results_if_no_outage_step_is_healthy": {"VW band": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "all": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]]}, "host_changes_with_a_healthy_outage_step": {"VW band": [], "all": []}}
+first_host_change_that_changes_the_verdict_ms {"negative": -26592, "positive": null}
+restart11_with_F2 {"theta_ms": [-286, 209], "VM_step_ms": [10, 30], "next_stop_minus_T_ms": 83791, "results": [[["PASS", "PASS", 1, 15, 0, 0], 43000, false], [["PASS", "PASS", 1, 15, 0, 0], 44000, false]]}
+reconstruction {"band_ms": [-186.0, 62.761679], "upper_endpoint_from": ["A1", 2], "restarts_equal_to_M1": 12}
+VW restart 5 {"equals_M1": true, "results": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]]}
+scenario S0 no step (published VW) {"c_ms": [0, 0], "pairs_ab": 1, "V_minus_H_before_F1_ms": [-188, 65], "V_minus_H_after_F1_ms": [-188, 65], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "restarts_that_pass": [1, 3, 4, 5, 6, 7, 8, 9, 11, 12], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S1 equal steps (A3 H+V) {"c_ms": [0, 0], "pairs_ab": 23, "V_minus_H_before_F1_ms": [-188, 65], "V_minus_H_after_F1_ms": [-188, 65], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "restarts_that_pass": [1, 3, 4, 5, 6, 7, 8, 9, 11, 12], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S2 VM step only (A3 V-only) {"c_ms": [-68, -46], "pairs_ab": 23, "V_minus_H_before_F1_ms": [-188, 65], "V_minus_H_after_F1_ms": [-256, 19], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "restarts_that_pass": [1, 3, 4, 5, 6, 7, 8, 9, 11, 12], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S3 host -38 +/- 30 {"c_ms": [-60, 22], "pairs_ab": 1403, "V_minus_H_before_F1_ms": [-188, 65], "V_minus_H_after_F1_ms": [-248, 87], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "restarts_that_pass": [1, 3, 4, 5, 6, 7, 8, 9, 11, 12], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S4 host -55 +/- 22 {"c_ms": [-35, 31], "pairs_ab": 1035, "V_minus_H_before_F1_ms": [-188, 65], "V_minus_H_after_F1_ms": [-223, 96], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "restarts_that_pass": [1, 3, 4, 5, 6, 7, 8, 9, 11, 12], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S5 host -84 to -137 {"c_ms": [16, 91], "pairs_ab": 1242, "V_minus_H_before_F1_ms": [-188, 65], "V_minus_H_after_F1_ms": [-172, 105], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "restarts_that_pass": [1, 3, 4, 5, 6, 7, 8, 9, 11, 12], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S6 host -110 (whole net change) {"c_ms": [42, 65], "pairs_ab": 46, "V_minus_H_before_F1_ms": [-188, 63], "V_minus_H_after_F1_ms": [-146, 105], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "restarts_that_pass": [1, 3, 4, 5, 6, 7, 8, 9, 11, 12], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+scenario S7 every c the logs allow, with the sleep assumption {"c_ms": [-218, 246], "pairs_ab": 10695, "V_minus_H_before_F1_ms": [-144, 65], "V_minus_H_after_F1_ms": [-156, 105], "restart5": [[["PASS", "PASS", 1, 15, 0, 0], 39000, false], [["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "restarts_that_pass": [1, 3, 4, 5, 6, 7, 8, 9, 11, 12], "restarts_with_both_verdicts": [], "restarts_with_new_counts": {}}
+after F1, restart 6 {"VW_results": [[["PASS", "PASS", 1, 15, 0, 0], 38000, false]], "same_verdict_ms": [-2000, 255], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-2000, 255], "same_counts_ms_ends_at": ["search limit", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-163, 255], "own_range_results": [[["PASS", "PASS", 1, 15, 0, 0], 38000, false]]}
+after F1, restart 7 {"VW_results": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]], "same_verdict_ms": [-2000, 284], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-2000, 284], "same_counts_ms_ends_at": ["search limit", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-174, 284], "own_range_results": [[["PASS", "PASS", 1, 15, 0, 0], 37000, false]]}
+after F1, restart 8 {"VW_results": [[["PASS", "PASS", 1, 15, 0, 0], 44000, false]], "same_verdict_ms": [-687, 219], "same_verdict_ms_ends_at": ["change", "A2 (causal limit)"], "same_counts_ms": [-687, 219], "same_counts_ms_ends_at": ["change", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-163, 219], "own_range_results": [[["PASS", "PASS", 1, 15, 0, 0], 44000, false]]}
+after F1, restart 9 {"VW_results": [[["PASS", "PASS", 1, 15, 0, 0], 41000, false]], "same_verdict_ms": [-2000, 285], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-2000, 285], "same_counts_ms_ends_at": ["search limit", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-154, 285], "own_range_results": [[["PASS", "PASS", 1, 15, 0, 0], 41000, false]]}
+after F1, restart 10 {"VW_results": [[["FAIL", "PASS", 2, 10, 0, 0], 49000, true]], "same_verdict_ms": [-2000, 258], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-292, 258], "same_counts_ms_ends_at": ["change", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-177, 258], "own_range_results": [[["FAIL", "PASS", 2, 10, 0, 0], 49000, true]]}
+after F1, restart 11 {"VW_results": [[["PASS", "PASS", 1, 15, 0, 0], 44000, false]], "same_verdict_ms": [-802, 209], "same_verdict_ms_ends_at": ["change", "A2 (causal limit)"], "same_counts_ms": [-802, 209], "same_counts_ms_ends_at": ["change", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-168, 209], "own_range_results": [[["PASS", "PASS", 1, 15, 0, 0], 43000, false], [["PASS", "PASS", 1, 15, 0, 0], 44000, false]]}
+after F1, restart 12 {"VW_results": [[["PASS", "PASS", 1, 15, 0, 0], 40000, false]], "same_verdict_ms": [-2000, 161], "same_verdict_ms_ends_at": ["search limit", "A2 (causal limit)"], "same_counts_ms": [-2000, 161], "same_counts_ms_ends_at": ["search limit", "A2 (causal limit)"], "own_range_[A3,A2]_ms": [-121, 161], "own_range_results": [[["PASS", "PASS", 1, 15, 0, 0], 40000, false]]}
+V_minus_H_bounds {
+ "base": {
+  "pre": [
+   -185.0,
+   77.914845
+  ],
+  "pre_with_sleep": [
+   -144.0,
+   77.914845
+  ],
+  "post_with_sleep": [
+   -126.0,
+   64.360427
+  ],
+  "c_max_without_sleep_assumption": 249.36042700000002,
+  "c_with_sleep": [
+   -203.914845,
+   208.36042700000002
+  ],
+  "host_change_b_with_sleep_ms": [
+   -276.360427,
+   157.914845
+  ]
+ },
+ "bounded": {
+  "pre": [
+   -186.0,
+   62.761679
+  ],
+  "pre_with_sleep": [
+   -142.0,
+   62.761679
+  ],
+  "post_with_sleep": [
+   -154.0,
+   102.652715
+  ],
+  "c_max_without_sleep_assumption": 288.652715,
+  "c_with_sleep": [
+   -216.76167900000002,
+   244.652715
+  ],
+  "host_change_b_with_sleep_ms": [
+   -312.652715,
+   170.76167900000002
+  ]
+ },
+ "joint": {
+  "pre": [
+   -185.0,
+   62.761679
+  ],
+  "pre_with_sleep": [
+   -142.0,
+   62.761679
+  ],
+  "post_with_sleep": [
+   -126.0,
+   64.360427
+  ],
+  "c_max_without_sleep_assumption": 249.36042700000002,
+  "c_with_sleep": [
+   -188.76167900000002,
+   206.36042700000002
+  ],
+  "host_change_b_with_sleep_ms": [
+   -274.360427,
+   142.76167900000002
+  ]
+ }
+}
+exit 0
